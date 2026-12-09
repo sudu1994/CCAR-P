@@ -14,6 +14,10 @@
 
 > **Numbers like 3.6 or 5.2** are task statements from the official exam guide: `Domain.Task`. 3.6 = Domain 3, task 6. Each one is a `##` section in its domain file, and every reference links to it.
 
+## Course notes
+
+Notes from the Claude Architect learning path on Anthropic Partner Academy, one file per course: [course-notes/claude-architect-path](course-notes/claude-architect-path/README.md). They record what each prep course says; the domain files teach the exam. The CCDV-P course notes live in the [CCDV-P repo](https://github.com/sudu1994/CCDV-p/tree/main/course-notes/claude-developer-professional).
+
 ## Files
 
 | <b>Fi</b>le | <b>Dom</b>ain | <b>Wei</b>ght |
