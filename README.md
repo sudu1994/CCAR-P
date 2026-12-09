@@ -11,6 +11,9 @@
 3. **Review [08-cheat-sheet.md](08-cheat-sheet.md)** <b>bef</b>ore <b>t</b>he <b>ex</b>am.
 4. **Look up abbreviations in [00-abbreviations-glossary.md](00-abbreviations-glossary.md).** <b>Ea</b>ch <b>i</b>s <b>al</b>so <b>spel</b>led <b>o</b>ut <b>o</b>n <b>fir</b>st <b>u</b>se <b>i</b>n <b>eve</b>ry <b>fi</b>le; <b>ins</b>ide <b>brac</b>kets <b>t</b>he <b>abbrev</b>iation <b>us</b>es <b>squ</b>are <b>brac</b>kets.
 
+
+> **Numbers like 3.6 or 5.2** are task statements from the official exam guide: `Domain.Task`. 3.6 = Domain 3, task 6. Each one is a `##` section in its domain file, and every reference links to it.
+
 ## Files
 
 | <b>Fi</b>le | <b>Dom</b>ain | <b>Wei</b>ght |

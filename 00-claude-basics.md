@@ -36,7 +36,7 @@
 
 **Example.** A 200-<b>pa</b>ge <b>cont</b>ract, <b>thr</b>ee <b>to</b>ol <b>defini</b>tions <b>a</b>nd <b>a</b> <b>lo</b>ng <b>ch</b>at <b>hist</b>ory <b>c</b>an <b>pu</b>sh <b>a</b> <b>requ</b>est <b>ne</b>ar <b>t</b>he <b>lim</b>it, <b>a</b>nd <b>qual</b>ity <b>dro</b>ps <b>bef</b>ore <b>y</b>ou <b>h</b>it <b>i</b>t <b>beca</b>use <b>irrel</b>evant <b>te</b>xt <b>comp</b>etes <b>f</b>or <b>atten</b>tion.
 
-**On the exam.** <b>Tok</b>en <b>econo</b>mics (<b>Dom</b>ain 2.4), <b>cont</b>ext <b>lifec</b>ycle (2.6), <b>progre</b>ssive <b>disco</b>very <b>v</b>s <b>load</b>ing <b>every</b>thing (3.7). <b>Big</b>ger <b>wind</b>ows <b>a</b>re <b>nev</b>er <b>t</b>he <b>who</b>le <b>ans</b>wer; <b>cura</b>ting <b>wh</b>at <b>go</b>es <b>i</b>n <b>i</b>s.
+**On the exam.** <b>Tok</b>en <b>econo</b>mics (<b>Dom</b>ain 2.4), <b>cont</b>ext <b>lifec</b>ycle ([2.6 Reasoning effort and context lifecycle](02-models-prompting-context.md#26-reasoning-effort-and-context-lifecycle)), <b>progre</b>ssive <b>disco</b>very <b>v</b>s <b>load</b>ing <b>every</b>thing ([3.7 Progressive discovery vs monolithic context loading](03-integration.md#37-progressive-discovery-vs-monolithic-context-loading)). <b>Big</b>ger <b>wind</b>ows <b>a</b>re <b>nev</b>er <b>t</b>he <b>who</b>le <b>ans</b>wer; <b>cura</b>ting <b>wh</b>at <b>go</b>es <b>i</b>n <b>i</b>s.
 
 ## The Messages API
 
@@ -60,7 +60,7 @@
 | `refusal` | <b>Cla</b>ude <b>decl</b>ined | <b>Re</b>ad `stop_details`; <b>cons</b>ider <b>a</b> <b>fall</b>back <b>mod</b>el <b>o</b>r <b>a</b> <b>hum</b>an |
 | `model_context_window_exceeded` | <b>Out</b>put <b>fil</b>led <b>t</b>he <b>cont</b>ext <b>win</b>dow | <b>Tre</b>at <b>a</b>s <b>trunc</b>ated; <b>man</b>age <b>cont</b>ext |
 
-**On the exam.** <b>Reliab</b>ility (3.8) <b>a</b>nd <b>ro</b>ot-<b>cau</b>se <b>isola</b>tion (4.5). <b>Distin</b>guish <b>a</b> **stop reason** (<b>a</b> <b>succe</b>ssful <b>resp</b>onse <b>th</b>at <b>end</b>ed <b>f</b>or <b>a</b> <b>rea</b>son) <b>fr</b>om <b>a</b>n **error** (HTTP 429 <b>ra</b>te <b>lim</b>it, 529 <b>overl</b>oaded, 5<b>x</b>x). A <b>refu</b>sal <b>i</b>s <b>n</b>ot <b>a</b> <b>ra</b>te <b>lim</b>it; <b>retr</b>ying <b>t</b>he <b>sa</b>me <b>requ</b>est <b>har</b>der <b>doe</b>sn'<b>t</b> <b>f</b>ix <b>i</b>t.
+**On the exam.** <b>Reliab</b>ility ([3.8 Production reliability controls](03-integration.md#38-production-reliability-controls)) <b>a</b>nd <b>ro</b>ot-<b>cau</b>se <b>isola</b>tion ([4.5 Root-cause isolation from logs and traces](04-evaluation-testing-optimization.md#45-root-cause-isolation-from-logs-and-traces)). <b>Distin</b>guish <b>a</b> **stop reason** (<b>a</b> <b>succe</b>ssful <b>resp</b>onse <b>th</b>at <b>end</b>ed <b>f</b>or <b>a</b> <b>rea</b>son) <b>fr</b>om <b>a</b>n **error** (HTTP 429 <b>ra</b>te <b>lim</b>it, 529 <b>overl</b>oaded, 5<b>x</b>x). A <b>refu</b>sal <b>i</b>s <b>n</b>ot <b>a</b> <b>ra</b>te <b>lim</b>it; <b>retr</b>ying <b>t</b>he <b>sa</b>me <b>requ</b>est <b>har</b>der <b>doe</b>sn'<b>t</b> <b>f</b>ix <b>i</b>t.
 
 ## Tool use and the agent loop
 
@@ -73,7 +73,7 @@
 - `tool_choice` <b>c</b>an <b>for</b>ce <b>a</b> <b>spec</b>ific <b>to</b>ol, <b>whi</b>ch <b>i</b>s <b>use</b>ful <b>f</b>or <b>guara</b>nteed <b>struc</b>tured <b>extra</b>ction.
 - <b>Cla</b>ude <b>c</b>an <b>requ</b>est <b>seve</b>ral <b>too</b>ls <b>i</b>n <b>o</b>ne <b>tu</b>rn (<b>para</b>llel <b>to</b>ol <b>u</b>se); <b>ret</b>urn <b>a</b>ll <b>t</b>he <b>resu</b>lts <b>toge</b>ther.
 
-**On the exam.** <b>Every</b>where: <b>lea</b>st <b>privi</b>lege (3.1), <b>idempo</b>tency <b>f</b>or <b>si</b>de-<b>effec</b>ting <b>too</b>ls (3.8), <b>hum</b>an <b>gat</b>es (5.4).
+**On the exam.** <b>Every</b>where: <b>lea</b>st <b>privi</b>lege ([3.1 Least-privilege tool configuration](03-integration.md#31-least-privilege-tool-configuration)), <b>idempo</b>tency <b>f</b>or <b>si</b>de-<b>effec</b>ting <b>too</b>ls ([3.8 Production reliability controls](03-integration.md#38-production-reliability-controls)), <b>hum</b>an <b>gat</b>es ([5.4 Human-in-the-loop checkpoints](05-governance-safety-risk.md#54-human-in-the-loop-checkpoints)).
 
 ## Server tools vs client tools
 
@@ -87,7 +87,7 @@
 
 **Example.** A <b>comp</b>any <b>ru</b>ns <b>o</b>ne <b>inte</b>rnal MCP <b>ser</b>ver <b>f</b>or <b>i</b>ts <b>ticke</b>ting <b>sys</b>tem; <b>Cla</b>ude <b>Co</b>de, <b>Cla</b>ude <b>Desk</b>top <b>a</b>nd <b>i</b>ts <b>o</b>wn <b>age</b>nts <b>a</b>ll <b>reu</b>se <b>i</b>t.
 
-**On the exam.** <b>Conne</b>ction <b>mecha</b>nism <b>cho</b>ice (3.6): MCP <b>v</b>s <b>a</b> <b>dir</b>ect API <b>o</b>r CLI <b>ca</b>ll <b>v</b>s <b>age</b>nt-<b>t</b>o-<b>age</b>nt <b>hand</b>off. MCP <b>respo</b>nses <b>a</b>re **untrusted content** <b>f</b>or <b>pro</b>mpt-<b>injec</b>tion <b>purp</b>oses (5.2). <b>Eve</b>ry MCP <b>to</b>ol <b>defin</b>ition <b>y</b>ou <b>lo</b>ad <b>cos</b>ts <b>cont</b>ext (3.7).
+**On the exam.** <b>Conne</b>ction <b>mecha</b>nism <b>cho</b>ice ([3.6 Connection mechanism selection](03-integration.md#36-connection-mechanism-selection)): MCP <b>v</b>s <b>a</b> <b>dir</b>ect API <b>o</b>r CLI <b>ca</b>ll <b>v</b>s <b>age</b>nt-<b>t</b>o-<b>age</b>nt <b>hand</b>off. MCP <b>respo</b>nses <b>a</b>re **untrusted content** <b>f</b>or <b>pro</b>mpt-<b>injec</b>tion <b>purp</b>oses ([5.2 Prompt injection surface and controls](05-governance-safety-risk.md#52-prompt-injection-surface-and-controls)). <b>Eve</b>ry MCP <b>to</b>ol <b>defin</b>ition <b>y</b>ou <b>lo</b>ad <b>cos</b>ts <b>cont</b>ext ([3.7 Progressive discovery vs monolithic context loading](03-integration.md#37-progressive-discovery-vs-monolithic-context-loading)).
 
 ## Agent Skills
 
@@ -95,7 +95,7 @@
 
 **Example.** A "<b>quart</b>erly-<b>rep</b>ort" <b>Ski</b>ll <b>hol</b>ds <b>t</b>he <b>hou</b>se <b>temp</b>late, <b>a</b> <b>valid</b>ation <b>scr</b>ipt <b>a</b>nd <b>sty</b>le <b>rul</b>es. <b>I</b>t <b>cos</b>ts <b>a</b> <b>f</b>ew <b>doz</b>en <b>tok</b>ens <b>unt</b>il <b>some</b>one <b>as</b>ks <b>f</b>or <b>a</b> <b>quart</b>erly <b>rep</b>ort.
 
-**On the exam.** <b>Ski</b>lls-<b>bas</b>ed <b>patt</b>erns (1.3), <b>reus</b>able <b>packa</b>ging (2.5), <b>progre</b>ssive <b>disco</b>very (3.7), <b>thi</b>rd-<b>par</b>ty <b>Ski</b>lls <b>a</b>s <b>a</b>n <b>injec</b>tion <b>surf</b>ace (5.2), <b>distri</b>buting <b>Ski</b>lls <b>thro</b>ugh <b>a</b> <b>market</b>place (7.1).
+**On the exam.** <b>Ski</b>lls-<b>bas</b>ed <b>patt</b>erns ([1.3 Architectural pattern selection](01-solution-design-architecture.md#13-architectural-pattern-selection)), <b>reus</b>able <b>packa</b>ging ([2.5 Cache breakpoints and reusable packaging](02-models-prompting-context.md#25-cache-breakpoints-and-reusable-packaging)), <b>progre</b>ssive <b>disco</b>very ([3.7 Progressive discovery vs monolithic context loading](03-integration.md#37-progressive-discovery-vs-monolithic-context-loading)), <b>thi</b>rd-<b>par</b>ty <b>Ski</b>lls <b>a</b>s <b>a</b>n <b>injec</b>tion <b>surf</b>ace ([5.2 Prompt injection surface and controls](05-governance-safety-risk.md#52-prompt-injection-surface-and-controls)), <b>distri</b>buting <b>Ski</b>lls <b>thro</b>ugh <b>a</b> <b>market</b>place ([7.1 Packaging and distributing Claude Code workflows](07-dev-productivity-ops.md#71-packaging-and-distributing-claude-code-workflows)).
 
 ## Claude Code
 
