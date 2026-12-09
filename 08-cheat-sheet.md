@@ -30,6 +30,9 @@
 | <b>Ke</b>ep <b>execu</b>tion <b>i</b>n <b>o</b>ur <b>enviro</b>nment <b>b</b>ut <b>u</b>se <b>a</b> <b>pro</b>ven <b>harn</b>ess | **Self-hosted Agent SDK / headless Claude Code** |
 | <b>Maxi</b>mum <b>cont</b>rol, <b>sim</b>ple <b>lo</b>op | **Messages API loop** |
 | <b>Chea</b>per <b>mod</b>el <b>wi</b>th <b>mo</b>re <b>retr</b>ies | <b>Comp</b>are **cost per completed task** |
+| <b>Age</b>nt <b>r</b>an <b>a</b>ll <b>nig</b>ht, <b>hu</b>ge <b>bi</b>ll | <b>Lo</b>op <b>bou</b>nds: <b>itera</b>tions, <b>bud</b>get, <b>wa</b>ll <b>clo</b>ck, <b>circ</b>uit <b>brea</b>ker |
+| <b>Plan</b>ning <b>ha</b>rd, <b>ste</b>ps <b>sim</b>ple <b>a</b>nd <b>check</b>able | <b>Plan</b>ner–<b>exec</b>utor |
+| <b>Wor</b>ks <b>o</b>n <b>fir</b>st-<b>par</b>ty, <b>fai</b>ls <b>o</b>n <b>Bedr</b>ock/<b>Ver</b>tex | <b>Mod</b>el <b>I</b>Ds <b>dif</b>fer <b>p</b>er <b>plat</b>form |
 
 ### Models, prompting, context (Domain 2)
 
@@ -45,6 +48,9 @@
 | <b>Sa</b>me <b>instru</b>ction <b>blo</b>ck <b>i</b>n <b>ma</b>ny <b>ap</b>ps | **Modular components / Skills** |
 | <b>Age</b>nt <b>degr</b>ades <b>aft</b>er <b>hou</b>rs | **Memory tool + tool-result clearing + compaction** |
 | <b>Exa</b>ct <b>figu</b>res <b>nee</b>ded <b>aft</b>er <b>compa</b>ction | <b>Pers</b>ist <b>th</b>em <b>i</b>n **memory / files** |
+| <b>Thin</b>king + <b>too</b>ls <b>bre</b>aks <b>o</b>n <b>t</b>he <b>fol</b>low-<b>u</b>p <b>ca</b>ll | <b>Se</b>nd <b>thin</b>king <b>blo</b>cks <b>ba</b>ck <b>uncha</b>nged |
+| <b>Cac</b>he <b>nev</b>er <b>re</b>ad <b>ba</b>ck | <b>D</b>on'<b>t</b> <b>cac</b>he; 5-<b>m</b>in <b>wri</b>te <b>i</b>s 1.25×, <b>re</b>ad 0.1× |
+| <b>Fac</b>ts <b>mu</b>st <b>pers</b>ist <b>acr</b>oss <b>sess</b>ions | <b>Mem</b>ory <b>to</b>ol, <b>n</b>ot <b>cach</b>ing |
 
 ### Integration (Domain 3)
 
@@ -69,6 +75,8 @@
 | 529 / <b>prov</b>ider <b>err</b>ors | <b>Back</b>off + **fallback routing** |
 | <b>Dupli</b>cate <b>si</b>de <b>effe</b>cts <b>aft</b>er <b>retr</b>ies | **Idempotency keys** |
 | <b>Refu</b>sals <b>spi</b>ke | <b>N</b>ot <b>capa</b>city; <b>insp</b>ect `stop_details`; <b>fall</b>back/<b>hum</b>an |
+| <b>N</b>ew <b>rem</b>ote MCP <b>ser</b>ver | <b>Strea</b>mable HTTP + <b>OAu</b>th 2.1 <b>p</b>er <b>us</b>er |
+| <b>Doz</b>ens <b>o</b>f <b>too</b>ls, <b>wro</b>ng <b>pic</b>ks | <b>Pru</b>ne/<b>mer</b>ge <b>o</b>r <b>lo</b>ad <b>o</b>n <b>dem</b>and |
 
 ### Evaluation (Domain 4)
 
@@ -87,6 +95,8 @@
 | <b>Mod</b>el <b>asse</b>rts <b>unsupp</b>orted <b>fa</b>ct | **Hallucination** → <b>groun</b>ding/<b>citat</b>ions |
 | <b>N</b>ew <b>mod</b>el <b>regre</b>sses; <b>o</b>ld <b>n</b>ot <b>reti</b>ring | **Pin + defer** |
 | <b>O</b>ld <b>mod</b>el <b>reti</b>ring | **Re-tune, re-baseline, progressive rollout** |
+| <b>Nigh</b>tly <b>bu</b>lk <b>j</b>ob | <b>Bat</b>ch API: 50% <b>o</b>ff, <b>do</b>ne <b>wit</b>hin 24 <b>h</b> |
+| <b>Pro</b>mpt <b>cha</b>nge, <b>sil</b>ent <b>qual</b>ity <b>dr</b>op | <b>Di</b>ff <b>ev</b>al <b>o</b>n <b>he</b>ld-<b>o</b>ut <b>s</b>et + CI <b>ga</b>te |
 
 ### Governance (Domain 5)
 
@@ -102,6 +112,8 @@
 | <b>Ten</b>ant <b>separ</b>ation | **Tenant isolation** |
 | <b>Lo</b>op / <b>ten</b>ant <b>bur</b>ns <b>quo</b>ta | **Per-tenant quotas, loop caps** |
 | <b>Sk</b>ew <b>acr</b>oss <b>gro</b>ups | <b>Che</b>ck **data vs framing vs eval design**; <b>p</b>er-<b>gro</b>up <b>metr</b>ics |
+| <b>Hea</b>lth <b>da</b>ta | BAA + <b>elig</b>ible <b>feat</b>ures <b>on</b>ly |
+| <b>Rig</b>ht <b>t</b>o <b>b</b>e <b>forgo</b>tten | <b>Al</b>so <b>del</b>ete <b>yo</b>ur <b>lo</b>gs, <b>memo</b>ries, <b>inde</b>xes |
 
 ### Stakeholders and lifecycle (Domain 6)
 
@@ -111,6 +123,7 @@
 | ADR <b>igno</b>res <b>a</b> <b>stakeh</b>older <b>const</b>raint | <b>Rev</b>ise: <b>const</b>raint, **trade-off, residual risk** |
 | ADR <b>cla</b>ims <b>t</b>he <b>mod</b>el "<b>alw</b>ays" <b>do</b>es X | **Calibrated, evidence-based** <b>word</b>ing |
 | <b>O</b>ps <b>c</b>an'<b>t</b> <b>resp</b>ond <b>t</b>o <b>qual</b>ity <b>dr</b>op / <b>deprec</b>ation | <b>Miss</b>ing **runbook + alerting** |
+| "Is it accurate?" | <b>Meas</b>ured <b>ra</b>te <b>o</b>n <b>re</b>al <b>da</b>ta, <b>n</b>ot <b>a</b> <b>prom</b>ise |
 
 ### Developer productivity (Domain 7)
 

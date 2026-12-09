@@ -53,6 +53,16 @@
 - <b>Bloc</b>king <b>a</b> <b>who</b>le <b>top</b>ic <b>t</b>o <b>st</b>op <b>o</b>ne <b>mis</b>use <b>degr</b>ades <b>legit</b>imate <b>u</b>se ("<b>blo</b>ck <b>a</b>ll <b>medic</b>ation <b>quest</b>ions" <b>f</b>or <b>a</b> <b>phar</b>macy <b>b</b>ot).
 - A <b>pro</b>mpt <b>instru</b>ction <b>a</b>s <b>t</b>he <b>on</b>ly <b>cont</b>rol <b>f</b>or <b>a</b>n <b>act</b>ion-<b>lev</b>el <b>mis</b>use.
 
+### Going deeper: layered guardrails and refusals
+
+<b>Thi</b>nk <b>i</b>n <b>lay</b>ers, <b>ea</b>ch <b>catc</b>hing <b>wh</b>at <b>t</b>he <b>o</b>ne <b>bef</b>ore <b>mis</b>sed: **input check** (<b>a</b> <b>che</b>ap <b>class</b>ifier <b>f</b>or <b>jailb</b>reaks <b>o</b>r <b>o</b>ff-<b>pol</b>icy <b>requ</b>ests) → **the model** <b>wi</b>th <b>a</b> <b>cle</b>ar <b>sys</b>tem <b>pro</b>mpt → **output check** (PII, <b>pol</b>icy, <b>for</b>mat) → **tool boundary** (<b>permis</b>sions <b>dec</b>ide <b>wh</b>at <b>t</b>he <b>age</b>nt *<b>c</b>an* <b>d</b>o) → **human approval** <b>f</b>or <b>irreve</b>rsible <b>acti</b>ons.
+
+**Measure every guardrail** <b>b</b>y <b>wh</b>at <b>i</b>t <b>catc</b>hes **and** <b>wh</b>at <b>i</b>t <b>blo</b>cks <b>wron</b>gly. <b>A</b> <b>fil</b>ter <b>wi</b>th <b>n</b>o <b>fal</b>se-<b>posi</b>tive <b>measur</b>ement <b>wi</b>ll <b>quie</b>tly <b>ru</b>in <b>t</b>he <b>prod</b>uct.
+
+**Refusals are not errors.** <b>Retr</b>ying <b>t</b>he <b>sa</b>me <b>requ</b>est <b>i</b>s <b>point</b>less. <b>L</b>og <b>i</b>t, <b>rou</b>te <b>t</b>o <b>a</b> <b>fall</b>back <b>o</b>r <b>a</b> <b>hum</b>an, <b>a</b>nd <b>invest</b>igate <b>i</b>f <b>t</b>he <b>refu</b>sal <b>ra</b>te <b>ris</b>es.
+
+**Usage policy:** <b>Anthr</b>opic'<b>s</b> <b>Usa</b>ge <b>Pol</b>icy <b>appl</b>ies <b>t</b>o <b>wh</b>at **your** <b>use</b>rs <b>d</b>o <b>thro</b>ugh <b>yo</b>ur <b>prod</b>uct. <b>Y</b>ou <b>ne</b>ed <b>yo</b>ur <b>o</b>wn <b>accep</b>table-<b>u</b>se <b>ter</b>ms <b>a</b>nd <b>abu</b>se <b>monit</b>oring.
+
 ## 5.2 Prompt injection surface and controls
 
 `[also: SCS, CCDV-P]`
@@ -94,6 +104,18 @@
 
 **Exam traps.** <b>Rank</b>ing <b>b</b>y <b>h</b>ow <b>sca</b>ry <b>a</b> <b>ri</b>sk <b>sou</b>nds <b>rat</b>her <b>th</b>an <b>b</b>y <b>expo</b>sure. <b>Igno</b>ring <b>quo</b>ta <b>exhau</b>stion: <b>a</b>n <b>unbou</b>nded <b>age</b>nt <b>lo</b>op <b>o</b>r <b>a</b> <b>sin</b>gle <b>abus</b>ive <b>ten</b>ant <b>c</b>an <b>ta</b>ke <b>t</b>he <b>serv</b>ice <b>do</b>wn <b>f</b>or <b>ever</b>yone, <b>s</b>o <b>p</b>er-<b>ten</b>ant <b>quo</b>tas <b>a</b>nd <b>lo</b>op <b>ca</b>ps <b>mat</b>ter.
 
+### Going deeper: model risk management and AI incidents
+
+**Model risk management** <b>mea</b>ns <b>keep</b>ing <b>a</b>n <b>inven</b>tory <b>o</b>f <b>eve</b>ry <b>pla</b>ce <b>a</b> <b>mod</b>el <b>i</b>s <b>depl</b>oyed: <b>own</b>er, <b>purp</b>ose, <b>ri</b>sk <b>ti</b>er, <b>mod</b>el <b>vers</b>ion, <b>ev</b>al <b>evid</b>ence, <b>a</b>nd <b>a</b> <b>rev</b>iew <b>da</b>te. <b>Hig</b>her <b>ri</b>sk <b>ti</b>er → <b>stro</b>nger <b>eva</b>ls, <b>mo</b>re <b>hum</b>an <b>overs</b>ight, <b>mo</b>re <b>freq</b>uent <b>rev</b>iew.
+
+**Incident response for AI systems:**
+
+1. **Detect** <b>wi</b>th <b>qual</b>ity <b>a</b>nd <b>saf</b>ety <b>moni</b>tors, <b>n</b>ot <b>on</b>ly <b>err</b>or <b>rat</b>es.
+2. **Contain:** <b>ki</b>ll <b>swi</b>tch <b>o</b>r <b>feat</b>ure <b>fl</b>ag, <b>ro</b>ll <b>ba</b>ck <b>t</b>he <b>pro</b>mpt <b>o</b>r <b>mod</b>el <b>vers</b>ion, <b>disa</b>ble <b>a</b> <b>to</b>ol.
+3. **Investigate** <b>fr</b>om <b>tra</b>ces.
+4. **Fix**, <b>a</b>nd <b>a</b>dd <b>t</b>he <b>fail</b>ing <b>ca</b>se <b>t</b>o <b>t</b>he <b>ev</b>al <b>s</b>et <b>s</b>o <b>i</b>t <b>c</b>an'<b>t</b> <b>regr</b>ess <b>sile</b>ntly.
+5. **Review** <b>wi</b>th <b>a</b> <b>blame</b>less <b>postm</b>ortem <b>a</b>nd <b>te</b>ll <b>affe</b>cted <b>stakeh</b>olders.
+
 ## 5.4 Human-in-the-loop checkpoints
 
 **What it is.** <b>Gat</b>es <b>th</b>at <b>pau</b>se <b>a</b>n <b>age</b>nt <b>f</b>or <b>hum</b>an <b>appr</b>oval. <b>Pla</b>ce <b>th</b>em <b>b</b>y **reversibility and stakes**, <b>n</b>ot <b>every</b>where.
@@ -124,6 +146,23 @@
 - A <b>feat</b>ure <b>th</b>at <b>i</b>sn'<b>t</b> ZDR-<b>elig</b>ible (<b>che</b>ck <b>p</b>er <b>feat</b>ure, <b>f</b>or <b>exam</b>ple <b>so</b>me <b>hos</b>ted <b>age</b>nt <b>runt</b>imes) <b>cho</b>sen <b>f</b>or <b>a</b> ZDR-<b>bou</b>nd <b>work</b>load.
 - "<b>Encr</b>ypt <b>every</b>thing" <b>i</b>sn'<b>t</b> <b>evid</b>ence <b>o</b>f <b>resid</b>ency, <b>reten</b>tion <b>o</b>r <b>isola</b>tion <b>b</b>y <b>its</b>elf.
 - <b>Evid</b>ence <b>matt</b>ers: <b>aud</b>it <b>lo</b>gs <b>a</b>nd <b>configu</b>ration <b>reco</b>rds **prove** <b>compl</b>iance; <b>a</b> <b>pol</b>icy <b>docu</b>ment <b>alo</b>ne <b>doe</b>sn'<b>t</b>.
+
+### Going deeper: mapping common obligations
+
+| <b>Oblig</b>ation | <b>Wh</b>at <b>i</b>t <b>mea</b>ns <b>f</b>or <b>t</b>he <b>des</b>ign |
+|---|---|
+| **Zero data retention (ZDR)** | <b>Inp</b>uts <b>a</b>nd <b>outp</b>uts <b>ar</b>en'<b>t</b> <b>sto</b>red <b>aft</b>er <b>t</b>he <b>resp</b>onse, <b>f</b>or <b>elig</b>ible <b>custo</b>mers <b>a</b>nd <b>elig</b>ible <b>feat</b>ures. <b>Che</b>ck <b>ea</b>ch <b>feat</b>ure'<b>s</b> <b>eligib</b>ility; <b>so</b>me (<b>sto</b>red <b>sess</b>ions, <b>fil</b>es, <b>batc</b>hes) <b>ke</b>ep <b>da</b>ta <b>b</b>y <b>des</b>ign |
+| **HIPAA** | <b>A</b> **BAA** (<b>busi</b>ness <b>assoc</b>iate <b>agree</b>ment) <b>i</b>s <b>requ</b>ired, <b>a</b>nd <b>on</b>ly <b>cove</b>red <b>serv</b>ices <b>a</b>nd <b>feat</b>ures <b>m</b>ay <b>tou</b>ch <b>hea</b>lth <b>da</b>ta |
+| **GDPR** | <b>Y</b>ou <b>a</b>re <b>usua</b>lly <b>t</b>he <b>contr</b>oller <b>a</b>nd <b>Anthr</b>opic <b>t</b>he <b>proce</b>ssor: <b>da</b>ta <b>proce</b>ssing <b>agree</b>ment, <b>law</b>ful <b>bas</b>is, <b>minimi</b>zation, <b>a</b>nd <b>da</b>ta-<b>subj</b>ect <b>rig</b>hts. <b>Dele</b>tion <b>requ</b>ests <b>al</b>so <b>cov</b>er **your** <b>lo</b>gs, <b>memo</b>ries <b>a</b>nd <b>inde</b>xes |
+| **SOC 2, ISO 27001, ISO 42001** | <b>Ven</b>dor <b>evid</b>ence <b>f</b>or <b>procur</b>ement (<b>Anthr</b>opic <b>Tru</b>st <b>Cen</b>ter). <b>Th</b>ey <b>cov</b>er <b>t</b>he <b>ven</b>dor, <b>n</b>ot <b>yo</b>ur <b>o</b>wn <b>sys</b>tem |
+| **EU AI Act** | <b>Obliga</b>tions <b>fol</b>low **your use case's** <b>ri</b>sk <b>cate</b>gory. <b>Hi</b>gh-<b>ri</b>sk <b>us</b>es <b>ne</b>ed <b>documen</b>tation, <b>logg</b>ing <b>a</b>nd <b>hum</b>an <b>overs</b>ight; <b>mod</b>el-<b>prov</b>ider <b>dut</b>ies <b>s</b>it <b>wi</b>th <b>t</b>he <b>prov</b>ider |
+| **Data residency** | <b>Whe</b>re <b>da</b>ta <b>i</b>s **processed**. ZDR <b>i</b>s <b>abo</b>ut <b>h</b>ow **long** <b>i</b>t'<b>s</b> <b>ke</b>pt. <b>Diffe</b>rent <b>quest</b>ions |
+
+**Audit logs auditors expect:** <b>w</b>ho, <b>wh</b>en, <b>whi</b>ch <b>mod</b>el <b>a</b>nd <b>vers</b>ion, <b>pro</b>mpt <b>vers</b>ion (<b>a</b> <b>ha</b>sh <b>i</b>s <b>eno</b>ugh), <b>too</b>ls <b>cal</b>led, <b>appro</b>vals <b>giv</b>en, <b>outc</b>ome. <b>Lo</b>gs <b>a</b>re <b>app</b>end-<b>on</b>ly, <b>acc</b>ess-<b>contr</b>olled, <b>ke</b>pt <b>f</b>or <b>t</b>he <b>requ</b>ired <b>per</b>iod, <b>a</b>nd PII-<b>reda</b>cted.
+
+**Evidence pack for procurement:** <b>archit</b>ecture <b>a</b>nd <b>da</b>ta-<b>fl</b>ow <b>diag</b>rams, <b>t</b>he <b>proce</b>ssing <b>agree</b>ment, <b>ev</b>al <b>a</b>nd <b>r</b>ed-<b>te</b>am <b>resu</b>lts, <b>t</b>he <b>inci</b>dent <b>runb</b>ook.
+
+**Trap:** <b>wh</b>en <b>a</b> <b>gover</b>nance <b>ques</b>tion <b>as</b>ks <b>f</b>or <b>pol</b>icy <b>o</b>r <b>proc</b>ess, <b>a</b> <b>pur</b>ely <b>techn</b>ical <b>cont</b>rol <b>i</b>s <b>t</b>he <b>wro</b>ng <b>ans</b>wer.
 
 ## 5.6 Bias source identification and mitigation
 
@@ -156,6 +195,11 @@
 | <b>Cust</b>omer A <b>mu</b>st <b>nev</b>er <b>s</b>ee <b>cust</b>omer B | <b>Ten</b>ant <b>isola</b>tion |
 | <b>O</b>ne <b>ten</b>ant'<b>s</b> <b>lo</b>op <b>exha</b>usts <b>quo</b>ta | <b>P</b>er-<b>ten</b>ant <b>quo</b>tas, <b>lo</b>op <b>ca</b>ps |
 | <b>Ske</b>wed <b>outp</b>uts <b>f</b>or <b>o</b>ne <b>lang</b>uage | <b>Che</b>ck <b>da</b>ta, <b>fram</b>ing, <b>ev</b>al <b>des</b>ign; <b>p</b>er-<b>gro</b>up <b>metr</b>ics |
+| <b>Hea</b>lth <b>da</b>ta <b>i</b>n <b>t</b>he <b>work</b>load | BAA <b>pl</b>us HIPAA-<b>elig</b>ible <b>feat</b>ures <b>on</b>ly |
+| <b>Us</b>er <b>as</b>ks <b>t</b>o <b>b</b>e <b>forgo</b>tten | <b>Del</b>ete <b>fr</b>om <b>yo</b>ur <b>lo</b>gs, <b>memo</b>ries <b>a</b>nd <b>inde</b>xes <b>t</b>oo |
+| <b>Guard</b>rail <b>blo</b>cks <b>t</b>oo <b>mu</b>ch | <b>Meas</b>ure <b>fal</b>se <b>posit</b>ives, <b>n</b>ot <b>on</b>ly <b>cat</b>ch <b>ra</b>te |
+| <b>Harm</b>ful <b>out</b>put <b>reac</b>hed <b>use</b>rs | <b>Cont</b>ain (<b>fl</b>ag, <b>roll</b>back), <b>th</b>en <b>a</b>dd <b>t</b>he <b>ca</b>se <b>t</b>o <b>eva</b>ls |
+| <b>Ques</b>tion <b>as</b>ks <b>f</b>or <b>pol</b>icy <b>o</b>r <b>proc</b>ess | <b>Gover</b>nance <b>ans</b>wer, <b>n</b>ot <b>on</b>ly <b>a</b> <b>techn</b>ical <b>cont</b>rol |
 
 ## Quick-recall summary
 

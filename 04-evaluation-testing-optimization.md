@@ -50,6 +50,22 @@
 
 **Grading target.** <b>Al</b>so <b>che</b>ck **what** <b>w</b>as <b>gra</b>ded: <b>t</b>he <b>fin</b>al <b>ans</b>wer <b>on</b>ly, <b>o</b>r <b>t</b>he **trajectory** (<b>to</b>ol <b>cal</b>ls, <b>ste</b>ps)? <b>A</b>n <b>age</b>nt <b>c</b>an <b>rea</b>ch <b>t</b>he <b>rig</b>ht <b>ans</b>wer <b>b</b>y <b>a</b>n <b>uns</b>afe <b>pa</b>th (<b>dele</b>ting <b>a</b>nd <b>recre</b>ating <b>a</b> <b>rec</b>ord). <b>Gra</b>de <b>t</b>he <b>traje</b>ctory <b>wh</b>en <b>t</b>he <b>pa</b>th <b>matt</b>ers.
 
+### Going deeper: eval types and datasets
+
+| <b>Ev</b>al <b>ty</b>pe | <b>Wh</b>at <b>i</b>t <b>che</b>cks | <b>U</b>se <b>i</b>t <b>f</b>or |
+|---|---|---|
+| **Code-graded** | <b>Exa</b>ct <b>mat</b>ch, <b>reg</b>ex, <b>sch</b>ema <b>vali</b>dity | <b>Anyt</b>hing <b>wi</b>th <b>a</b> <b>check</b>able <b>ans</b>wer. <b>Chea</b>pest; <b>u</b>se <b>fir</b>st |
+| **LLM-as-judge** | <b>A</b> <b>mod</b>el <b>gra</b>des <b>out</b>put <b>agai</b>nst <b>a</b> <b>rub</b>ric (4.3) | <b>Op</b>en-<b>end</b>ed <b>qual</b>ity: <b>to</b>ne, <b>comple</b>teness, <b>faithf</b>ulness |
+| **Human review** | <b>Subj</b>ect-<b>mat</b>ter <b>expe</b>rts <b>gra</b>de <b>a</b> <b>sam</b>ple | <b>Calibr</b>ating <b>jud</b>ges; <b>hi</b>gh-<b>sta</b>kes <b>doma</b>ins |
+| **A/B or diff eval** | <b>O</b>ld <b>a</b>nd <b>n</b>ew <b>vers</b>ions <b>r</b>un <b>o</b>n <b>t</b>he **same** <b>he</b>ld-<b>o</b>ut <b>cas</b>es, <b>comp</b>ared <b>ca</b>se <b>b</b>y <b>ca</b>se | <b>A</b>ny <b>pro</b>mpt, <b>mod</b>el <b>o</b>r <b>retri</b>eval <b>cha</b>nge |
+| **Online** | <b>Samp</b>led <b>produ</b>ction <b>traf</b>fic, <b>us</b>er <b>feed</b>back <b>sign</b>als | <b>Dri</b>ft <b>t</b>he <b>offl</b>ine <b>s</b>et <b>di</b>dn'<b>t</b> <b>pred</b>ict |
+
+**Building the dataset:** <b>re</b>al <b>traf</b>fic <b>fir</b>st, <b>th</b>en <b>ed</b>ge <b>cas</b>es, <b>th</b>en <b>eve</b>ry <b>pa</b>st <b>fail</b>ure (<b>ea</b>ch <b>inci</b>dent <b>beco</b>mes <b>a</b> <b>te</b>st <b>ca</b>se), <b>th</b>en <b>advers</b>arial <b>inp</b>uts. <b>Ke</b>ep <b>a</b> **held-out** <b>s</b>et <b>y</b>ou <b>nev</b>er <b>tu</b>ne <b>prom</b>pts <b>o</b>n. <b>Vers</b>ion <b>t</b>he <b>data</b>set <b>wi</b>th <b>t</b>he <b>prom</b>pts.
+
+**Regression gate:** <b>r</b>un <b>t</b>he <b>sui</b>te <b>i</b>n CI <b>a</b>nd <b>blo</b>ck <b>t</b>he <b>dep</b>loy <b>i</b>f <b>t</b>he <b>sco</b>re <b>dro</b>ps <b>pa</b>st <b>a</b>n <b>agr</b>eed <b>thres</b>hold.
+
+**Safety evals.** <b>A</b> **red-team suite** <b>coll</b>ects <b>atta</b>cks: <b>jailb</b>reaks, <b>pro</b>mpt <b>injec</b>tion <b>hid</b>den <b>i</b>n <b>docum</b>ents <b>o</b>r <b>to</b>ol <b>resu</b>lts, <b>atte</b>mpts <b>t</b>o <b>le</b>ak <b>da</b>ta <b>o</b>r <b>mis</b>use <b>too</b>ls. <b>R</b>un <b>i</b>t <b>o</b>n <b>eve</b>ry <b>cha</b>nge. <b>Meas</b>ure **both** <b>direc</b>tions: <b>h</b>ow <b>oft</b>en <b>atta</b>cks <b>succ</b>eed, <b>a</b>nd <b>h</b>ow <b>oft</b>en <b>harm</b>less <b>requ</b>ests <b>th</b>at <b>lo</b>ok <b>simi</b>lar <b>g</b>et <b>refu</b>sed.
+
 ## 4.2 Deriving evaluations from business processes
 
 **What it is.** <b>Eva</b>ls <b>sho</b>uld <b>meas</b>ure <b>wh</b>at <b>t</b>he <b>busi</b>ness <b>actu</b>ally <b>car</b>es <b>abo</b>ut, <b>o</b>n <b>traf</b>fic <b>th</b>at <b>loo</b>ks <b>li</b>ke <b>produ</b>ction.
@@ -127,6 +143,23 @@
 
 **Quality floor.** <b>Eve</b>ry <b>optimi</b>zation <b>mu</b>st <b>r</b>e-<b>r</b>un <b>t</b>he <b>ev</b>al <b>sui</b>te. A 40% <b>co</b>st <b>c</b>ut <b>th</b>at <b>dro</b>ps <b>accu</b>racy <b>bel</b>ow <b>t</b>he <b>flo</b>or <b>i</b>s <b>a</b> <b>fai</b>led <b>optimi</b>zation.
 
+### Going deeper: cost observability and a cost audit
+
+**Log per request:** <b>mod</b>el <b>a</b>nd <b>vers</b>ion, <b>inp</b>ut, <b>out</b>put, <b>thin</b>king, <b>cac</b>he-<b>wri</b>te <b>a</b>nd <b>cac</b>he-<b>re</b>ad <b>tok</b>ens, <b>late</b>ncy, <b>st</b>op <b>rea</b>son. **Per run:** <b>tot</b>al <b>co</b>st, <b>to</b>ol <b>cal</b>ls, <b>itera</b>tions, <b>fin</b>al <b>sta</b>tus. **Per cohort:** <b>co</b>st <b>p</b>er <b>ten</b>ant <b>o</b>r <b>feat</b>ure, <b>qual</b>ity <b>tre</b>nd, <b>err</b>or <b>ra</b>te, <b>p</b>50/<b>p</b>95/<b>p</b>99 <b>late</b>ncy.
+
+**Quality attribution:** <b>t</b>ag <b>eve</b>ry <b>tra</b>ce <b>wi</b>th <b>t</b>he <b>pro</b>mpt <b>vers</b>ion, <b>mod</b>el <b>vers</b>ion <b>a</b>nd <b>retri</b>eval <b>con</b>fig. <b>Wh</b>en <b>qual</b>ity <b>mov</b>es, <b>y</b>ou <b>c</b>an <b>t</b>ie <b>i</b>t <b>t</b>o <b>a</b> <b>cha</b>nge <b>inst</b>ead <b>o</b>f <b>gues</b>sing.
+
+**Cost audit checklist:**
+
+1. <b>Cac</b>he <b>h</b>it <b>ra</b>te: <b>i</b>s <b>t</b>he <b>sta</b>tic <b>pre</b>fix <b>actu</b>ally <b>bei</b>ng <b>reu</b>sed?
+2. <b>Thin</b>king <b>sha</b>re: <b>h</b>ow <b>mu</b>ch <b>out</b>put <b>i</b>s <b>reaso</b>ning, <b>a</b>nd <b>do</b>es <b>i</b>t <b>impr</b>ove <b>resu</b>lts?
+3. <b>To</b>ol <b>cal</b>ls <b>a</b>nd <b>itera</b>tions <b>p</b>er <b>ta</b>sk: <b>i</b>s <b>t</b>he <b>age</b>nt <b>wande</b>ring?
+4. <b>Mod</b>el <b>m</b>ix: <b>a</b>re <b>ea</b>sy <b>requ</b>ests <b>reac</b>hing <b>t</b>he <b>t</b>op <b>ti</b>er?
+5. <b>Bat</b>ch <b>sha</b>re: <b>wh</b>at <b>wo</b>rk <b>i</b>sn'<b>t</b> <b>us</b>er-<b>fac</b>ing <b>a</b>nd <b>cou</b>ld <b>b</b>e <b>batc</b>hed <b>a</b>t <b>ha</b>lf <b>pri</b>ce?
+6. <b>Cont</b>ext <b>si</b>ze: <b>wh</b>at <b>i</b>s <b>loa</b>ded <b>o</b>n <b>eve</b>ry <b>ca</b>ll <b>th</b>at <b>i</b>sn'<b>t</b> <b>nee</b>ded?
+
+**Batch API facts:** **50%** <b>o</b>ff <b>inp</b>ut <b>a</b>nd <b>out</b>put; <b>u</b>p <b>t</b>o 100,000 <b>requ</b>ests <b>o</b>r 256 MB <b>p</b>er <b>bat</b>ch; <b>mo</b>st <b>fin</b>ish <b>wit</b>hin <b>a</b>n <b>ho</b>ur, <b>a</b>nd <b>anyt</b>hing <b>n</b>ot <b>do</b>ne <b>i</b>n **24 hours** <b>expi</b>res; <b>go</b>od <b>f</b>or <b>backf</b>ills, <b>nigh</b>tly <b>eva</b>ls <b>a</b>nd <b>offl</b>ine <b>enric</b>hment; <b>wro</b>ng <b>f</b>or <b>anyt</b>hing <b>a</b> <b>us</b>er <b>i</b>s <b>wait</b>ing <b>o</b>n <b>o</b>r <b>anyt</b>hing <b>wi</b>th <b>a</b> <b>sho</b>rt <b>dead</b>line.
+
 ## 4.7 Model version migration
 
 **What it is.** <b>Deci</b>ding <b>wh</b>en <b>a</b>nd <b>h</b>ow <b>t</b>o <b>mo</b>ve <b>t</b>o <b>a</b> <b>n</b>ew <b>mod</b>el <b>vers</b>ion, <b>giv</b>en <b>t</b>he **deprecation timeline** <b>o</b>f <b>t</b>he <b>curr</b>ent <b>o</b>ne <b>a</b>nd **regression results** <b>o</b>n <b>t</b>he <b>n</b>ew <b>o</b>ne.
@@ -162,6 +195,10 @@
 | <b>L</b>ow <b>cac</b>he <b>h</b>it <b>ra</b>te <b>domin</b>ates <b>spe</b>nd | <b>Restru</b>cture <b>pre</b>fix <b>f</b>or <b>cach</b>ing |
 | <b>N</b>ew <b>mod</b>el <b>regre</b>sses, <b>o</b>ld <b>n</b>ot <b>reti</b>ring | <b>P</b>in <b>a</b>nd <b>def</b>er |
 | <b>O</b>ld <b>mod</b>el <b>reti</b>ring <b>so</b>on | <b>R</b>e-<b>tu</b>ne, <b>r</b>e-<b>base</b>line, <b>progre</b>ssive <b>roll</b>out |
+| <b>Pro</b>mpt <b>cha</b>nge <b>ship</b>ped, <b>qual</b>ity <b>drop</b>ped <b>unnot</b>iced | <b>Di</b>ff <b>ev</b>al <b>o</b>n <b>a</b> <b>he</b>ld-<b>o</b>ut <b>s</b>et + CI <b>regre</b>ssion <b>ga</b>te |
+| <b>R</b>ed-<b>te</b>am <b>sui</b>te <b>on</b>ly <b>meas</b>ures <b>att</b>ack <b>succ</b>ess | <b>Al</b>so <b>meas</b>ure <b>fal</b>se <b>refu</b>sals <b>o</b>n <b>harm</b>less <b>lo</b>ok-<b>ali</b>kes |
+| <b>C</b>an'<b>t</b> <b>te</b>ll <b>w</b>hy <b>qual</b>ity <b>chan</b>ged | <b>T</b>ag <b>tra</b>ces <b>wi</b>th <b>pro</b>mpt, <b>mod</b>el <b>a</b>nd <b>retri</b>eval <b>vers</b>ions |
+| <b>Nigh</b>tly <b>bu</b>lk <b>j</b>ob <b>a</b>t <b>re</b>al-<b>ti</b>me <b>pri</b>ces | <b>Bat</b>ch API |
 
 ## Quick-recall summary
 

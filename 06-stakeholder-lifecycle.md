@@ -41,6 +41,20 @@
 
 **Action.** <b>Eit</b>her **clarify** (<b>tu</b>rn <b>a</b>n <b>abso</b>lute <b>in</b>to <b>a</b> <b>measu</b>rable <b>tar</b>get) <b>o</b>r **change the architecture** <b>t</b>o <b>me</b>et <b>i</b>t. <b>Nev</b>er <b>si</b>gn <b>wh</b>at <b>y</b>ou <b>c</b>an'<b>t</b> <b>meas</b>ure <b>o</b>r <b>me</b>et.
 
+### Going deeper: talking to executives and clients
+
+- **Altitude rule:** <b>mat</b>ch <b>t</b>he <b>det</b>ail <b>t</b>o <b>t</b>he <b>audi</b>ence. <b>Execu</b>tives <b>g</b>et <b>outc</b>ome, <b>ri</b>sk, <b>co</b>st <b>p</b>er <b>outc</b>ome <b>a</b>nd <b>time</b>line; <b>engin</b>eers <b>g</b>et <b>t</b>he <b>archit</b>ecture.
+- **State uncertainty with evidence:** "94% correct on 500 real tickets from last quarter", <b>n</b>ot "it's accurate". <b>Gi</b>ve <b>ran</b>ges, <b>n</b>ot <b>prom</b>ises.
+- **Cost and ROI:** <b>co</b>st <b>p</b>er <b>reso</b>lved <b>ca</b>se <b>comp</b>ared <b>wi</b>th <b>tod</b>ay'<b>s</b> <b>co</b>st, <b>inclu</b>ding <b>ev</b>al, <b>opera</b>tions <b>a</b>nd <b>peo</b>ple, <b>n</b>ot <b>on</b>ly <b>tok</b>ens.
+- **Rollout ladder:** <b>inte</b>rnal → <b>pil</b>ot <b>gro</b>up → <b>limi</b>ted <b>rele</b>ase → <b>gene</b>ral <b>availa</b>bility. <b>Ea</b>ch <b>st</b>ep <b>h</b>as <b>a</b> **go/no-go gate** <b>agr</b>eed <b>i</b>n <b>adva</b>nce: <b>qual</b>ity, <b>saf</b>ety <b>a</b>nd <b>co</b>st <b>thres</b>holds <b>meas</b>ured <b>o</b>n <b>a</b> <b>he</b>ld-<b>o</b>ut <b>s</b>et.
+
+| <b>Objec</b>tion | <b>Hon</b>est <b>ans</b>wer |
+|---|---|
+| "Can you guarantee it's always right?" | <b>N</b>o. <b>He</b>re <b>i</b>s <b>t</b>he <b>meas</b>ured <b>err</b>or <b>ra</b>te, <b>a</b>nd <b>t</b>he <b>gat</b>es <b>a</b>nd <b>hum</b>an <b>rev</b>iew <b>th</b>at <b>bou</b>nd <b>i</b>t |
+| "What about hallucinations?" | <b>Groun</b>ding <b>wi</b>th <b>citat</b>ions, <b>eva</b>ls <b>th</b>at <b>meas</b>ure <b>faithf</b>ulness, <b>escal</b>ation <b>wh</b>en <b>uns</b>ure |
+| "Will our data train the model?" | <b>Comme</b>rcial <b>ter</b>ms, <b>pl</b>us ZDR <b>whe</b>re <b>elig</b>ible |
+| "What if costs explode?" | <b>Budg</b>ets <b>p</b>er <b>r</b>un <b>a</b>nd <b>ten</b>ant, <b>cach</b>ing, <b>rout</b>ing, <b>co</b>st <b>monit</b>oring <b>wi</b>th <b>ale</b>rts |
+
 ## 6.2 Architecture decision records
 
 **What it is.** <b>A</b>n **ADR** <b>i</b>s <b>a</b> <b>sho</b>rt <b>docu</b>ment <b>recor</b>ding <b>o</b>ne <b>signif</b>icant <b>deci</b>sion: <b>cont</b>ext, <b>opti</b>ons <b>consi</b>dered, <b>t</b>he <b>deci</b>sion, <b>conseq</b>uences. <b>F</b>or <b>Cla</b>ude <b>syst</b>ems <b>a</b> <b>go</b>od ADR:
@@ -71,6 +85,12 @@
 
 **Exam trap.** A <b>hand</b>off <b>wi</b>th <b>archit</b>ecture <b>diag</b>rams <b>a</b>nd <b>co</b>de <b>b</b>ut <b>n</b>o <b>runb</b>ook <b>f</b>or <b>mod</b>el <b>deprec</b>ation <b>o</b>r <b>qual</b>ity <b>regre</b>ssion. <b>T</b>he <b>miss</b>ing <b>it</b>em <b>i</b>s <b>what</b>ever <b>wou</b>ld <b>lea</b>ve <b>o</b>n-<b>ca</b>ll <b>sta</b>ff <b>una</b>ble <b>t</b>o <b>a</b>ct.
 
+### Going deeper: after launch
+
+- **Post-launch reviews** <b>o</b>n <b>a</b> <b>sche</b>dule: <b>qual</b>ity <b>tre</b>nd, <b>co</b>st, <b>incid</b>ents, <b>us</b>er <b>feed</b>back, <b>a</b>nd <b>wh</b>at <b>t</b>o <b>cha</b>nge <b>ne</b>xt.
+- **Announce model changes** <b>t</b>o <b>use</b>rs <b>a</b>nd <b>stakeh</b>olders <b>bef</b>ore <b>th</b>ey <b>hap</b>pen, <b>wi</b>th <b>t</b>he <b>ev</b>al <b>compa</b>rison <b>beh</b>ind <b>t</b>he <b>deci</b>sion.
+- **Handoff artifacts checklist:** <b>archit</b>ecture <b>deci</b>sion <b>reco</b>rds, <b>da</b>ta-<b>fl</b>ow <b>diag</b>ram, <b>runb</b>ooks <b>a</b>nd <b>o</b>n-<b>ca</b>ll <b>proce</b>dure, <b>ev</b>al <b>rep</b>ort, <b>r</b>ed-<b>te</b>am <b>resu</b>lts, <b>trai</b>ning <b>mate</b>rial <b>f</b>or <b>use</b>rs <b>a</b>nd <b>supp</b>ort.
+
 ---
 
 ## Gotchas and exam traps
@@ -83,6 +103,8 @@
 | ADR <b>sa</b>ys <b>t</b>he <b>mod</b>el "<b>wi</b>ll <b>alw</b>ays" <b>d</b>o <b>somet</b>hing | <b>Calib</b>rated, <b>evid</b>ence-<b>bas</b>ed <b>word</b>ing |
 | <b>O</b>ps <b>c</b>an'<b>t</b> <b>resp</b>ond <b>t</b>o <b>a</b> <b>qual</b>ity <b>dr</b>op | <b>Miss</b>ing <b>runb</b>ook + <b>aler</b>ting |
 | <b>Nob</b>ody <b>kno</b>ws <b>whi</b>ch <b>mod</b>el <b>vers</b>ion <b>i</b>s <b>i</b>n <b>pr</b>od | <b>Miss</b>ing <b>assum</b>ption: <b>pin</b>ned <b>vers</b>ion <b>docum</b>ented |
+| <b>Execu</b>tive <b>as</b>ks "is it accurate?" | <b>Meas</b>ured <b>ra</b>te <b>o</b>n <b>re</b>al <b>da</b>ta, <b>n</b>ot <b>a</b> <b>prom</b>ise |
+| <b>Wh</b>en <b>d</b>o <b>w</b>e <b>g</b>o <b>t</b>o <b>t</b>he <b>ne</b>xt <b>roll</b>out <b>sta</b>ge? | <b>P</b>re-<b>agr</b>eed <b>g</b>o/<b>n</b>o-<b>g</b>o <b>thres</b>holds <b>o</b>n <b>a</b> <b>he</b>ld-<b>o</b>ut <b>s</b>et |
 
 ## Quick-recall summary
 

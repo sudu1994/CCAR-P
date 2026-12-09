@@ -78,6 +78,18 @@
 - "<b>A</b>dd <b>a</b> <b>big</b>ger <b>mod</b>el" <b>doe</b>sn'<b>t</b> <b>f</b>ix <b>a</b> <b>throu</b>ghput <b>bottl</b>eneck. <b>Queu</b>eing, <b>batc</b>hing, <b>cach</b>ing <b>o</b>r <b>ti</b>er <b>rout</b>ing <b>d</b>o.
 - A <b>sin</b>gle <b>age</b>nt <b>hold</b>ing <b>re</b>ad <b>acc</b>ess <b>t</b>o <b>untru</b>sted <b>da</b>ta **and** <b>wri</b>te <b>acc</b>ess <b>t</b>o <b>sensi</b>tive <b>syst</b>ems <b>i</b>s <b>t</b>he <b>tru</b>st <b>fail</b>ure <b>poi</b>nt (<b>t</b>he "<b>let</b>hal <b>combin</b>ation"). <b>Spl</b>it <b>privi</b>leges.
 
+### Going deeper: multi-tenant systems
+
+**Multi-tenant** <b>mea</b>ns <b>o</b>ne <b>sys</b>tem <b>ser</b>ves <b>ma</b>ny <b>custo</b>mers (<b>tena</b>nts) <b>who</b>se <b>da</b>ta <b>mu</b>st <b>nev</b>er <b>m</b>ix. <b>Eve</b>ry <b>lay</b>er <b>nee</b>ds <b>i</b>ts <b>o</b>wn <b>ten</b>ant <b>boun</b>dary:
+
+- **Retrieval:** <b>fil</b>ter <b>b</b>y <b>ten</b>ant **before** <b>sea</b>rch <b>ru</b>ns, <b>n</b>ot <b>b</b>y <b>hid</b>ing <b>resu</b>lts <b>after</b>wards. <b>A</b> <b>po</b>st-<b>fil</b>ter <b>sti</b>ll <b>le</b>ts <b>oth</b>er <b>tena</b>nts' <b>te</b>xt <b>in</b>to <b>t</b>he <b>pro</b>mpt.
+- **Memory and state:** <b>sepa</b>rate <b>sto</b>res <b>o</b>r <b>sepa</b>rate <b>pat</b>hs <b>p</b>er <b>ten</b>ant; <b>t</b>he <b>age</b>nt <b>nev</b>er <b>ge</b>ts <b>a</b> <b>pa</b>th <b>i</b>t <b>cou</b>ld <b>wa</b>lk <b>o</b>ut <b>o</b>f.
+- **Tools and MCP:** <b>ea</b>ch <b>ca</b>ll <b>ru</b>ns <b>o</b>n <b>t</b>he <b>e</b>nd <b>us</b>er'<b>s</b> <b>iden</b>tity, <b>s</b>o <b>t</b>he <b>downs</b>tream <b>sys</b>tem <b>enfo</b>rces <b>i</b>ts <b>o</b>wn <b>permis</b>sions.
+- **Limits and cost:** <b>ra</b>te <b>lim</b>its <b>a</b>nd <b>budg</b>ets <b>p</b>er <b>ten</b>ant, <b>s</b>o <b>o</b>ne <b>noi</b>sy <b>ten</b>ant <b>c</b>an'<b>t</b> <b>sta</b>rve <b>t</b>he <b>re</b>st, <b>a</b>nd <b>co</b>st <b>attri</b>buted <b>p</b>er <b>ten</b>ant <b>f</b>or <b>bill</b>ing.
+- **Logs:** <b>t</b>ag <b>eve</b>ry <b>tra</b>ce <b>wi</b>th <b>t</b>he <b>ten</b>ant; <b>red</b>act <b>bef</b>ore <b>lo</b>gs <b>lea</b>ve <b>t</b>he <b>ten</b>ant <b>boun</b>dary.
+
+<b>Ex</b>am <b>trig</b>ger: "customer A saw a snippet from customer B's document" → <b>ten</b>ant <b>fil</b>ter <b>appl</b>ied <b>t</b>oo <b>la</b>te, <b>o</b>r <b>a</b> <b>sha</b>red <b>ind</b>ex <b>with</b>out <b>p</b>er-<b>ten</b>ant <b>filte</b>ring.
+
 ## 1.3 Architectural pattern selection
 
 **What it is.** <b>Cho</b>ose <b>h</b>ow <b>mu</b>ch <b>cont</b>rol <b>sta</b>ys <b>i</b>n <b>co</b>de <b>v</b>s <b>wi</b>th <b>t</b>he <b>mod</b>el. <b>Fu</b>ll <b>defini</b>tions <b>a</b>re <b>i</b>n [<b>bas</b>ics: <b>work</b>flow <b>v</b>s <b>age</b>nt](00-claude-basics.md#workflow-vs-agent-vs-augmented-llm).
@@ -105,6 +117,21 @@
 - <b>Scen</b>ario <b>sa</b>ys "<b>ste</b>ps <b>a</b>re <b>fix</b>ed <b>a</b>nd <b>audi</b>tors <b>ne</b>ed <b>t</b>o <b>tra</b>ce <b>eve</b>ry <b>deci</b>sion" → **workflow**, <b>n</b>ot <b>age</b>nt.
 - <b>Scen</b>ario <b>sa</b>ys "<b>sa</b>me <b>exper</b>tise <b>reu</b>sed <b>b</b>y <b>ma</b>ny <b>tea</b>ms, <b>wi</b>th <b>cent</b>ral <b>rev</b>iew" → **Skills-based**.
 - <b>A</b>n "<b>age</b>nt" <b>f</b>or <b>a</b> <b>determi</b>nistic <b>thr</b>ee-<b>st</b>ep <b>j</b>ob <b>i</b>s <b>ov</b>er-<b>engine</b>ering: <b>mo</b>re <b>co</b>st, <b>late</b>ncy <b>a</b>nd <b>fail</b>ure <b>mod</b>es.
+
+### Going deeper: the full pattern ladder
+
+<b>Sta</b>rt <b>a</b>t <b>t</b>he <b>t</b>op <b>a</b>nd <b>mo</b>ve <b>do</b>wn <b>on</b>ly <b>wh</b>en <b>y</b>ou <b>c</b>an <b>na</b>me <b>t</b>he <b>rea</b>son. <b>Mul</b>ti-<b>age</b>nt <b>i</b>s <b>a</b>n <b>optimi</b>zation, <b>n</b>ot <b>a</b> <b>star</b>ting <b>poi</b>nt.
+
+| <b>Patt</b>ern | <b>H</b>ow <b>i</b>t <b>wor</b>ks | <b>Cho</b>ose <b>i</b>t <b>wh</b>en | <b>Wat</b>ch <b>o</b>ut <b>f</b>or |
+|---|---|---|---|
+| **Single-agent tool loop** | <b>O</b>ne <b>mod</b>el, <b>a</b> <b>s</b>et <b>o</b>f <b>too</b>ls, <b>loo</b>ped <b>unt</b>il <b>a</b> <b>st</b>op <b>condi</b>tion | <b>Defa</b>ult <b>f</b>or <b>mo</b>st <b>agen</b>tic <b>wo</b>rk | <b>T</b>oo <b>ma</b>ny <b>too</b>ls <b>i</b>n <b>o</b>ne <b>age</b>nt (<b>s</b>ee 3.7) |
+| **Orchestrator–worker** | <b>A</b> <b>le</b>ad <b>age</b>nt <b>spl</b>its <b>t</b>he <b>j</b>ob, <b>work</b>ers <b>r</b>un <b>t</b>he <b>par</b>ts <b>i</b>n <b>para</b>llel, <b>t</b>he <b>le</b>ad <b>mer</b>ges (<b>s</b>ee 1.4) | <b>T</b>he <b>wo</b>rk <b>spl</b>its <b>in</b>to <b>indepe</b>ndent <b>par</b>ts | <b>Over</b>head <b>wh</b>en <b>o</b>ne <b>lo</b>op <b>wou</b>ld <b>fin</b>ish <b>ju</b>st <b>a</b>s <b>fa</b>st <b>f</b>or <b>le</b>ss |
+| **Planner–executor** | <b>A</b> <b>str</b>ong <b>mod</b>el <b>wri</b>tes <b>a</b>n <b>expl</b>icit <b>st</b>ep-<b>b</b>y-<b>st</b>ep <b>pl</b>an (<b>oft</b>en <b>struc</b>tured <b>out</b>put); <b>a</b> <b>chea</b>per <b>mod</b>el <b>ru</b>ns <b>ea</b>ch <b>st</b>ep | <b>Plan</b>ning <b>i</b>s <b>t</b>he <b>ha</b>rd <b>pa</b>rt; <b>ea</b>ch <b>st</b>ep <b>i</b>s <b>che</b>ap <b>a</b>nd <b>check</b>able | <b>Exec</b>utor <b>improv</b>ising <b>pa</b>st <b>a</b> <b>fai</b>led <b>st</b>ep: <b>r</b>e-<b>pl</b>an <b>inst</b>ead |
+| **Peer / swarm** | <b>Speci</b>alist <b>age</b>nts <b>ta</b>lk <b>t</b>o <b>ea</b>ch <b>oth</b>er <b>wi</b>th <b>n</b>o <b>le</b>ad | <b>Rar</b>ely, <b>i</b>n <b>produ</b>ction | <b>Coordi</b>nation <b>co</b>st, <b>loo</b>ps, <b>ve</b>ry <b>ha</b>rd <b>trac</b>ing. <b>Pre</b>fer <b>orches</b>trator–<b>wor</b>ker |
+
+**Long-horizon agents** <b>r</b>un <b>f</b>or <b>hou</b>rs. <b>Th</b>ey <b>ne</b>ed **checkpoints** (<b>sav</b>ed <b>sta</b>te, <b>s</b>o <b>a</b> <b>cra</b>sh <b>resu</b>mes <b>inst</b>ead <b>o</b>f <b>resta</b>rting), <b>prog</b>ress <b>not</b>es <b>ke</b>pt **outside** <b>t</b>he <b>cont</b>ext <b>win</b>dow (<b>a</b> <b>mem</b>ory <b>fi</b>le), <b>compa</b>ction <b>a</b>s <b>t</b>he <b>conver</b>sation <b>gro</b>ws, <b>a</b>nd <b>ha</b>rd <b>budg</b>ets.
+
+**Bound every loop.** <b>Ea</b>ch <b>age</b>nt <b>nee</b>ds <b>ha</b>rd <b>sto</b>ps: <b>a</b> <b>maxi</b>mum <b>num</b>ber <b>o</b>f <b>itera</b>tions, <b>a</b> <b>tok</b>en <b>o</b>r <b>co</b>st <b>bud</b>get <b>p</b>er <b>r</b>un, <b>a</b> <b>wa</b>ll-<b>clo</b>ck <b>lim</b>it, <b>a</b>nd <b>a</b> <b>circ</b>uit <b>brea</b>ker <b>th</b>at <b>sto</b>ps <b>aft</b>er <b>repe</b>ated <b>to</b>ol <b>err</b>ors. <b>Ex</b>am <b>trig</b>ger: "the agent ran all night and burned the monthly budget" → <b>n</b>o <b>lo</b>op <b>bou</b>nds.
 
 ## 1.4 Orchestrator and subagent decomposition
 
@@ -174,6 +201,22 @@
 - <b>Mana</b>ged <b>Age</b>nts <b>sto</b>res <b>sess</b>ion <b>sta</b>te <b>ser</b>ver-<b>si</b>de. <b>I</b>f <b>t</b>he <b>st</b>em <b>sa</b>ys "<b>n</b>o <b>conver</b>sation <b>da</b>ta <b>m</b>ay <b>pers</b>ist <b>outs</b>ide <b>o</b>ur <b>enviro</b>nment", <b>i</b>t'<b>s</b> <b>rul</b>ed <b>o</b>ut.
 - "<b>Fast</b>est <b>acc</b>ess <b>t</b>o <b>n</b>ew <b>feat</b>ures" <b>alo</b>ne <b>doe</b>sn'<b>t</b> <b>be</b>at <b>a</b> <b>leg</b>al <b>const</b>raint.
 
+### Going deeper: running Claude on a cloud platform
+
+| | **Amazon Bedrock** | **Google Cloud (Vertex AI)** | **Anthropic API (first-party)** |
+|---|---|---|---|
+| <b>Au</b>th | AWS IAM <b>rol</b>es; <b>n</b>o <b>Anthr</b>opic API <b>k</b>ey | <b>Goo</b>gle <b>serv</b>ice <b>acco</b>unts <b>a</b>nd IAM | <b>Anthr</b>opic API <b>k</b>ey / <b>works</b>pace |
+| <b>Priv</b>ate <b>netw</b>ork | **PrivateLink** <b>kee</b>ps <b>traf</b>fic <b>ins</b>ide <b>yo</b>ur VPC | **VPC Service Controls** <b>fen</b>ce <b>o</b>ff <b>t</b>he <b>proj</b>ect <b>agai</b>nst <b>da</b>ta <b>exfilt</b>ration | <b>Pub</b>lic <b>endp</b>oint |
+| <b>Aud</b>it | <b>Cloud</b>Trail | <b>Clo</b>ud <b>Aud</b>it <b>Lo</b>gs, <b>Clo</b>ud <b>Logg</b>ing <b>a</b>nd <b>Monit</b>oring | <b>Cons</b>ole <b>usa</b>ge <b>da</b>ta, <b>yo</b>ur <b>o</b>wn <b>lo</b>gs |
+| <b>Ext</b>ra <b>lay</b>ers | <b>Bedr</b>ock <b>Guard</b>rails <b>c</b>an <b>s</b>it <b>aro</b>und <b>t</b>he <b>mod</b>el | <b>Nat</b>ive <b>Goo</b>gle <b>Clo</b>ud <b>tool</b>ing | <b>New</b>est <b>feat</b>ures <b>fir</b>st |
+| <b>Capa</b>city | **Cross-region inference profiles** <b>spr</b>ead <b>lo</b>ad <b>acr</b>oss <b>regi</b>ons | <b>Regi</b>onal <b>a</b>nd <b>glo</b>bal <b>endpo</b>ints | <b>Anthr</b>opic-<b>mana</b>ged |
+
+- **Model IDs differ** <b>acr</b>oss <b>t</b>he <b>thr</b>ee. <b>Co</b>de <b>th</b>at <b>ha</b>rd-<b>cod</b>es <b>t</b>he <b>fir</b>st-<b>par</b>ty ID <b>bre</b>aks <b>o</b>n <b>Bedr</b>ock <b>o</b>r <b>Ver</b>tex. <b>A</b> <b>freq</b>uent <b>tr</b>ap.
+- **Cross-region inference** <b>rai</b>ses <b>capa</b>city, <b>b</b>ut <b>yo</b>ur <b>requ</b>ests <b>m</b>ay <b>b</b>e <b>ser</b>ved <b>i</b>n <b>anot</b>her <b>reg</b>ion. <b>Che</b>ck <b>th</b>at <b>eve</b>ry <b>reg</b>ion <b>i</b>n <b>t</b>he <b>prof</b>ile <b>mee</b>ts <b>t</b>he <b>resid</b>ency <b>requir</b>ement.
+- **Feature lag:** <b>n</b>ew <b>feat</b>ures <b>a</b>nd <b>mod</b>els <b>oft</b>en <b>rea</b>ch <b>t</b>he <b>fir</b>st-<b>par</b>ty API <b>fir</b>st. <b>I</b>f <b>t</b>he <b>scen</b>ario <b>nee</b>ds <b>a</b> <b>bra</b>nd-<b>n</b>ew <b>feat</b>ure *<b>a</b>nd* <b>mu</b>st <b>st</b>ay <b>i</b>n-<b>clo</b>ud, <b>t</b>he <b>hon</b>est <b>ans</b>wer <b>m</b>ay <b>b</b>e <b>t</b>o <b>wa</b>it <b>o</b>r <b>acc</b>ept <b>a</b> <b>worka</b>round.
+- **Multi-cloud gateway:** <b>o</b>ne <b>inte</b>rnal <b>endp</b>oint <b>th</b>at <b>rou</b>tes <b>t</b>o <b>fir</b>st-<b>par</b>ty, <b>Bedr</b>ock <b>o</b>r <b>Ver</b>tex. <b>I</b>t <b>centra</b>lizes <b>ke</b>ys, <b>logg</b>ing, <b>budg</b>ets <b>a</b>nd <b>fall</b>back. <b>A</b>ny <b>fall</b>back <b>tar</b>get <b>mu</b>st <b>me</b>et <b>t</b>he **same** <b>resid</b>ency <b>a</b>nd <b>reten</b>tion <b>rul</b>es <b>a</b>s <b>t</b>he <b>prim</b>ary.
+- **Rolling out a new model version:** <b>availa</b>bility <b>lan</b>ds <b>a</b>t <b>diffe</b>rent <b>tim</b>es <b>p</b>er <b>plat</b>form <b>a</b>nd <b>p</b>er <b>reg</b>ion. <b>Conf</b>irm <b>acc</b>ess <b>i</b>n <b>t</b>he <b>tar</b>get <b>reg</b>ion, <b>p</b>in <b>t</b>he <b>exa</b>ct <b>vers</b>ion, <b>can</b>ary, <b>th</b>en <b>wid</b>en.
+
 ---
 
 ## Gotchas and exam traps
@@ -192,6 +235,12 @@
 | <b>Throu</b>ghput <b>colla</b>pses <b>a</b>t <b>pe</b>ak | <b>Queu</b>eing, <b>batc</b>hing, <b>ti</b>er <b>rout</b>ing; <b>n</b>ot <b>a</b> <b>big</b>ger <b>mod</b>el |
 | <b>Untru</b>sted <b>inp</b>ut + <b>privi</b>leged <b>too</b>ls <b>i</b>n <b>o</b>ne <b>age</b>nt | <b>Spl</b>it <b>privi</b>leges; <b>th</b>at'<b>s</b> <b>t</b>he <b>fir</b>st <b>fail</b>ure <b>poi</b>nt |
 | <b>Chea</b>per <b>mod</b>el, <b>mo</b>re <b>retr</b>ies | <b>Comp</b>are <b>co</b>st <b>p</b>er **completed** <b>ta</b>sk |
+| <b>Age</b>nt <b>r</b>an <b>a</b>ll <b>nig</b>ht, <b>hu</b>ge <b>bi</b>ll | <b>Miss</b>ing <b>lo</b>op <b>bou</b>nds: <b>m</b>ax <b>itera</b>tions, <b>bud</b>get, <b>wa</b>ll <b>clo</b>ck, <b>circ</b>uit <b>brea</b>ker |
+| <b>Cust</b>omer <b>A</b> <b>s</b>aw <b>cust</b>omer <b>B</b>'<b>s</b> <b>da</b>ta | <b>Ten</b>ant <b>fil</b>ter <b>bef</b>ore <b>retri</b>eval; <b>p</b>er-<b>ten</b>ant <b>sto</b>res <b>a</b>nd <b>iden</b>tity |
+| <b>Plan</b>ning <b>i</b>s <b>ha</b>rd, <b>ste</b>ps <b>a</b>re <b>sim</b>ple <b>a</b>nd <b>check</b>able | <b>Plan</b>ner–<b>exec</b>utor |
+| <b>Pe</b>er <b>age</b>nts <b>talk</b>ing <b>i</b>n <b>circ</b>les | <b>Repl</b>ace <b>wi</b>th <b>orches</b>trator–<b>wor</b>ker |
+| <b>Wor</b>ks <b>o</b>n <b>fir</b>st-<b>par</b>ty, <b>fai</b>ls <b>o</b>n <b>Bedr</b>ock | <b>Mod</b>el <b>I</b>Ds <b>dif</b>fer <b>p</b>er <b>plat</b>form |
+| <b>Fall</b>back <b>t</b>o <b>anot</b>her <b>reg</b>ion <b>o</b>r <b>clo</b>ud | <b>Mu</b>st <b>me</b>et <b>t</b>he <b>sa</b>me <b>resid</b>ency <b>a</b>nd <b>reten</b>tion <b>rul</b>es |
 
 ## Quick-recall summary
 

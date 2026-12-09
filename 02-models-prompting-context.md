@@ -54,6 +54,10 @@
 
 **Exam traps.** "<b>U</b>se <b>t</b>he <b>bigg</b>est <b>mod</b>el <b>t</b>o <b>b</b>e <b>sa</b>fe" <b>fai</b>ls <b>a</b> <b>co</b>st <b>o</b>r <b>late</b>ncy <b>ceil</b>ing. "<b>U</b>se <b>t</b>he <b>smal</b>lest <b>t</b>o <b>sa</b>ve <b>mon</b>ey" <b>with</b>out <b>ev</b>al <b>evid</b>ence <b>fai</b>ls <b>t</b>he <b>qual</b>ity <b>flo</b>or. <b>T</b>he <b>rig</b>ht <b>ans</b>wer <b>nam</b>es <b>a</b> <b>const</b>raint <b>ea</b>ch <b>reje</b>cted <b>opt</b>ion <b>bre</b>aks.
 
+### Going deeper: model routing
+
+**Routing** <b>sen</b>ds <b>ea</b>ch <b>requ</b>est <b>t</b>o <b>t</b>he <b>chea</b>pest <b>mod</b>el <b>th</b>at <b>c</b>an <b>han</b>dle <b>i</b>t. <b>A</b> <b>com</b>mon <b>sha</b>pe: <b>a</b> <b>sma</b>ll <b>mod</b>el <b>class</b>ifies <b>o</b>r <b>tria</b>ges, <b>a</b> <b>m</b>id-<b>ti</b>er <b>mod</b>el <b>do</b>es <b>mo</b>st <b>o</b>f <b>t</b>he <b>wo</b>rk, <b>a</b>nd <b>t</b>he <b>t</b>op <b>ti</b>er <b>i</b>s <b>cal</b>led <b>on</b>ly <b>wh</b>en <b>t</b>he <b>m</b>id-<b>ti</b>er <b>fla</b>gs <b>l</b>ow <b>confi</b>dence <b>o</b>r <b>t</b>he <b>ta</b>sk <b>i</b>s <b>kno</b>wn <b>t</b>o <b>b</b>e <b>ha</b>rd. <b>T</b>he <b>rou</b>ter <b>its</b>elf <b>mu</b>st <b>b</b>e <b>che</b>ap <b>a</b>nd <b>i</b>s <b>evalu</b>ated <b>li</b>ke <b>a</b>ny <b>oth</b>er <b>compo</b>nent (<b>h</b>ow <b>oft</b>en <b>do</b>es <b>i</b>t <b>se</b>nd <b>ha</b>rd <b>cas</b>es <b>t</b>o <b>t</b>he <b>sma</b>ll <b>mod</b>el?). <b>Jud</b>ge <b>i</b>t <b>b</b>y **cost per correct outcome**, <b>n</b>ot <b>co</b>st <b>p</b>er <b>tok</b>en: <b>a</b> <b>chea</b>per <b>mod</b>el <b>th</b>at <b>fai</b>ls <b>a</b>nd <b>retr</b>ies <b>c</b>an <b>co</b>st <b>mo</b>re.
+
 ## 2.2 System prompt diagnosis and revision
 
 `[also: AIP]`
@@ -132,6 +136,18 @@
 - <b>Reord</b>ering <b>too</b>ls <b>p</b>er <b>requ</b>est <b>bre</b>aks <b>t</b>he <b>cac</b>he; <b>ke</b>ep <b>to</b>ol <b>ord</b>er <b>fix</b>ed.
 - A <b>pro</b>mpt <b>t</b>oo <b>sho</b>rt <b>t</b>o <b>cac</b>he: <b>cach</b>ing <b>w</b>on'<b>t</b> <b>he</b>lp; <b>red</b>uce <b>tok</b>ens <b>o</b>r <b>acc</b>ept <b>i</b>t.
 
+### Going deeper: caching mechanics and break-even
+
+- **What gets cached** <b>i</b>s <b>t</b>he <b>pro</b>mpt **prefix** <b>u</b>p <b>t</b>o <b>a</b> <b>break</b>point, <b>i</b>n <b>th</b>is <b>ord</b>er: <b>too</b>ls → <b>sys</b>tem <b>pro</b>mpt → <b>mess</b>ages. <b>Chan</b>ging <b>anyt</b>hing <b>earl</b>ier <b>invali</b>dates <b>every</b>thing <b>aft</b>er <b>i</b>t. <b>Th</b>at'<b>s</b> <b>w</b>hy <b>vola</b>tile <b>cont</b>ent (<b>dat</b>es, <b>us</b>er <b>nam</b>es) <b>go</b>es **last**.
+- **Breakpoints:** <b>u</b>p <b>t</b>o 4 <b>p</b>er <b>requ</b>est. <b>Bel</b>ow <b>a</b> <b>mod</b>el-<b>spec</b>ific <b>mini</b>mum <b>len</b>gth, <b>noth</b>ing <b>i</b>s <b>cac</b>hed.
+- **Lifetime:** 5 <b>minu</b>tes <b>b</b>y <b>defa</b>ult, <b>refre</b>shed <b>o</b>n <b>eve</b>ry <b>h</b>it. <b>A</b> 1-<b>ho</b>ur <b>opt</b>ion <b>exi</b>sts <b>f</b>or <b>pref</b>ixes <b>reu</b>sed <b>le</b>ss <b>oft</b>en.
+- **Price relative to normal input tokens:** <b>writ</b>ing <b>cos</b>ts **1.25×** (5-<b>min</b>ute) <b>o</b>r **2×** (1-<b>ho</b>ur); <b>read</b>ing <b>cos</b>ts **0.1×** <b>o</b>n <b>mo</b>st <b>mod</b>els (<b>a</b> <b>f</b>ew <b>t</b>op-<b>ti</b>er <b>mod</b>els <b>cha</b>rge <b>ev</b>en <b>le</b>ss).
+- **Break-even:** <b>a</b> 5-<b>min</b>ute <b>cac</b>he <b>pa</b>ys <b>o</b>ff <b>aft</b>er **one** <b>r</b>e-<b>re</b>ad (1.25 + 0.1 < 2). <b>A</b> 1-<b>ho</b>ur <b>cac</b>he <b>nee</b>ds <b>abo</b>ut **two** <b>r</b>e-<b>rea</b>ds. <b>Cach</b>ing <b>somet</b>hing <b>th</b>at <b>i</b>s <b>nev</b>er <b>r</b>e-<b>re</b>ad <b>on</b>ly <b>ad</b>ds <b>co</b>st.
+- **Batch + caching:** <b>t</b>he <b>disco</b>unts <b>sta</b>ck, <b>b</b>ut <b>bat</b>ch <b>requ</b>ests <b>r</b>un <b>when</b>ever <b>t</b>he <b>sys</b>tem <b>sched</b>ules <b>th</b>em, <b>s</b>o <b>hi</b>ts <b>a</b>re <b>le</b>ss <b>predic</b>table. <b>T</b>he 1-<b>ho</b>ur <b>life</b>time <b>hel</b>ps.
+- **Measure it:** <b>respo</b>nses <b>rep</b>ort <b>cac</b>he-<b>wri</b>te <b>a</b>nd <b>cac</b>he-<b>re</b>ad <b>tok</b>ens <b>separ</b>ately. <b>A</b> <b>fall</b>ing <b>h</b>it <b>ra</b>te <b>i</b>s <b>a</b> <b>regre</b>ssion <b>t</b>o <b>ale</b>rt <b>o</b>n.
+
+**Memory vs caching (trap).** <b>Cach</b>ing <b>mak</b>es <b>r</b>e-<b>read</b>ing <b>t</b>he **same prefix** <b>chea</b>per <b>f</b>or <b>minu</b>tes. <b>T</b>he <b>mem</b>ory <b>to</b>ol <b>kee</b>ps **facts** <b>acr</b>oss <b>sess</b>ions. <b>Diffe</b>rent <b>prob</b>lems.
+
 ## 2.6 Reasoning effort and context lifecycle
 
 `[also: CCDV-P]`
@@ -155,6 +171,25 @@
 - <b>Compa</b>ction <b>alo</b>ne <b>f</b>or <b>a</b> <b>ta</b>sk <b>th</b>at <b>nee</b>ds <b>exa</b>ct <b>earl</b>ier <b>figu</b>res (<b>f</b>or <b>exam</b>ple <b>a</b> <b>reconci</b>liation) → <b>pers</b>ist <b>t</b>he <b>exa</b>ct <b>da</b>ta <b>i</b>n <b>mem</b>ory <b>o</b>r <b>fil</b>es.
 - <b>Clea</b>ring <b>to</b>ol <b>resu</b>lts <b>th</b>at <b>c</b>an'<b>t</b> <b>b</b>e <b>r</b>e-<b>fetc</b>hed (<b>a</b> <b>o</b>ne-<b>ti</b>me <b>eve</b>nt <b>payl</b>oad) <b>los</b>es <b>da</b>ta.
 
+### Going deeper: extended and interleaved thinking
+
+- **What it is:** <b>t</b>he <b>mod</b>el <b>wri</b>tes <b>i</b>ts <b>reaso</b>ning <b>i</b>n `thinking` <b>blo</b>cks <b>bef</b>ore <b>t</b>he <b>ans</b>wer. <b>Y</b>ou <b>cont</b>rol <b>h</b>ow <b>mu</b>ch: <b>old</b>er API <b>vers</b>ions <b>u</b>se <b>a</b> `budget_tokens` <b>c</b>ap (<b>a</b> <b>so</b>ft <b>lim</b>it; <b>t</b>he <b>mod</b>el <b>m</b>ay <b>st</b>op <b>ear</b>ly); <b>new</b>er <b>mod</b>els <b>u</b>se <b>adap</b>tive <b>thin</b>king <b>wi</b>th <b>t</b>he <b>eff</b>ort <b>sett</b>ing.
+- **Billing:** <b>thin</b>king <b>tok</b>ens <b>a</b>re <b>bil</b>led <b>a</b>s **output** <b>tok</b>ens, <b>a</b>nd <b>th</b>ey <b>cou</b>nt <b>tow</b>ard <b>t</b>he <b>m</b>ax-<b>tok</b>ens <b>lim</b>it.
+- **Signatures (trap):** <b>thin</b>king <b>blo</b>cks <b>co</b>me <b>ba</b>ck <b>wi</b>th <b>a</b>n <b>encry</b>pted <b>signa</b>ture. <b>Wh</b>en <b>y</b>ou <b>cont</b>inue <b>a</b> <b>to</b>ol-<b>u</b>se <b>tu</b>rn <b>y</b>ou <b>mu</b>st <b>se</b>nd <b>th</b>em <b>ba</b>ck **unchanged**. <b>Drop</b>ping <b>o</b>r <b>edit</b>ing <b>th</b>em <b>cau</b>ses <b>a</b>n <b>err</b>or.
+- **Interleaved thinking:** <b>t</b>he <b>mod</b>el <b>thi</b>nks **between** <b>to</b>ol <b>cal</b>ls, <b>reaso</b>ning <b>abo</b>ut <b>ea</b>ch <b>res</b>ult <b>bef</b>ore <b>choo</b>sing <b>t</b>he <b>ne</b>xt <b>ca</b>ll. <b>Valu</b>able <b>f</b>or <b>age</b>nts.
+- **Tool choice:** <b>wi</b>th <b>man</b>ual <b>exte</b>nded <b>thin</b>king, <b>y</b>ou <b>c</b>an'<b>t</b> <b>for</b>ce <b>to</b>ol <b>u</b>se; <b>on</b>ly `auto` <b>o</b>r `none` <b>wo</b>rk (`any` <b>o</b>r <b>a</b> <b>nam</b>ed <b>to</b>ol <b>retu</b>rns <b>a</b>n <b>err</b>or).
+- **Streaming:** <b>thin</b>king <b>arri</b>ves <b>bef</b>ore <b>t</b>he <b>ans</b>wer. <b>Str</b>eam <b>i</b>t, <b>o</b>r <b>sh</b>ow <b>prog</b>ress, <b>s</b>o <b>use</b>rs <b>ar</b>en'<b>t</b> <b>star</b>ing <b>a</b>t <b>noth</b>ing.
+- **When not to use it:** <b>classif</b>ication, <b>sho</b>rt <b>rewr</b>ites, <b>ch</b>it-<b>ch</b>at. <b>I</b>t <b>ad</b>ds <b>late</b>ncy <b>a</b>nd <b>co</b>st <b>wi</b>th <b>n</b>o <b>qual</b>ity <b>ga</b>in.
+- **Cache effect:** <b>chan</b>ging <b>thin</b>king <b>sett</b>ings <b>m</b>id-<b>conver</b>sation <b>c</b>an <b>inval</b>idate <b>cac</b>hed <b>mess</b>age <b>pref</b>ixes.
+
+### Going deeper: the memory tool
+
+<b>T</b>he <b>mem</b>ory <b>to</b>ol <b>le</b>ts <b>Cla</b>ude <b>re</b>ad <b>a</b>nd <b>wri</b>te <b>fil</b>es <b>i</b>n <b>a</b> <b>direc</b>tory **you** <b>ho</b>st (<b>cli</b>ent-<b>si</b>de), <b>s</b>o <b>fac</b>ts <b>surv</b>ive <b>acr</b>oss <b>sess</b>ions.
+
+- **Scope it** <b>p</b>er <b>us</b>er (<b>personal</b>ization) <b>o</b>r <b>p</b>er <b>proj</b>ect (<b>a</b> <b>lo</b>ng-<b>runn</b>ing <b>age</b>nt'<b>s</b> <b>prog</b>ress <b>not</b>es). <b>Nev</b>er <b>o</b>ne <b>sha</b>red <b>direc</b>tory <b>acr</b>oss <b>tena</b>nts.
+- **Keep it append-mostly and prune it.** <b>What</b>ever <b>Cla</b>ude <b>loa</b>ds <b>fr</b>om <b>mem</b>ory <b>sti</b>ll <b>cos</b>ts <b>cont</b>ext.
+- **Secure it:** <b>vali</b>date <b>pat</b>hs <b>s</b>o <b>t</b>he <b>age</b>nt <b>c</b>an'<b>t</b> <b>esc</b>ape <b>i</b>ts <b>direc</b>tory; <b>tre</b>at <b>wh</b>at'<b>s</b> <b>writ</b>ten <b>the</b>re <b>a</b>s <b>untru</b>sted <b>inp</b>ut <b>ne</b>xt <b>ti</b>me <b>i</b>t'<b>s</b> <b>re</b>ad.
+
 ---
 
 ## Gotchas and exam traps
@@ -171,6 +206,12 @@
 | <b>Sa</b>me <b>instru</b>ctions <b>co</b>py-<b>pas</b>ted <b>acr</b>oss <b>ma</b>ny <b>ap</b>ps | <b>Modu</b>lar <b>compo</b>nents / <b>Ski</b>lls |
 | <b>Age</b>nt <b>qual</b>ity <b>dro</b>ps <b>aft</b>er <b>hou</b>rs | <b>Cont</b>ext <b>lifec</b>ycle: <b>mem</b>ory + <b>clea</b>ring + <b>compa</b>ction |
 | <b>Age</b>nt <b>mu</b>st <b>reme</b>mber <b>decis</b>ions <b>acr</b>oss <b>sess</b>ions | <b>Mem</b>ory <b>to</b>ol (<b>secu</b>red, <b>sco</b>ped) |
+| <b>Thin</b>king + <b>to</b>ol <b>u</b>se <b>fai</b>ls <b>o</b>n <b>t</b>he <b>fol</b>low-<b>u</b>p <b>ca</b>ll | <b>Thin</b>king <b>blo</b>cks (<b>wi</b>th <b>signa</b>tures) <b>we</b>re <b>drop</b>ped <b>o</b>r <b>edi</b>ted; <b>se</b>nd <b>th</b>em <b>ba</b>ck <b>uncha</b>nged |
+| <b>Cac</b>he <b>wri</b>tes <b>hi</b>gh, <b>rea</b>ds <b>ne</b>ar <b>ze</b>ro | <b>Pre</b>fix <b>chan</b>ges <b>eve</b>ry <b>ca</b>ll, <b>o</b>r <b>cont</b>ent <b>i</b>s <b>nev</b>er <b>r</b>e-<b>re</b>ad |
+| <b>Rar</b>ely-<b>reu</b>sed <b>lo</b>ng <b>pre</b>fix | 1-<b>ho</b>ur <b>cac</b>he, <b>i</b>f <b>re</b>ad <b>a</b>t <b>lea</b>st <b>abo</b>ut <b>twi</b>ce |
+| <b>Ne</b>ed <b>fac</b>ts <b>acr</b>oss <b>sess</b>ions | <b>Mem</b>ory <b>to</b>ol, <b>n</b>ot <b>pro</b>mpt <b>cach</b>ing |
+| <b>For</b>ced <b>to</b>ol <b>ca</b>ll <b>wi</b>th <b>man</b>ual <b>thin</b>king <b>o</b>n | <b>Err</b>or; <b>on</b>ly `auto` <b>o</b>r `none` |
+| <b>Che</b>ap <b>mod</b>el <b>fai</b>ls <b>a</b>nd <b>retr</b>ies <b>a</b> <b>l</b>ot | <b>Rou</b>te <b>b</b>y <b>co</b>st <b>p</b>er <b>corr</b>ect <b>outc</b>ome, <b>n</b>ot <b>p</b>er <b>tok</b>en |
 
 ## Quick-recall summary
 

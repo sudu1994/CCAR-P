@@ -59,6 +59,24 @@
 - A <b>gene</b>ric <b>she</b>ll <b>o</b>r SQL <b>to</b>ol <b>whe</b>re <b>a</b> <b>nar</b>row <b>func</b>tion <b>wou</b>ld <b>d</b>o → <b>repl</b>ace; <b>i</b>t'<b>s</b> <b>bo</b>th <b>a</b> <b>secu</b>rity <b>ri</b>sk <b>a</b>nd <b>a</b> <b>cont</b>ext <b>co</b>st.
 - "<b>Mo</b>re <b>too</b>ls = <b>mo</b>re <b>capa</b>ble" <b>i</b>s <b>wro</b>ng: <b>overla</b>pping <b>too</b>ls <b>red</b>uce <b>selec</b>tion <b>accu</b>racy.
 
+### Going deeper: tool design and first-party tools
+
+**Tool choice modes** (`tool_choice`): `auto` (<b>defa</b>ult; <b>t</b>he <b>mod</b>el <b>deci</b>des), `any` (<b>mu</b>st <b>ca</b>ll <b>so</b>me <b>to</b>ol), `tool` (<b>mu</b>st <b>ca</b>ll <b>t</b>he <b>nam</b>ed <b>o</b>ne), `none` (<b>n</b>o <b>too</b>ls).
+
+**Parallel tool use:** <b>t</b>he <b>mod</b>el <b>c</b>an <b>a</b>sk <b>f</b>or <b>seve</b>ral <b>too</b>ls <b>i</b>n <b>o</b>ne <b>tu</b>rn. <b>Y</b>ou <b>mu</b>st <b>ret</b>urn **all** <b>t</b>he <b>resu</b>lts <b>toge</b>ther <b>i</b>n <b>t</b>he <b>ne</b>xt <b>mess</b>age. <b>Y</b>ou <b>c</b>an <b>swi</b>tch <b>th</b>is <b>o</b>ff <b>wh</b>en <b>cal</b>ls <b>mu</b>st <b>r</b>un <b>i</b>n <b>ord</b>er.
+
+**Tool sprawl:** <b>pa</b>st <b>roug</b>hly 20 <b>too</b>ls, <b>mod</b>els <b>pi</b>ck <b>t</b>he <b>wro</b>ng <b>o</b>ne <b>mo</b>re <b>oft</b>en <b>a</b>nd <b>eve</b>ry <b>defin</b>ition <b>cos</b>ts <b>cont</b>ext. <b>Pru</b>ne, <b>mer</b>ge <b>rela</b>ted <b>too</b>ls, <b>o</b>r <b>lo</b>ad <b>th</b>em <b>o</b>n <b>dem</b>and (3.7). **Descriptions are prompts:** <b>s</b>ay <b>wh</b>at <b>t</b>he <b>to</b>ol <b>do</b>es, <b>wh</b>en <b>t</b>o <b>u</b>se <b>i</b>t, <b>wh</b>en **not** <b>t</b>o, <b>a</b>nd <b>gi</b>ve <b>a</b>n <b>exam</b>ple <b>wh</b>en <b>a</b> <b>param</b>eter <b>i</b>sn'<b>t</b> <b>obvi</b>ous.
+
+**Errors:** <b>ret</b>urn <b>a</b> <b>to</b>ol <b>res</b>ult <b>mar</b>ked `is_error: true` <b>wi</b>th <b>a</b> <b>use</b>ful <b>mess</b>age ("customer ID not found; IDs look like C-12345"), <b>s</b>o <b>Cla</b>ude <b>c</b>an <b>corr</b>ect <b>its</b>elf <b>inst</b>ead <b>o</b>f <b>gues</b>sing.
+
+**Anthropic-defined tools.** <b>W</b>ho <b>ru</b>ns <b>t</b>he <b>to</b>ol <b>deci</b>des <b>w</b>ho <b>secu</b>res <b>i</b>t.
+
+| <b>Ru</b>ns <b>o</b>n <b>Anthr</b>opic'<b>s</b> <b>si</b>de (<b>ser</b>ver <b>too</b>ls) | <b>Ru</b>ns <b>o</b>n <b>yo</b>ur <b>si</b>de (<b>y</b>ou <b>exec</b>ute) |
+|---|---|
+| <b>W</b>eb <b>sea</b>rch, <b>w</b>eb <b>fet</b>ch, <b>co</b>de <b>execu</b>tion (<b>sandb</b>oxed) | <b>Ba</b>sh, <b>te</b>xt <b>edi</b>tor, <b>comp</b>uter <b>u</b>se (<b>mou</b>se, <b>keyb</b>oard, <b>screen</b>shots), <b>mem</b>ory |
+
+<b>T</b>he **Files API** <b>le</b>ts <b>y</b>ou <b>upl</b>oad <b>a</b> <b>docu</b>ment <b>on</b>ce <b>a</b>nd <b>ref</b>er <b>t</b>o <b>i</b>t <b>b</b>y ID <b>i</b>n <b>lat</b>er <b>requ</b>ests, <b>inst</b>ead <b>o</b>f <b>resen</b>ding <b>i</b>t.
+
 ## 3.2 Authentication and authorization posture
 
 `[also: SCS]`
@@ -142,6 +160,14 @@
 
 **Constraints to weigh.** **Latency** (<b>dir</b>ect <b>i</b>s <b>fast</b>est), **security** (<b>ea</b>ch <b>ser</b>ver <b>o</b>r <b>age</b>nt <b>i</b>s <b>a</b> <b>tru</b>st <b>boun</b>dary; <b>lea</b>st <b>privi</b>lege <b>p</b>er <b>h</b>op), **statefulness** (<b>do</b>es <b>t</b>he <b>conne</b>ction <b>ne</b>ed <b>sess</b>ion <b>sta</b>te? <b>state</b>less <b>dir</b>ect <b>cal</b>ls <b>a</b>re <b>simp</b>lest; <b>age</b>nt <b>hand</b>offs <b>ne</b>ed <b>a</b> <b>sta</b>te <b>cont</b>ract).
 
+### Going deeper: how MCP works in production
+
+- **Shape:** <b>t</b>he <b>ho</b>st <b>a</b>pp (<b>Cla</b>ude <b>Co</b>de, <b>Cla</b>ude <b>Desk</b>top, <b>yo</b>ur <b>age</b>nt) <b>ru</b>ns <b>o</b>ne MCP **client** <b>p</b>er **server**. <b>A</b> <b>ser</b>ver <b>off</b>ers **tools** (<b>acti</b>ons), **resources** (<b>da</b>ta <b>t</b>o <b>re</b>ad) <b>a</b>nd **prompts** (<b>reus</b>able <b>templ</b>ates).
+- **Transports:** **stdio** <b>f</b>or <b>a</b> <b>loc</b>al <b>ser</b>ver <b>star</b>ted <b>a</b>s <b>a</b> <b>subpr</b>ocess; **Streamable HTTP** <b>f</b>or <b>rem</b>ote <b>serv</b>ers (<b>t</b>he <b>recomm</b>ended <b>cho</b>ice); <b>t</b>he <b>old</b>er <b>t</b>wo-<b>endp</b>oint **HTTP+SSE** <b>trans</b>port <b>i</b>s <b>depre</b>cated. <b>Tr</b>ap: <b>pick</b>ing HTTP+SSE <b>f</b>or <b>a</b> <b>n</b>ew <b>deplo</b>yment.
+- **Auth:** <b>rem</b>ote <b>serv</b>ers <b>u</b>se **OAuth 2.1**. <b>A</b> <b>ser</b>ver <b>sha</b>red <b>b</b>y <b>ma</b>ny <b>use</b>rs <b>mu</b>st <b>a</b>ct <b>o</b>n **each user's** <b>iden</b>tity <b>p</b>er <b>requ</b>est, <b>n</b>ot <b>o</b>ne <b>sha</b>red <b>serv</b>ice <b>acco</b>unt. <b>Other</b>wise <b>eve</b>ry <b>us</b>er <b>ge</b>ts <b>t</b>he <b>uni</b>on <b>o</b>f <b>ever</b>yone'<b>s</b> <b>acc</b>ess.
+- **At scale:** <b>cac</b>he <b>t</b>he <b>to</b>ol <b>li</b>st <b>i</b>n <b>t</b>he <b>cli</b>ent <b>inst</b>ead <b>o</b>f <b>fetc</b>hing <b>i</b>t <b>p</b>er <b>requ</b>est; <b>s</b>et <b>a</b> <b>time</b>out <b>p</b>er <b>to</b>ol <b>a</b>nd <b>ret</b>urn <b>time</b>outs <b>a</b>s <b>to</b>ol <b>err</b>ors; <b>vers</b>ion <b>serv</b>ers <b>a</b>nd <b>exp</b>ose <b>t</b>he <b>vers</b>ion; <b>l</b>og <b>eve</b>ry <b>ca</b>ll (<b>w</b>ho, <b>whi</b>ch <b>to</b>ol, <b>argum</b>ents, <b>res</b>ult).
+- **MCP connector:** <b>t</b>he <b>Mess</b>ages API <b>c</b>an <b>ca</b>ll <b>a</b> <b>rem</b>ote MCP <b>ser</b>ver <b>f</b>or <b>y</b>ou, <b>ser</b>ver-<b>si</b>de, <b>s</b>o <b>y</b>ou <b>d</b>on'<b>t</b> <b>r</b>un <b>a</b> <b>cli</b>ent <b>your</b>self.
+
 ## 3.7 Progressive discovery vs monolithic context loading
 
 **What it is.** **Monolithic loading** <b>pu</b>ts <b>eve</b>ry <b>to</b>ol <b>defin</b>ition, <b>docu</b>ment <b>a</b>nd <b>instru</b>ction <b>in</b>to <b>cont</b>ext <b>u</b>p <b>fro</b>nt. **Progressive discovery** <b>loa</b>ds <b>a</b> <b>sho</b>rt <b>ind</b>ex <b>fir</b>st <b>a</b>nd <b>pul</b>ls <b>deta</b>ils <b>on</b>ly <b>wh</b>en <b>nee</b>ded (<b>Ski</b>lls, <b>to</b>ol <b>sea</b>rch, <b>o</b>n-<b>dem</b>and MCP, <b>retri</b>eval).
@@ -174,6 +200,14 @@
 
 **Fallback routing without duplicates.** <b>Bef</b>ore <b>fail</b>ing <b>ov</b>er <b>t</b>o <b>anot</b>her <b>mod</b>el <b>o</b>r <b>reg</b>ion, <b>ma</b>ke <b>su</b>re <b>t</b>he <b>si</b>de-<b>effec</b>ting <b>st</b>ep <b>eit</b>her <b>ha</b>dn'<b>t</b> <b>r</b>un <b>o</b>r <b>i</b>s <b>idemp</b>otent.
 
+### Going deeper: throughput and latency levers
+
+- **Rate limits** <b>a</b>re <b>s</b>et <b>p</b>er <b>mod</b>el <b>a</b>s <b>requ</b>ests <b>p</b>er <b>min</b>ute <b>a</b>nd <b>tok</b>ens <b>p</b>er <b>min</b>ute (<b>inp</b>ut <b>a</b>nd <b>out</b>put <b>separ</b>ately). <b>Re</b>ad <b>t</b>he <b>ra</b>te-<b>lim</b>it <b>a</b>nd `retry-after` <b>head</b>ers <b>inst</b>ead <b>o</b>f <b>gues</b>sing; **429** <b>mea</b>ns <b>y</b>ou <b>h</b>it <b>yo</b>ur <b>lim</b>it, **529** <b>mea</b>ns <b>t</b>he <b>serv</b>ice <b>i</b>s <b>overl</b>oaded.
+- **Concurrency:** <b>c</b>ap <b>i</b>n-<b>fli</b>ght <b>requ</b>ests <b>bel</b>ow <b>yo</b>ur <b>lim</b>it <b>wi</b>th <b>a</b> <b>limi</b>ter <b>o</b>r <b>que</b>ue, <b>rat</b>her <b>th</b>an <b>fir</b>ing <b>every</b>thing <b>a</b>nd <b>back</b>ing <b>o</b>ff.
+- **Connection reuse:** <b>ke</b>ep-<b>ali</b>ve <b>a</b>nd <b>conne</b>ction <b>pool</b>ing <b>avo</b>id <b>a</b> <b>n</b>ew <b>conne</b>ction <b>set</b>up <b>o</b>n <b>eve</b>ry <b>ca</b>ll.
+- **Streaming** <b>shor</b>tens <b>ti</b>me <b>t</b>o <b>t</b>he <b>fir</b>st <b>tok</b>en. <b>Tot</b>al <b>ti</b>me <b>sta</b>ys <b>t</b>he <b>sa</b>me; <b>i</b>t <b>mak</b>es <b>t</b>he <b>wa</b>it **feel** <b>shor</b>ter.
+- **Smaller requests and nearer regions** <b>c</b>ut <b>late</b>ncy; <b>s</b>o <b>do</b>es <b>trim</b>ming <b>cont</b>ext <b>a</b>nd <b>lowe</b>ring <b>eff</b>ort <b>o</b>n <b>rout</b>ine <b>ste</b>ps.
+
 ---
 
 ## Gotchas and exam traps
@@ -196,6 +230,11 @@
 | <b>Dupli</b>cate <b>paym</b>ents <b>aft</b>er <b>retr</b>ies | <b>Idempo</b>tency <b>ke</b>ys |
 | 429<b>s</b> <b>a</b>t <b>pe</b>ak | <b>Ra</b>te <b>limi</b>ter, <b>que</b>ue, <b>back</b>off + <b>jit</b>ter |
 | <b>Refu</b>sals <b>ris</b>ing | <b>N</b>ot <b>a</b> <b>capa</b>city <b>prob</b>lem; <b>invest</b>igate, <b>fall</b>back <b>o</b>r <b>hum</b>an |
+| <b>Mod</b>el <b>kee</b>ps <b>pick</b>ing <b>t</b>he <b>wro</b>ng <b>to</b>ol <b>amo</b>ng <b>doz</b>ens | <b>To</b>ol <b>spr</b>awl: <b>pru</b>ne, <b>mer</b>ge, <b>o</b>r <b>lo</b>ad <b>too</b>ls <b>o</b>n <b>dem</b>and |
+| <b>Cla</b>ude <b>gues</b>ses <b>aft</b>er <b>a</b> <b>to</b>ol <b>fail</b>ure | <b>Ret</b>urn `is_error: true` <b>wi</b>th <b>a</b> <b>use</b>ful <b>mess</b>age |
+| <b>N</b>ew <b>rem</b>ote MCP <b>ser</b>ver, <b>whi</b>ch <b>trans</b>port? | <b>Strea</b>mable HTTP (HTTP+SSE <b>i</b>s <b>depre</b>cated; <b>std</b>io <b>i</b>s <b>loc</b>al <b>on</b>ly) |
+| <b>Sha</b>red MCP <b>ser</b>ver, <b>o</b>ne <b>serv</b>ice <b>acco</b>unt | <b>P</b>er-<b>us</b>er <b>OAu</b>th <b>iden</b>tity <b>o</b>n <b>eve</b>ry <b>ca</b>ll |
+| <b>Seve</b>ral <b>to</b>ol <b>cal</b>ls <b>i</b>n <b>o</b>ne <b>tu</b>rn, <b>resu</b>lts <b>miss</b>ing | <b>Ret</b>urn <b>a</b>ll <b>to</b>ol <b>resu</b>lts <b>toge</b>ther <b>i</b>n <b>t</b>he <b>ne</b>xt <b>mess</b>age |
 
 ## Quick-recall summary
 

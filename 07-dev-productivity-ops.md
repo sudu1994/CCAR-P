@@ -83,6 +83,13 @@
 - A CI <b>age</b>nt <b>wi</b>th <b>bro</b>ad `Bash(*)` <b>o</b>r `Bash(git *)` <b>permis</b>sions → <b>nar</b>row <b>i</b>t; <b>blo</b>ck <b>pu</b>sh/<b>for</b>ce <b>v</b>ia <b>de</b>ny <b>rul</b>es <b>o</b>r <b>hoo</b>ks.
 - <b>Rely</b>ing <b>o</b>n `CLAUDE.md` <b>te</b>xt <b>t</b>o <b>st</b>op <b>dange</b>rous <b>acti</b>ons → <b>u</b>se <b>permis</b>sions <b>a</b>nd <b>hoo</b>ks.
 
+### Going deeper: shared building blocks
+
+- <b>Cla</b>ude <b>Co</b>de <b>a</b>nd <b>t</b>he <b>Age</b>nt SDK <b>sha</b>re <b>t</b>he <b>sa</b>me <b>pie</b>ces (<b>Ski</b>lls, <b>hoo</b>ks, <b>subag</b>ents), <b>s</b>o <b>somet</b>hing <b>bui</b>lt <b>f</b>or <b>o</b>ne <b>c</b>an <b>usua</b>lly <b>b</b>e <b>reu</b>sed <b>i</b>n <b>t</b>he <b>oth</b>er.
+- **Hooks enforce policy** (PII <b>redac</b>tion, <b>aud</b>it <b>logg</b>ing, <b>bloc</b>king <b>a</b> <b>comm</b>and) <b>with</b>out <b>touc</b>hing <b>t</b>he <b>age</b>nt'<b>s</b> <b>o</b>wn <b>log</b>ic.
+- **Shared MCP servers** <b>gi</b>ve <b>eve</b>ry <b>te</b>am <b>t</b>he <b>sa</b>me <b>gove</b>rned <b>to</b>ol <b>acc</b>ess. <b>Vers</b>ion <b>th</b>em <b>a</b>nd <b>l</b>og <b>eve</b>ry <b>ca</b>ll.
+- **Testing agents:** <b>repl</b>ace <b>re</b>al <b>too</b>ls <b>wi</b>th <b>fak</b>es <b>th</b>at <b>ret</b>urn <b>reco</b>rded <b>respo</b>nses, <b>s</b>o <b>ru</b>ns <b>a</b>re <b>repea</b>table <b>a</b>nd <b>che</b>ap.
+
 ## 7.3 Accountability for AI-generated code
 
 **What it is.** <b>Whoe</b>ver <b>mer</b>ges <b>co</b>de <b>i</b>s <b>accoun</b>table <b>f</b>or <b>i</b>t, <b>howe</b>ver <b>i</b>t <b>w</b>as <b>writ</b>ten. <b>T</b>he <b>cont</b>rol <b>th</b>at <b>kee</b>ps <b>hum</b>ans <b>accoun</b>table:
