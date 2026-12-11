@@ -8,12 +8,12 @@
 
 ## Table of contents
 
-- [<b>Ex</b>am <b>ski</b>lls](#exam-skills)
-- [6.1 <b>Unsuppo</b>rtable <b>commit</b>ments <b>i</b>n <b>requir</b>ements <b>a</b>nd SLAs](#61-unsupportable-commitments-in-requirements-and-slas)
-- [6.2 <b>Archit</b>ecture <b>deci</b>sion <b>reco</b>rds](#62-architecture-decision-records)
-- [6.3 <b>Operat</b>ional <b>hand</b>off <b>comple</b>teness](#63-operational-handoff-completeness)
-- [<b>Gotc</b>has <b>a</b>nd <b>ex</b>am <b>tra</b>ps](#gotchas-and-exam-traps)
-- [<b>Qui</b>ck-<b>rec</b>all <b>summ</b>ary](#quick-recall-summary)
+- [<b>Ex</b>am <b>ski</b>lls](06-stakeholder-lifecycle.md#exam-skills)
+- [6.1 <b>Unsuppo</b>rtable <b>commit</b>ments <b>i</b>n <b>requir</b>ements <b>a</b>nd SLAs](06-stakeholder-lifecycle.md#61-unsupportable-commitments-in-requirements-and-slas)
+- [6.2 <b>Archit</b>ecture <b>deci</b>sion <b>reco</b>rds](06-stakeholder-lifecycle.md#62-architecture-decision-records)
+- [6.3 <b>Operat</b>ional <b>hand</b>off <b>comple</b>teness](06-stakeholder-lifecycle.md#63-operational-handoff-completeness)
+- [<b>Gotc</b>has <b>a</b>nd <b>ex</b>am <b>tra</b>ps](06-stakeholder-lifecycle.md#gotchas-and-exam-traps)
+- [<b>Qui</b>ck-<b>rec</b>all <b>summ</b>ary](06-stakeholder-lifecycle.md#quick-recall-summary)
 
 ## Exam skills
 
@@ -90,6 +90,70 @@
 - **Post-launch reviews** <b>o</b>n <b>a</b> <b>sche</b>dule: <b>qual</b>ity <b>tre</b>nd, <b>co</b>st, <b>incid</b>ents, <b>us</b>er <b>feed</b>back, <b>a</b>nd <b>wh</b>at <b>t</b>o <b>cha</b>nge <b>ne</b>xt.
 - **Announce model changes** <b>t</b>o <b>use</b>rs <b>a</b>nd <b>stakeh</b>olders <b>bef</b>ore <b>th</b>ey <b>hap</b>pen, <b>wi</b>th <b>t</b>he <b>ev</b>al <b>compa</b>rison <b>beh</b>ind <b>t</b>he <b>deci</b>sion.
 - **Handoff artifacts checklist:** <b>archit</b>ecture <b>deci</b>sion <b>reco</b>rds, <b>da</b>ta-<b>fl</b>ow <b>diag</b>ram, <b>runb</b>ooks <b>a</b>nd <b>o</b>n-<b>ca</b>ll <b>proce</b>dure, <b>ev</b>al <b>rep</b>ort, <b>r</b>ed-<b>te</b>am <b>resu</b>lts, <b>trai</b>ning <b>mate</b>rial <b>f</b>or <b>use</b>rs <b>a</b>nd <b>supp</b>ort.
+
+### From the prep courses
+
+#### Delivery Methodology: Phased rollout and the adoption curve
+
+| <b>Sta</b>ge | <b>Wh</b>at <b>happ</b>ens |
+|---|---|
+| <b>We</b>ek 1: <b>super</b>vised | <b>Man</b>ual <b>appr</b>oval <b>o</b>f <b>eve</b>ry <b>act</b>ion; <b>velo</b>city <b>oft</b>en **slower**. <b>D</b>on'<b>t</b> <b>inter</b>vene <b>o</b>n <b>velo</b>city |
+| <b>Wee</b>ks 2–3: <b>incre</b>asing <b>auto</b>nomy | <b>Lar</b>ger <b>chu</b>nks, <b>mo</b>re <b>pl</b>an <b>mo</b>de, <b>so</b>me <b>au</b>to-<b>acc</b>ept <b>o</b>n <b>l</b>ow-<b>ri</b>sk <b>tas</b>ks; CLAUDE.<b>m</b>d <b>qual</b>ity <b>sta</b>rts <b>t</b>o <b>mat</b>ter |
+| <b>Wee</b>ks 3–4: <b>agen</b>tic <b>f</b>or <b>defi</b>ned <b>ta</b>sk <b>clas</b>ses | <b>Reli</b>able <b>ta</b>sk <b>typ</b>es <b>han</b>ded <b>o</b>ff; PR <b>cyc</b>le <b>ti</b>me <b>gai</b>ns <b>app</b>ear |
+| <b>D</b>ay 30+: <b>instituti</b>onalized | <b>Rout</b>ine <b>u</b>se, <b>te</b>am <b>nor</b>ms <b>o</b>n <b>wh</b>at <b>t</b>o <b>dele</b>gate. <b>C</b>an'<b>t</b> <b>b</b>e <b>for</b>ced <b>earl</b>ier |
+
+<b>T</b>wo AI-<b>spec</b>ific <b>dyna</b>mics: <b>t</b>he **Week 1 dip** (<b>lear</b>ning <b>a</b> <b>n</b>ew <b>intera</b>ction <b>mod</b>el; <b>n</b>ot <b>a</b> <b>trai</b>ning <b>sig</b>nal) <b>a</b>nd <b>t</b>he **plateau effect** (<b>de</b>vs <b>set</b>tle <b>o</b>n <b>o</b>ne <b>o</b>r <b>t</b>wo <b>patt</b>erns; <b>loo</b>ks <b>li</b>ke <b>adop</b>tion, <b>low</b>er <b>ceil</b>ing; <b>nee</b>ds <b>a</b> <b>cham</b>pion <b>o</b>r <b>a</b> <b>We</b>ek 2/3 **Code 201** <b>sess</b>ion).
+
+**Intervention test:** <b>stu</b>ck <b>o</b>n <b>a</b> **Claude Code problem** (<b>halluci</b>nation, <b>pro</b>mpt <b>fail</b>ure, <b>cont</b>ext) → <b>he</b>lp <b>n</b>ow. <b>Usi</b>ng <b>i</b>t <b>a</b>s <b>fas</b>ter <b>autoco</b>mplete <b>f</b>or <b>t</b>he <b>sa</b>me <b>tas</b>ks → **workflow design problem**; <b>reth</b>ink <b>deleg</b>ation.
+- <b>We</b>ek 1: <b>techn</b>ical <b>calibr</b>ation, CLAUDE.<b>m</b>d <b>set</b>up <b>a</b>nd <b>fir</b>st <b>com</b>mit. <b>We</b>ek 2: <b>deleg</b>ation <b>rev</b>iew, <b>pl</b>an <b>mo</b>de, <b>Co</b>de 201. <b>We</b>ek 3: <b>au</b>to-<b>acc</b>ept <b>f</b>or <b>defi</b>ned <b>ta</b>sk <b>clas</b>ses, <b>hoo</b>ks, <b>agen</b>tic <b>ta</b>sk <b>struct</b>uring. <b>We</b>ek 4: <b>docu</b>ment <b>wh</b>at <b>wor</b>ked <b>a</b>nd <b>wh</b>at CLAUDE.<b>m</b>d <b>sho</b>uld <b>s</b>ay.
+
+> <b>Plat</b>eau <b>i</b>s <b>n</b>ot <b>adop</b>tion.
+
+**Scenario (Helios, Day 16):** <b>fl</b>at PR <b>cyc</b>le <b>ti</b>me + <b>ste</b>ady 45 <b>m</b>in/<b>d</b>ay + <b>uncha</b>nged <b>promp</b>ting = **plateau → Code 201**; <b>interv</b>ention = **Code 201 on plan mode and auto-accept for low-risk migration subtasks**; <b>fa</b>st-<b>mov</b>er <b>Pri</b>ya (−40%) → **30-minute peer demo** <b>o</b>f <b>h</b>er CLAUDE.md, <b>deleg</b>ation <b>patt</b>erns, <b>bef</b>ore/<b>aft</b>er PRs.
+
+#### Delivery Methodology: Champion enablement
+
+- **Does:** <b>maint</b>ains/<b>evol</b>ves CLAUDE.md, <b>wee</b>kly <b>off</b>ice <b>hou</b>rs <b>o</b>r <b>te</b>am <b>chan</b>nel, <b>onbo</b>ards <b>n</b>ew <b>de</b>vs, <b>escal</b>ates <b>bloc</b>kers. **Doesn't:** <b>bec</b>ome <b>t</b>he <b>on</b>ly <b>exp</b>ert/<b>he</b>lp <b>de</b>sk (<b>frag</b>ile).
+- **Needs:** <b>popul</b>ated CLAUDE.md, **custom command catalogue of 3–5+ commands**, <b>escal</b>ation <b>li</b>ne <b>t</b>o <b>t</b>he <b>consu</b>ltant. <b>Hand</b>off <b>conver</b>sation **before** <b>D</b>ay 30.
+- **Good candidate:** <b>sen</b>ior <b>eno</b>ugh <b>t</b>o <b>sha</b>pe <b>nor</b>ms, <b>techn</b>ical <b>eno</b>ugh <b>f</b>or CLAUDE.<b>m</b>d <b>a</b>nd <b>comm</b>ands, **intrinsically motivated** (<b>se</b>lf-<b>ident</b>ifies <b>i</b>n <b>Pha</b>se 2).
+- CLAUDE.<b>m</b>d = **institutional memory Claude reads every session**; ~30 <b>m</b>in/<b>we</b>ek <b>o</b>f <b>upk</b>eep <b>compo</b>unds. <b>Hand</b>off <b>mu</b>st <b>incl</b>ude <b>a</b>n **enterprise-level CLAUDE.md**, **≥ 1 repo-specific CLAUDE.md** <b>f</b>or <b>t</b>he <b>pil</b>ot <b>proj</b>ect, <b>a</b>nd <b>t</b>he <b>comm</b>and <b>catal</b>ogue (<b>frontm</b>atter, <b>param</b>eter <b>descri</b>ptions, <b>exam</b>ple <b>invoca</b>tions).
+
+> <b>Deplo</b>yment <b>qual</b>ity 90 <b>da</b>ys <b>aft</b>er <b>y</b>ou <b>lea</b>ve = <b>qual</b>ity <b>o</b>f <b>t</b>he CLAUDE.<b>m</b>d <b>y</b>ou <b>ha</b>nd <b>ov</b>er.
+
+<b>Tr</b>ue/<b>fal</b>se: <b>cham</b>pion <b>sho</b>uld <b>b</b>e <b>t</b>he <b>mo</b>st <b>techni</b>cally <b>adva</b>nced <b>d</b>ev → **False** (<b>influ</b>ence + <b>motiv</b>ation <b>mat</b>ter <b>mo</b>re); CLAUDE.<b>m</b>d <b>sho</b>uld <b>b</b>e <b>final</b>ized <b>bef</b>ore <b>t</b>he <b>engag</b>ement <b>en</b>ds → **False** (<b>liv</b>ing <b>docu</b>ment <b>wi</b>th <b>a</b>n <b>own</b>er); <b>cus</b>tom <b>comm</b>ands <b>opti</b>onal <b>f</b>or <b>sma</b>ll <b>tea</b>ms → **False** (3–5 <b>i</b>s <b>n</b>on-<b>negot</b>iable).
+
+#### Delivery Methodology: Six failure modes
+
+<b>No</b>ne <b>a</b>re <b>techn</b>ical; <b>a</b>ll <b>a</b>re <b>preemp</b>table.
+
+| <b>Fail</b>ure | <b>Preem</b>ption |
+|---|---|
+| <b>N</b>o <b>base</b>line <b>capt</b>ured | **Baseline sprint the week before kickoff** |
+| <b>Cham</b>pion <b>n</b>ot <b>ident</b>ified (<b>adop</b>tion <b>dec</b>ays <b>wit</b>hin <b>a</b> <b>quar</b>ter) | **Name the champion by Day 15**; <b>pr</b>ep <b>hand</b>off <b>i</b>n <b>Pha</b>se 2 |
+| <b>U</b>se <b>ca</b>se <b>t</b>oo <b>marg</b>inal (<b>fl</b>at <b>metr</b>ics <b>desp</b>ite <b>hi</b>gh <b>usa</b>ge) | <b>Struc</b>tural <b>v</b>s <b>marg</b>inal <b>qualifi</b>cation <b>fir</b>st |
+| <b>Super</b>vised-<b>mo</b>de <b>stagn</b>ation | <b>Wee</b>kly CoE <b>touch</b>point <b>wi</b>th <b>usa</b>ge <b>rev</b>iew; <b>work</b>flow-<b>f</b>it <b>coac</b>hing |
+| CLAUDE.<b>m</b>d <b>n</b>ot <b>maint</b>ained (<b>Cla</b>ude <b>reve</b>rts <b>t</b>o <b>gene</b>ric) | <b>Wee</b>kly CLAUDE.<b>m</b>d <b>rev</b>iew <b>a</b>s <b>a</b> <b>nam</b>ed <b>cham</b>pion <b>du</b>ty |
+| <b>Read</b>out <b>n</b>ot <b>ti</b>ed <b>t</b>o <b>busi</b>ness <b>outc</b>ome (<b>ta</b>lk <b>mov</b>es <b>t</b>o <b>co</b>st) | <b>Ali</b>gn CIO <b>narra</b>tive <b>wi</b>th <b>spon</b>sor <b>i</b>n <b>we</b>ek <b>o</b>ne |
+
+**Four closing artifacts:** <b>comp</b>lete <b>Deli</b>very <b>Pl</b>an <b>Pa</b>ck; CLAUDE.<b>m</b>d (<b>enter</b>prise + <b>re</b>po) + <b>comm</b>and <b>catal</b>ogue; <b>D</b>ay 30 <b>read</b>out <b>v</b>s <b>succ</b>ess <b>crit</b>eria (<b>t</b>o <b>t</b>he <b>cli</b>ent **48 h before** <b>t</b>he <b>show</b>case); <b>nam</b>ed <b>cham</b>pion <b>wi</b>th <b>escal</b>ation <b>pa</b>th <b>a</b>nd <b>t</b>he 30-<b>d</b>ay <b>po</b>st-<b>engag</b>ement <b>che</b>ck-<b>i</b>n <b>da</b>te.
+
+**Scenario (Day 30 in two days):** <b>ris</b>ks = **no baseline**, **no champion**, **no custom commands**. <b>N</b>ot <b>ris</b>ks: 4/12 <b>sti</b>ll <b>super</b>vised <b>a</b>t <b>D</b>ay 28 (<b>nor</b>mal), PR <b>cyc</b>le <b>ti</b>me −20% (<b>go</b>od), <b>thr</b>ee <b>hi</b>gh-<b>usa</b>ge <b>de</b>vs (<b>cham</b>pion <b>candi</b>dates).
+
+#### Delivery Methodology: The 30-day activation
+
+| <b>Pha</b>se | <b>Wo</b>rk | <b>Ex</b>it <b>condi</b>tion |
+|---|---|---|
+| <b>P</b>re-<b>kick</b>off <b>disco</b>very | <b>Qual</b>ify, <b>conf</b>irm <b>coh</b>ort, <b>base</b>line <b>fr</b>om <b>vers</b>ion <b>cont</b>rol, <b>dra</b>ft CLAUDE.<b>m</b>d | <b>Base</b>line, CLAUDE.<b>m</b>d <b>dra</b>ft, <b>coh</b>ort, <b>kick</b>off <b>da</b>te |
+| <b>We</b>ek 1 <b>onboa</b>rding <b>spr</b>int | <b>Inst</b>all, <b>conn</b>ect <b>t</b>o <b>appr</b>oved <b>deplo</b>yment <b>con</b>fig, <b>super</b>vised <b>fir</b>st <b>tas</b>ks; <b>off</b>ice <b>hou</b>rs <b>D</b>ay 3–4 | <b>Who</b>le <b>coh</b>ort <b>act</b>ive, <b>n</b>o <b>inst</b>all <b>bloc</b>kers |
+| <b>Wee</b>ks 2–3 <b>act</b>ive <b>pil</b>ot | CoE <b>touchp</b>oints **Day 8 and Day 15**, <b>usa</b>ge <b>rev</b>iew, <b>coac</b>hing, <b>cham</b>pion <b>candi</b>date <b>i</b>n <b>we</b>ek 3 | ≥ <b>ha</b>lf <b>pa</b>st <b>super</b>vised <b>mo</b>de; <b>cham</b>pion <b>candi</b>date |
+| <b>We</b>ek 4 <b>ra</b>mp + <b>show</b>case <b>pr</b>ep | <b>Metr</b>ics <b>v</b>s <b>crit</b>eria, <b>read</b>out + CIO <b>narra</b>tive, <b>cham</b>pion <b>hand</b>off (CLAUDE.md, <b>comm</b>ands, <b>escal</b>ation) | <b>Read</b>out <b>se</b>nt 48 <b>h</b> <b>ear</b>ly, <b>cham</b>pion <b>brie</b>fed, <b>fo</b>ur <b>artif</b>acts <b>do</b>ne |
+| <b>D</b>ay 30 <b>show</b>case | <b>Li</b>ve <b>de</b>mo, <b>metr</b>ics, <b>rene</b>wal <b>conver</b>sation; **sponsor in the room or reschedule** | <b>Deci</b>sion <b>f</b>or <b>t</b>he <b>spon</b>sor |
+
+- **CoE touchpoint** (30 <b>m</b>in, <b>consu</b>ltant-<b>l</b>ed, <b>wi</b>th <b>cham</b>pion <b>candi</b>date/<b>e</b>ng <b>le</b>ad): <b>la</b>st <b>we</b>ek'<b>s</b> <b>usa</b>ge, <b>w</b>ho'<b>s</b> <b>stu</b>ck <b>i</b>n <b>super</b>vised <b>mo</b>de, <b>o</b>ne <b>coac</b>hing <b>act</b>ion <b>ea</b>ch, CLAUDE.<b>m</b>d <b>upda</b>tes.
+- **Office hours** (60 <b>m</b>in, <b>op</b>en): <b>consu</b>ltant <b>lea</b>ds <b>sess</b>ion 1, <b>cham</b>pion <b>c</b>o-<b>facili</b>tates <b>fr</b>om <b>sess</b>ion 2, <b>ru</b>ns <b>i</b>t <b>b</b>y <b>sess</b>ion 3 (<b>t</b>he <b>re</b>al <b>hand</b>off <b>mecha</b>nism).
+- <b>Bo</b>ok <b>bo</b>th **before kickoff**; <b>tre</b>at <b>a</b>s <b>immov</b>able.
+- **Showcase (30 min):** 10 <b>m</b>in **live demo** <b>b</b>y 2–3 <b>de</b>vs <b>a</b>t <b>Sta</b>ge 3–4 <b>o</b>n <b>re</b>al <b>co</b>de (<b>n</b>ot <b>scri</b>pted); 10 <b>m</b>in **metrics**, <b>head</b>line <b>fir</b>st, <b>agai</b>nst <b>agr</b>eed <b>crit</b>eria (<b>na</b>me <b>mis</b>ses <b>bef</b>ore <b>bei</b>ng <b>ask</b>ed); 10 <b>m</b>in **renewal** (<b>pha</b>se <b>t</b>wo, <b>cham</b>pion, 90-<b>d</b>ay <b>hea</b>lth <b>che</b>ck, <b>o</b>ne <b>ne</b>xt <b>st</b>ep).
+
 
 ---
 

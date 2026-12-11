@@ -10,15 +10,15 @@
 
 ## Table of contents
 
-- [<b>Ex</b>am <b>ski</b>lls](#exam-skills)
-- [5.1 <b>Guard</b>rail <b>place</b>ment](#51-guardrail-placement)
-- [5.2 <b>Pro</b>mpt <b>injec</b>tion <b>surf</b>ace <b>a</b>nd <b>cont</b>rols](#52-prompt-injection-surface-and-controls)
-- [5.3 <b>Ri</b>sk <b>asses</b>sment <b>a</b>nd <b>rank</b>ing](#53-risk-assessment-and-ranking)
-- [5.4 <b>Hum</b>an-<b>i</b>n-<b>t</b>he-<b>lo</b>op <b>checkp</b>oints](#54-human-in-the-loop-checkpoints)
-- [5.5 <b>Archite</b>ctural <b>cont</b>rols <b>f</b>or <b>compl</b>iance <b>obliga</b>tions](#55-architectural-controls-for-compliance-obligations)
-- [5.6 <b>Bi</b>as <b>sou</b>rce <b>identif</b>ication <b>a</b>nd <b>mitig</b>ation](#56-bias-source-identification-and-mitigation)
-- [<b>Gotc</b>has <b>a</b>nd <b>ex</b>am <b>tra</b>ps](#gotchas-and-exam-traps)
-- [<b>Qui</b>ck-<b>rec</b>all <b>summ</b>ary](#quick-recall-summary)
+- [<b>Ex</b>am <b>ski</b>lls](05-governance-safety-risk.md#exam-skills)
+- [5.1 <b>Guard</b>rail <b>place</b>ment](05-governance-safety-risk.md#51-guardrail-placement)
+- [5.2 <b>Pro</b>mpt <b>injec</b>tion <b>surf</b>ace <b>a</b>nd <b>cont</b>rols](05-governance-safety-risk.md#52-prompt-injection-surface-and-controls)
+- [5.3 <b>Ri</b>sk <b>asses</b>sment <b>a</b>nd <b>rank</b>ing](05-governance-safety-risk.md#53-risk-assessment-and-ranking)
+- [5.4 <b>Hum</b>an-<b>i</b>n-<b>t</b>he-<b>lo</b>op <b>checkp</b>oints](05-governance-safety-risk.md#54-human-in-the-loop-checkpoints)
+- [5.5 <b>Archite</b>ctural <b>cont</b>rols <b>f</b>or <b>compl</b>iance <b>obliga</b>tions](05-governance-safety-risk.md#55-architectural-controls-for-compliance-obligations)
+- [5.6 <b>Bi</b>as <b>sou</b>rce <b>identif</b>ication <b>a</b>nd <b>mitig</b>ation](05-governance-safety-risk.md#56-bias-source-identification-and-mitigation)
+- [<b>Gotc</b>has <b>a</b>nd <b>ex</b>am <b>tra</b>ps](05-governance-safety-risk.md#gotchas-and-exam-traps)
+- [<b>Qui</b>ck-<b>rec</b>all <b>summ</b>ary](05-governance-safety-risk.md#quick-recall-summary)
 
 ## Exam skills
 
@@ -129,6 +129,35 @@
 - <b>Gat</b>es <b>mu</b>st <b>b</b>e **deterministic** (<b>co</b>de <b>deci</b>des <b>wh</b>en <b>t</b>o <b>pau</b>se), <b>n</b>ot <b>mod</b>el <b>se</b>lf-<b>asses</b>sment.
 - <b>Ma</b>ke <b>appro</b>vals <b>fa</b>st: <b>sh</b>ow <b>t</b>he <b>hum</b>an <b>exac</b>tly <b>wh</b>at <b>wi</b>ll <b>hap</b>pen <b>a</b>nd <b>w</b>hy.
 
+### From the prep courses
+
+#### CCDV-P Runtime Guardrails: Claude Tag admin guide
+
+<b>Cla</b>ude <b>T</b>ag (<b>pub</b>lic <b>be</b>ta) = <b>Cla</b>ude <b>i</b>n <b>Sla</b>ck <b>chan</b>nels **with its own accounts in your tools**; <b>any</b>one <b>i</b>n <b>t</b>he <b>works</b>pace <b>c</b>an <b>t</b>ag <b>i</b>t (<b>Cla</b>ude <b>acco</b>unt <b>n</b>ot <b>requ</b>ired); <b>c</b>an <b>r</b>un <b>stan</b>ding <b>rout</b>ines.
+
+**Prerequisites:** <b>Te</b>am <b>o</b>r <b>Enter</b>prise (<b>n</b>ot <b>indiv</b>idual <b>o</b>r <b>thi</b>rd-<b>par</b>ty <b>deploy</b>ments); <b>a</b>n **Owner** <b>o</b>f <b>t</b>he <b>Cla</b>ude <b>o</b>rg (<b>pair</b>ing <b>i</b>s <b>Own</b>er-<b>on</b>ly); <b>a</b> <b>Sla</b>ck <b>works</b>pace <b>adm</b>in (<b>sin</b>gle-<b>u</b>se <b>pair</b>ing <b>co</b>de, **expires in 15 min**); <b>a</b> <b>fun</b>ded <b>usa</b>ge <b>bala</b>nce (<b>Te</b>am); IP <b>allow</b>list <b>entr</b>ies <b>f</b>or <b>Anthr</b>opic'<b>s</b> <b>egr</b>ess <b>ran</b>ge <b>fil</b>ed <b>ear</b>ly; <b>a</b> <b>Cla</b>ude <b>o</b>rg **without ZDR, CMEK or the HIPAA config for Claude Code/Cowork local mode** (<b>u</b>se <b>a</b> <b>sepa</b>rate <b>o</b>rg <b>i</b>f <b>nee</b>ded); **Scheduled tasks** (<b>form</b>erly <b>Rout</b>ines) <b>enab</b>led; <b>o</b>ne <b>Cla</b>ude <b>o</b>rg <b>p</b>er <b>Sla</b>ck <b>works</b>pace/<b>Gr</b>id.
+
+**Six decisions:** <b>whe</b>re <b>i</b>t <b>liv</b>es, <b>w</b>ho <b>ste</b>ers <b>i</b>t, <b>wh</b>at <b>i</b>t <b>c</b>an <b>tou</b>ch (<b>acc</b>ess <b>bund</b>les), <b>h</b>ow <b>i</b>t <b>beha</b>ves (<b>ambi</b>ent <b>v</b>s <b>ment</b>ion-<b>on</b>ly <b>p</b>er <b>chan</b>nel + <b>instru</b>ctions), <b>wh</b>at <b>i</b>t <b>remem</b>bers (<b>edit</b>able <b>chan</b>nel/<b>works</b>pace <b>mem</b>ory), <b>wh</b>at <b>i</b>t <b>cos</b>ts (<b>o</b>rg <b>ceil</b>ing + <b>p</b>er-<b>chan</b>nel <b>lim</b>its).
+
+**Scopes and bundles:** <b>acc</b>ess <b>bund</b>les (<b>connec</b>tions, <b>re</b>po <b>gra</b>nts, <b>doma</b>ins, <b>plug</b>ins, <b>instru</b>ctions) <b>att</b>ach <b>t</b>o **Slack page (org root) → workspace → channel**. <b>Narr</b>ower <b>sco</b>pes **only add**. <b>Sa</b>me <b>ho</b>st <b>wi</b>th <b>t</b>wo <b>creden</b>tials → **narrowest scope's credential wins, no fallback** (401/403 <b>i</b>sn'<b>t</b> <b>retr</b>ied <b>wi</b>th <b>anot</b>her). <b>Instru</b>ctions <b>concat</b>enate <b>t</b>op-<b>do</b>wn. **A running thread keeps the skills/plugins/instructions it started with**; <b>te</b>st <b>con</b>fig <b>chan</b>ges <b>fr</b>om <b>a</b> <b>n</b>ew <b>t</b>op-<b>lev</b>el <b>thr</b>ead. A <b>bun</b>dle <b>o</b>n <b>a</b> **public channel is open to anyone who joins** → <b>ke</b>ep <b>elev</b>ated <b>creden</b>tials <b>o</b>n <b>priv</b>ate <b>chan</b>nels; <b>wat</b>ch <b>Sla</b>ck <b>Conn</b>ect <b>a</b>nd <b>gue</b>sts.
+
+**Identity model:** <b>i</b>n <b>chan</b>nels <b>i</b>t <b>ac</b>ts <b>a</b>s **itself** (<b>Cla</b>ude <b>a</b>pp <b>i</b>n <b>Sla</b>ck, <b>Cla</b>ude GitHub <b>A</b>pp <b>o</b>n <b>co</b>de, <b>provis</b>ioned <b>serv</b>ice <b>acco</b>unts <b>elsew</b>here), <b>n</b>ot <b>t</b>he <b>reque</b>ster → <b>cle</b>an <b>aud</b>it; <b>lea</b>st <b>privi</b>lege <b>deci</b>ded <b>p</b>er <b>conne</b>ction. **Read broadly, write narrowly.** PRs <b>a</b>re <b>auth</b>ored <b>b</b>y <b>t</b>he GitHub <b>A</b>pp, <b>s</b>o <b>t</b>he <b>ask</b>er <b>cou</b>ld <b>appr</b>ove <b>the</b>ir <b>o</b>wn <b>requ</b>est → **require two approving reviews and dismiss stale approvals**. <b>O</b>ne-<b>t</b>o-<b>o</b>ne DMs <b>u</b>se <b>t</b>he <b>ask</b>er'<b>s</b> <b>o</b>wn <b>acco</b>unt. **Credentials never reach the sandbox.**
+
+**Guests:** <b>defa</b>ult **Restrict** (<b>n</b>o <b>rep</b>ly <b>whe</b>re <b>a</b> <b>gue</b>st <b>i</b>s <b>pres</b>ent); **Channel only** (<b>on</b>ly <b>chan</b>nel-<b>lev</b>el <b>con</b>fig, <b>n</b>o <b>inher</b>ited <b>acc</b>ess/<b>mem</b>ory/<b>ski</b>lls); **Full access** (<b>works</b>pace <b>sea</b>rch <b>sti</b>ll <b>unavai</b>lable <b>wi</b>th <b>gue</b>sts).
+
+**Hard boundaries:** <b>ambi</b>ent/<b>mu</b>te <b>sett</b>ings <b>a</b>re **guidance**; <b>the</b>re'<b>s</b> **no org-wide mention-only switch**. <b>Enfo</b>rced <b>cont</b>rols: <b>spe</b>nd <b>lim</b>its, <b>mem</b>ber-<b>acc</b>ess <b>tog</b>gle, <b>o</b>rg-<b>bloc</b>ked <b>conne</b>ctors, <b>t</b>he <b>o</b>rg <b>ena</b>ble <b>swi</b>tch, <b>p</b>er-<b>sco</b>pe <b>ena</b>ble <b>swit</b>ches.
+
+**Cost:** <b>o</b>rg <b>mont</b>hly <b>ceil</b>ing + <b>p</b>er-<b>chan</b>nel <b>lim</b>its; <b>wo</b>rk <b>th</b>at <b>wou</b>ld <b>cro</b>ss <b>a</b> <b>lim</b>it <b>i</b>s <b>decl</b>ined <b>i</b>n-<b>thr</b>ead; <b>a</b> <b>sepa</b>rate <b>throu</b>ghput <b>lim</b>it <b>i</b>sn'<b>t</b> <b>clea</b>red <b>b</b>y <b>rais</b>ing <b>spe</b>nd. <b>Spe</b>nd <b>sho</b>wn **per channel** (<b>m</b>ap <b>chan</b>nels <b>t</b>o <b>tea</b>ms); <b>p</b>er-<b>us</b>er <b>ro</b>ws <b>v</b>ia <b>t</b>he **Analytics API grouped by `claude_tag_user_id`** (<b>Enter</b>prise).
+
+**Rollout in rings:** (1) <b>a</b> <b>pil</b>ot <b>chan</b>nel <b>yo</b>ur <b>adm</b>in <b>te</b>am <b>us</b>es, (2) <b>o</b>ne <b>te</b>am <b>wi</b>th <b>re</b>al <b>wo</b>rk <b>a</b>nd <b>instru</b>ctions, (3) <b>ever</b>yone <b>w</b>ho <b>as</b>ks. <b>D</b>ay <b>o</b>ne: <b>pa</b>ir, <b>conn</b>ect GitHub/<b>too</b>ls <b>wi</b>th <b>Cla</b>ude <b>T</b>ag'<b>s</b> <b>o</b>wn <b>acco</b>unts, <b>fu</b>nd <b>a</b>nd <b>lim</b>it, <b>dec</b>ide <b>w</b>ho <b>m</b>ay <b>u</b>se <b>i</b>t, <b>bi</b>nd <b>pil</b>ot <b>acc</b>ess, <b>wri</b>te <b>pil</b>ot <b>instru</b>ctions, <b>r</b>un <b>a</b> <b>te</b>st <b>ta</b>sk.
+
+#### CCDV-P Runtime Guardrails: Multiplayer agents
+
+- <b>Sin</b>gle-<b>pla</b>yer <b>age</b>nt = <b>a</b>n <b>exten</b>sion <b>o</b>f <b>y</b>ou (<b>yo</b>ur <b>creden</b>tials, <b>yo</b>ur <b>knowl</b>edge). **Multiplayer agent acts as itself**: <b>t</b>he <b>te</b>am <b>deci</b>des <b>i</b>ts <b>acc</b>ess; <b>i</b>ts <b>mem</b>ory <b>gro</b>ws <b>fr</b>om <b>ever</b>yone; <b>sha</b>red <b>cont</b>ext <b>kee</b>ps <b>i</b>t <b>curr</b>ent.
+- <b>Thr</b>ee <b>capabi</b>lities: **own identity and credentials, shared memory, shared context**.
+- <b>Exer</b>cise: <b>i</b>s <b>yo</b>ur AI <b>to</b>ol <b>a</b> <b>to</b>ol <b>o</b>r <b>a</b> <b>team</b>mate? (<b>o</b>wn <b>si</b>gn-<b>i</b>n? <b>remem</b>bers <b>goa</b>ls? <b>rea</b>ds <b>sha</b>red <b>spa</b>ces?)
+
+
 ## 5.5 Architectural controls for compliance obligations
 
 **What it is.** <b>Pi</b>ck <b>t</b>he <b>s</b>et <b>o</b>f <b>cont</b>rols <b>th</b>at **provides evidence** <b>a</b>n <b>oblig</b>ation <b>i</b>s <b>m</b>et. <b>Ea</b>ch <b>cont</b>rol <b>answ</b>ers <b>a</b> <b>diffe</b>rent <b>ques</b>tion.
@@ -163,6 +192,59 @@
 **Evidence pack for procurement:** <b>archit</b>ecture <b>a</b>nd <b>da</b>ta-<b>fl</b>ow <b>diag</b>rams, <b>t</b>he <b>proce</b>ssing <b>agree</b>ment, <b>ev</b>al <b>a</b>nd <b>r</b>ed-<b>te</b>am <b>resu</b>lts, <b>t</b>he <b>inci</b>dent <b>runb</b>ook.
 
 **Trap:** <b>wh</b>en <b>a</b> <b>gover</b>nance <b>ques</b>tion <b>as</b>ks <b>f</b>or <b>pol</b>icy <b>o</b>r <b>proc</b>ess, <b>a</b> <b>pur</b>ely <b>techn</b>ical <b>cont</b>rol <b>i</b>s <b>t</b>he <b>wro</b>ng <b>ans</b>wer.
+
+### From the prep courses
+
+#### Deployment Architecture: Data residency, compliance posture, ZDR
+
+<b>Secu</b>rity <b>questio</b>nnaire = <b>fir</b>st <b>p</b>re-<b>kick</b>off <b>ga</b>te. <b>Thr</b>ee <b>quest</b>ions:
+
+1. **Training:** "<b>N</b>o, **unless you explicitly opt in**" (<b>n</b>ot "<b>nev</b>er"). <b>N</b>o <b>trai</b>ning <b>o</b>n <b>co</b>de/<b>prom</b>pts <b>und</b>er <b>comme</b>rcial <b>ter</b>ms (<b>Te</b>am, <b>Enter</b>prise, API, <b>clo</b>ud <b>pat</b>hs). <b>Excep</b>tion: <b>adm</b>in <b>o</b>pt-<b>i</b>n <b>su</b>ch <b>a</b>s <b>t</b>he **Development Partner Program** (<b>n</b>ot <b>avail</b>able <b>o</b>n <b>Bedr</b>ock <b>o</b>r <b>Ver</b>tex).
+2. **Retention:** <b>ser</b>ver-<b>si</b>de <b>gove</b>rned <b>b</b>y <b>t</b>he <b>cust</b>omer <b>agree</b>ment; **confirm the window with the account team** <b>rat</b>her <b>th</b>an <b>quot</b>ing <b>a</b> <b>num</b>ber. <b>Al</b>so: <b>Cla</b>ude <b>Co</b>de **caches session transcripts locally in plaintext** <b>und</b>er <b>t</b>he <b>us</b>er'<b>s</b> <b>ho</b>me <b>direc</b>tory (<b>config</b>urable) → <b>a</b> <b>dev</b>ice-<b>manag</b>ement <b>iss</b>ue.
+3. **Where data goes:** <b>depe</b>nds <b>o</b>n <b>t</b>he <b>pa</b>th (<b>bel</b>ow).
+
+| <b>Pa</b>th | <b>Encry</b>ption <b>a</b>t <b>re</b>st |
+|---|---|
+| <b>Anthr</b>opic <b>dir</b>ect | AES-256; ZDR <b>avail</b>able <b>f</b>or <b>elig</b>ible <b>Enter</b>prise <b>or</b>gs |
+| <b>Bedr</b>ock | <b>Cli</b>ent'<b>s</b> AWS <b>acco</b>unt; AES-256 <b>wi</b>th AWS-<b>mana</b>ged <b>ke</b>ys, <b>cust</b>omer-<b>mana</b>ged <b>v</b>ia KMS |
+| <b>Ver</b>tex | <b>Cli</b>ent'<b>s</b> GCP <b>proj</b>ect; <b>Goo</b>gle-<b>mana</b>ged <b>ke</b>ys, CMEK <b>opti</b>onal |
+| <b>Foun</b>dry | <b>Azu</b>re <b>bill</b>ing, <b>Ent</b>ra ID, RBAC <b>app</b>ly, <b>b</b>ut **confirm data routing with Anthropic** <b>bef</b>ore <b>advi</b>sing <b>o</b>n <b>resid</b>ency (<b>les</b>son 1: <b>rou</b>tes <b>t</b>o <b>Anthr</b>opic-<b>oper</b>ated <b>infrast</b>ructure) |
+
+**ZDR, precisely:**
+- <b>Appl</b>ies <b>t</b>o **Claude Code on Claude for Enterprise**, **enabled per organization** <b>b</b>y <b>t</b>he <b>acco</b>unt <b>te</b>am <b>aft</b>er <b>eligib</b>ility <b>rev</b>iew. <b>N</b>ot <b>i</b>n <b>stan</b>dard <b>Enter</b>prise <b>b</b>y <b>defa</b>ult; <b>n</b>ot <b>o</b>n <b>clo</b>ud <b>pat</b>hs. <b>Ea</b>ch <b>n</b>ew <b>o</b>rg <b>und</b>er <b>t</b>he <b>acco</b>unt <b>nee</b>ds <b>i</b>ts <b>o</b>wn <b>enabl</b>ement.
+- **Covers:** <b>Cla</b>ude <b>Co</b>de <b>infer</b>ence (<b>prom</b>pts <b>a</b>nd <b>respo</b>nses <b>n</b>ot <b>sto</b>red <b>aft</b>er <b>t</b>he <b>resp</b>onse, <b>a</b>ny <b>mod</b>el), <b>exc</b>ept <b>whe</b>re <b>l</b>aw <b>o</b>r <b>abu</b>se <b>hand</b>ling <b>requ</b>ires. <b>Co</b>st <b>cont</b>rols, <b>analy</b>tics <b>a</b>nd <b>aud</b>it <b>lo</b>gs <b>sti</b>ll <b>wo</b>rk.
+- **Doesn't cover:** <b>cla</b>ude.<b>a</b>i <b>ch</b>at, <b>Cow</b>ork, <b>adm</b>in <b>meta</b>data (<b>se</b>at <b>assign</b>ments), <b>anyt</b>hing <b>thi</b>rd-<b>par</b>ty MCP <b>serv</b>ers <b>proc</b>ess.
+- **Disables:** <b>Cla</b>ude <b>Co</b>de <b>o</b>n <b>t</b>he <b>w</b>eb, <b>rem</b>ote <b>sess</b>ions <b>fr</b>om <b>t</b>he <b>desk</b>top <b>a</b>pp, `/feedback`.
+- <b>Flag</b>ged <b>sess</b>ions <b>c</b>an <b>sti</b>ll <b>b</b>e <b>reta</b>ined **up to 2 years** <b>und</b>er <b>t</b>he <b>usa</b>ge <b>pol</b>icy.
+- <b>Analy</b>tics <b>und</b>er ZDR <b>sh</b>ow **usage metrics, not contribution metrics** → <b>des</b>ign <b>t</b>he <b>D</b>ay 30 <b>score</b>card <b>accord</b>ingly.
+
+**Residency:** <b>reg</b>ion <b>cont</b>rol <b>liv</b>es <b>o</b>n <b>clo</b>ud <b>pat</b>hs (<b>Bedr</b>ock <b>reg</b>ion <b>selec</b>tion; <b>Ver</b>tex <b>glo</b>bal/<b>mul</b>ti-<b>reg</b>ion/<b>regi</b>onal). <b>Dir</b>ect <b>pa</b>th: <b>availa</b>bility <b>foll</b>ows <b>suppo</b>rted <b>count</b>ries; <b>reg</b>ion-<b>lev</b>el <b>guara</b>ntees <b>a</b>re <b>a</b>n <b>acco</b>unt-<b>te</b>am <b>conver</b>sation; <b>d</b>on'<b>t</b> <b>impro</b>vise.
+
+**Certifications** (<b>se</b>lf-<b>ser</b>ve <b>a</b>t **trust.anthropic.com**): SOC 2 <b>Ty</b>pe 2, ISO 27001:2022, ISO/IEC 27017 <b>a</b>nd 27018, ISO/IEC 42001, CSA STAR <b>Lev</b>el 2, HIPAA (BAA <b>avail</b>able), GDPR, NIST 800-171 <b>attest</b>ation, FedRAMP <b>Hi</b>gh (<b>v</b>ia <b>Cla</b>ude <b>f</b>or <b>Gover</b>nment), <b>ann</b>ual <b>thi</b>rd-<b>par</b>ty <b>p</b>en-<b>te</b>st <b>summa</b>ries.
+
+> <b>Ans</b>wer <b>fr</b>om <b>fac</b>ts <b>y</b>ou <b>c</b>an <b>ci</b>te, <b>na</b>me <b>t</b>he <b>o</b>ne <b>thi</b>ng <b>y</b>ou'<b>l</b>l <b>ver</b>ify, <b>nev</b>er <b>impro</b>vise <b>a</b> <b>guara</b>ntee.
+
+**Scenario (Corvane Health CISO), my picks:** <b>trai</b>ning → **"No under commercial terms unless you opt in"**; <b>reten</b>tion → <b>t</b>he <b>opt</b>ion <b>th</b>at **adds local plaintext transcripts** <b>f</b>or <b>endp</b>oint <b>secu</b>rity (<b>no</b>te: <b>th</b>at <b>opt</b>ion <b>quo</b>tes 30 <b>da</b>ys, <b>whi</b>le <b>t</b>he <b>les</b>son <b>bo</b>dy <b>sa</b>ys <b>t</b>o <b>conf</b>irm <b>t</b>he <b>win</b>dow <b>wi</b>th <b>t</b>he <b>acco</b>unt <b>te</b>am); ZDR + <b>w</b>eb → **they conflict; choose deliberately**; <b>Foun</b>dry <b>tena</b>ncy → **"No: Foundry routes to Anthropic infrastructure; Bedrock/Vertex if hard tenancy is required"**; <b>evid</b>ence → **send Trust Center links today**.
+
+#### CCDV-P Observability: Visibility: what you can measure
+
+<b>Visib</b>ility <b>tel</b>ls <b>y</b>ou <b>whet</b>her <b>yo</b>ur <b>oth</b>er <b>roll</b>out <b>decis</b>ions <b>wo</b>rk <b>a</b>nd <b>le</b>ts <b>y</b>ou <b>ans</b>wer <b>aft</b>er-<b>t</b>he-<b>fa</b>ct <b>quest</b>ions <b>wi</b>th <b>evid</b>ence. **Set it up before members get access**: <b>ga</b>ps <b>betw</b>een <b>fir</b>st <b>acc</b>ess <b>a</b>nd <b>turn</b>ing <b>recor</b>ding <b>o</b>n <b>c</b>an'<b>t</b> <b>b</b>e <b>fil</b>led <b>lat</b>er (<b>so</b>me <b>reco</b>rds <b>exi</b>st <b>on</b>ly <b>whi</b>le <b>t</b>he <b>Compl</b>iance API <b>i</b>s <b>o</b>n: <b>acti</b>vity <b>fe</b>ed <b>eve</b>nts <b>a</b>nd <b>loc</b>al <b>sess</b>ion <b>transc</b>ripts).
+
+| <b>Pie</b>ce | <b>Answ</b>ers | <b>K</b>ey <b>fac</b>ts |
+|---|---|---|
+| **Compliance API** | "<b>Wh</b>at <b>w</b>as <b>sa</b>id/<b>sha</b>red" | <b>Cont</b>ent <b>rec</b>ord: <b>ch</b>at <b>da</b>ta, <b>fi</b>le <b>cont</b>ent, <b>acti</b>vity <b>fe</b>ed <b>eve</b>nts; <b>cov</b>ers <b>Cla</b>ude <b>ch</b>at **plus Cowork and Claude Code sessions** <b>o</b>n <b>t</b>he <b>exis</b>ting <b>Compl</b>iance <b>Acc</b>ess <b>K</b>ey. <b>Integ</b>rates <b>wi</b>th CASB, DLP, <b>eDisc</b>overy, SIEM. **Primary Owner enables it.** <b>Ke</b>ys <b>sco</b>ped <b>a</b>t <b>crea</b>tion (<b>Prim</b>ary <b>Own</b>er <b>k</b>ey <b>c</b>an <b>cov</b>er <b>a</b>ll <b>or</b>gs <b>und</b>er <b>t</b>he <b>par</b>ent <b>o</b>r <b>a</b> <b>sin</b>gle <b>chi</b>ld <b>o</b>rg; <b>Own</b>er <b>k</b>ey = <b>o</b>wn <b>o</b>rg) |
+| **Audit logs** | "<b>W</b>ho <b>d</b>id <b>wh</b>at, <b>wh</b>en" | **Metadata only**, <b>n</b>o <b>prom</b>pts/<b>comple</b>tions; <b>eve</b>nts <b>al</b>so <b>co</b>me <b>thro</b>ugh <b>t</b>he <b>Compl</b>iance API. <b>Alw</b>ays <b>o</b>n |
+| **Full data exports** | <b>Whole</b>sale <b>pu</b>ll | <b>Sepa</b>rate <b>Prim</b>ary <b>Own</b>er <b>capab</b>ility |
+| **OpenTelemetry export** | "<b>H</b>ow <b>i</b>t'<b>s</b> <b>runn</b>ing" | <b>Operat</b>ional <b>telem</b>etry <b>t</b>o <b>yo</b>ur <b>observa</b>bility <b>sta</b>ck; <b>opti</b>onal. <b>Cla</b>ude <b>Co</b>de <b>lo</b>gs <b>prom</b>pts **only by opt-in**. <b>Curr</b>ent <b>Cla</b>ude <b>Desk</b>top <b>sen</b>ds **Cowork metadata only** (<b>prom</b>pts/<b>respo</b>nses/<b>to</b>ol <b>inp</b>uts <b>o</b>ff <b>unl</b>ess <b>dev</b>ice <b>pol</b>icy `otlpContentCapture` <b>enab</b>les <b>th</b>em); <b>so</b>me <b>old</b>er <b>vers</b>ions <b>se</b>nd <b>cont</b>ent <b>unl</b>ess <b>s</b>et <b>t</b>o <b>meta</b>data-<b>on</b>ly. <b>Meta</b>data <b>alw</b>ays <b>incl</b>udes <b>mem</b>ber <b>ema</b>ils <b>a</b>nd <b>conne</b>cted <b>fol</b>der <b>pat</b>hs → <b>fil</b>ter <b>i</b>n <b>t</b>he <b>colle</b>ctor <b>i</b>f <b>requ</b>ired |
+| **Retention** | "<b>H</b>ow <b>f</b>ar <b>ba</b>ck <b>cont</b>ent <b>exi</b>sts" | <b>Defa</b>ult: **kept indefinitely**. <b>Cus</b>tom <b>win</b>dow <b>mini</b>mum **30 days**; **no zero-retention option** <b>he</b>re. <b>Proj</b>ect <b>win</b>dow <b>overr</b>ides <b>a</b> <b>ch</b>at'<b>s</b> |
+
+- **A record no one reviews isn't a control**: <b>rou</b>te <b>t</b>he <b>Compl</b>iance API <b>in</b>to <b>t</b>he SIEM/<b>rev</b>iew <b>proc</b>ess <b>th</b>at <b>alre</b>ady <b>h</b>as <b>a</b>n <b>own</b>er.
+- <b>Reten</b>tion <b>f</b>or <b>Compl</b>iance API <b>reco</b>rds: **activity feed 6 years** <b>regar</b>dless; **remote (cloud) Cowork session transcripts** <b>a</b>nd <b>clo</b>ud <b>sched</b>uled-<b>ta</b>sk <b>ru</b>ns **6 years** <b>unl</b>ess <b>dele</b>ted; **local Cowork/Claude Code transcripts**: <b>yo</b>ur <b>fin</b>ite <b>cus</b>tom <b>win</b>dow, <b>el</b>se 6 <b>yea</b>rs; <b>wi</b>th **HIPAA readiness, 30 days**. <b>Cha</b>ts/<b>fil</b>es/<b>proj</b>ects <b>fol</b>low <b>yo</b>ur <b>win</b>dow (<b>sho</b>rt <b>win</b>dow <b>lim</b>its <b>wh</b>at <b>t</b>he API <b>c</b>an <b>ret</b>urn).
+- <b>Reten</b>tion <b>i</b>s **org-wide**: <b>t</b>he <b>stric</b>test <b>gro</b>up'<b>s</b> <b>num</b>ber <b>appl</b>ies <b>t</b>o <b>ever</b>yone; <b>agr</b>ee <b>i</b>t <b>wi</b>th <b>t</b>he <b>da</b>ta-<b>pol</b>icy <b>own</b>er. <b>Short</b>ening <b>lat</b>er **deletes history permanently**.
+- **Inference hooks**: <b>eve</b>ry <b>pro</b>mpt (<b>ch</b>at, <b>Cow</b>ork, <b>Cla</b>ude <b>Co</b>de) <b>go</b>es <b>t</b>o <b>a</b> <b>ser</b>ver <b>yo</b>ur <b>secu</b>rity <b>te</b>am <b>ru</b>ns <b>f</b>or <b>a</b>n **allow/deny decision before Claude answers**, <b>s</b>o <b>disal</b>lowed <b>cont</b>ent <b>nev</b>er <b>reac</b>hes <b>Cla</b>ude.
+- <b>Need</b>ing <b>ful</b>ly <b>separ</b>ated <b>da</b>ta = <b>a</b> **separate organization**, <b>n</b>ot <b>a</b> <b>reten</b>tion <b>sett</b>ing.
+- <b>Choi</b>ces: <b>mat</b>ch <b>exis</b>ting <b>da</b>ta <b>pol</b>icy <b>wi</b>th <b>Compl</b>iance API <b>o</b>n (<b>defa</b>ult); <b>regul</b>ated <b>post</b>ure (<b>Compl</b>iance API <b>expe</b>cted, <b>ri</b>sk <b>own</b>er <b>se</b>ts <b>win</b>dow); <b>Compl</b>iance API <b>o</b>ff <b>wi</b>th <b>t</b>he <b>tu</b>rn-<b>o</b>n <b>condi</b>tion <b>docum</b>ented.
+
 
 ## 5.6 Bias source identification and mitigation
 

@@ -4,29 +4,30 @@
 
 ## Table of contents
 
-- [<b>Tok</b>ens <b>a</b>nd <b>t</b>he <b>cont</b>ext <b>win</b>dow](#tokens-and-the-context-window)
-- [<b>T</b>he <b>Mess</b>ages API](#the-messages-api)
-- [<b>St</b>op <b>reas</b>ons](#stop-reasons)
-- [<b>To</b>ol <b>u</b>se <b>a</b>nd <b>t</b>he <b>age</b>nt <b>lo</b>op](#tool-use-and-the-agent-loop)
-- [<b>Ser</b>ver <b>too</b>ls <b>v</b>s <b>cli</b>ent <b>too</b>ls](#server-tools-vs-client-tools)
-- [<b>Mod</b>el <b>Cont</b>ext <b>Prot</b>ocol (MCP)](#model-context-protocol-mcp)
-- [<b>Age</b>nt <b>Ski</b>lls](#agent-skills)
-- [<b>Cla</b>ude <b>Co</b>de](#claude-code)
-- [<b>Cla</b>ude <b>Age</b>nt SDK](#claude-agent-sdk)
-- [<b>Cla</b>ude <b>Mana</b>ged <b>Age</b>nts](#claude-managed-agents)
-- [<b>Deplo</b>yment <b>surf</b>aces](#deployment-surfaces)
-- [<b>Mod</b>el <b>tie</b>rs](#model-tiers)
-- [<b>Thin</b>king <b>a</b>nd <b>eff</b>ort](#thinking-and-effort)
-- [<b>Pro</b>mpt <b>cach</b>ing](#prompt-caching)
-- [<b>Mess</b>age <b>Batc</b>hes](#message-batches)
-- [<b>Cont</b>ext <b>manag</b>ement: <b>edit</b>ing, <b>compa</b>ction, <b>mem</b>ory](#context-management-editing-compaction-memory)
-- [<b>Retri</b>eval: RAG, <b>conte</b>xtual <b>retri</b>eval, <b>agen</b>tic <b>sea</b>rch](#retrieval-rag-contextual-retrieval-agentic-search)
-- [<b>Struc</b>tured <b>out</b>put](#structured-output)
-- [<b>Eva</b>ls <b>a</b>nd LLM-<b>a</b>s-<b>jud</b>ge](#evals-and-llm-as-judge)
-- [<b>Ze</b>ro <b>da</b>ta <b>reten</b>tion <b>a</b>nd <b>da</b>ta <b>resid</b>ency](#zero-data-retention-and-data-residency)
-- [<b>Pro</b>mpt <b>injec</b>tion](#prompt-injection)
-- [<b>Idempo</b>tency](#idempotency)
-- [<b>Work</b>flow <b>v</b>s <b>age</b>nt <b>v</b>s <b>augme</b>nted LLM](#workflow-vs-agent-vs-augmented-llm)
+- [<b>Tok</b>ens <b>a</b>nd <b>t</b>he <b>cont</b>ext <b>win</b>dow](00-claude-basics.md#tokens-and-the-context-window)
+- [<b>T</b>he <b>Mess</b>ages API](00-claude-basics.md#the-messages-api)
+- [<b>St</b>op <b>reas</b>ons](00-claude-basics.md#stop-reasons)
+- [<b>To</b>ol <b>u</b>se <b>a</b>nd <b>t</b>he <b>age</b>nt <b>lo</b>op](00-claude-basics.md#tool-use-and-the-agent-loop)
+- [<b>Ser</b>ver <b>too</b>ls <b>v</b>s <b>cli</b>ent <b>too</b>ls](00-claude-basics.md#server-tools-vs-client-tools)
+- [<b>Mod</b>el <b>Cont</b>ext <b>Prot</b>ocol (MCP)](00-claude-basics.md#model-context-protocol-mcp)
+- [<b>Age</b>nt <b>Ski</b>lls](00-claude-basics.md#agent-skills)
+- [<b>Cla</b>ude <b>Co</b>de](00-claude-basics.md#claude-code)
+- [<b>Cla</b>ude <b>Age</b>nt SDK](00-claude-basics.md#claude-agent-sdk)
+- [<b>Cla</b>ude <b>Mana</b>ged <b>Age</b>nts](00-claude-basics.md#claude-managed-agents)
+- [<b>Deplo</b>yment <b>surf</b>aces](00-claude-basics.md#deployment-surfaces)
+- [<b>Mod</b>el <b>tie</b>rs](00-claude-basics.md#model-tiers)
+- [<b>Thin</b>king <b>a</b>nd <b>eff</b>ort](00-claude-basics.md#thinking-and-effort)
+- [<b>Pro</b>mpt <b>cach</b>ing](00-claude-basics.md#prompt-caching)
+- [<b>Mess</b>age <b>Batc</b>hes](00-claude-basics.md#message-batches)
+- [<b>Cont</b>ext <b>manag</b>ement: <b>edit</b>ing, <b>compa</b>ction, <b>mem</b>ory](00-claude-basics.md#context-management-editing-compaction-memory)
+- [<b>Retri</b>eval: RAG, <b>conte</b>xtual <b>retri</b>eval, <b>agen</b>tic <b>sea</b>rch](00-claude-basics.md#retrieval-rag-contextual-retrieval-agentic-search)
+- [<b>Struc</b>tured <b>out</b>put](00-claude-basics.md#structured-output)
+- [<b>Eva</b>ls <b>a</b>nd LLM-<b>a</b>s-<b>jud</b>ge](00-claude-basics.md#evals-and-llm-as-judge)
+- [<b>Ze</b>ro <b>da</b>ta <b>reten</b>tion <b>a</b>nd <b>da</b>ta <b>resid</b>ency](00-claude-basics.md#zero-data-retention-and-data-residency)
+- [<b>Pro</b>mpt <b>injec</b>tion](00-claude-basics.md#prompt-injection)
+- [<b>Idempo</b>tency](00-claude-basics.md#idempotency)
+- [<b>Work</b>flow <b>v</b>s <b>age</b>nt <b>v</b>s <b>augme</b>nted LLM](00-claude-basics.md#workflow-vs-agent-vs-augmented-llm)
+- [From the prep courses](00-claude-basics.md#from-the-prep-courses)
 
 ---
 
@@ -212,3 +213,242 @@
 | **Skills-based** | A <b>gene</b>ral <b>age</b>nt <b>pl</b>us <b>pack</b>aged <b>Ski</b>lls <b>loa</b>ded <b>o</b>n <b>dem</b>and | <b>Reus</b>able <b>exper</b>tise <b>acr</b>oss <b>tea</b>ms, <b>wi</b>th <b>gover</b>nance <b>ov</b>er <b>sha</b>red <b>cont</b>ent |
 
 **Viability gate for agents** (<b>fr</b>om <b>Anthr</b>opic'<b>s</b> <b>guid</b>ance <b>o</b>n <b>buil</b>ding <b>age</b>nts): <b>g</b>o <b>agen</b>tic <b>on</b>ly <b>i</b>f <b>t</b>he <b>ta</b>sk <b>rea</b>lly <b>i</b>s <b>mul</b>ti-<b>st</b>ep <b>a</b>nd <b>ha</b>rd <b>t</b>o <b>spec</b>ify <b>i</b>n <b>adva</b>nce, <b>t</b>he <b>val</b>ue <b>justi</b>fies <b>hig</b>her <b>co</b>st <b>a</b>nd <b>late</b>ncy, <b>t</b>he <b>mod</b>el <b>i</b>s <b>demons</b>trably <b>capa</b>ble <b>a</b>t <b>t</b>he <b>ta</b>sk, <b>a</b>nd <b>err</b>ors <b>c</b>an <b>b</b>e <b>cau</b>ght <b>a</b>nd <b>recov</b>ered. <b>A</b>ny "<b>n</b>o" → <b>a</b> <b>simp</b>ler <b>patt</b>ern.
+
+---
+
+## From the prep courses
+
+Course-note sections that teach the platform basics every domain assumes.
+
+### AI Capabilities and Limitations: The big idea
+
+- <b>T</b>he **4D Framework** = <b>hum</b>an <b>compet</b>encies. **Capabilities & Limitations** = <b>t</b>he <b>mach</b>ine <b>prope</b>rties <b>tho</b>se <b>compet</b>encies <b>resp</b>ond <b>t</b>o. <b>T</b>wo <b>hal</b>ves <b>o</b>f <b>o</b>ne <b>sys</b>tem.
+- <b>Fo</b>ur <b>co</b>re <b>prope</b>rties: **Next Token Prediction, Knowledge, Working Memory, Steerability**.
+- <b>Dura</b>ble <b>mate</b>rial: <b>bound</b>aries <b>mo</b>ve <b>a</b>s <b>mod</b>els <b>impr</b>ove, <b>b</b>ut <b>t</b>he <b>prope</b>rties <b>st</b>ay.
+- **Calibrated trust** = <b>pla</b>ce <b>t</b>he <b>ta</b>sk <b>o</b>n <b>ea</b>ch <b>prop</b>erty'<b>s</b> <b>conti</b>nuum (<b>capab</b>ility ↔ <b>limit</b>ation) <b>a</b>nd <b>ver</b>ify <b>accord</b>ingly; <b>d</b>on'<b>t</b> <b>tru</b>st <b>o</b>r <b>dist</b>rust <b>whole</b>sale. <b>Sca</b>le: <b>tru</b>st <b>i</b>t → <b>sp</b>ot-<b>che</b>ck → <b>che</b>ck <b>deta</b>ils → <b>ver</b>ify <b>caref</b>ully → <b>hi</b>gh <b>ri</b>sk.
+
+### AI Capabilities and Limitations: Generative vs other AI
+
+- <b>Mo</b>st <b>depl</b>oyed AI (<b>sp</b>am <b>filt</b>ers, <b>recommen</b>dations, <b>fra</b>ud <b>detec</b>tion) *<b>class</b>ifies/<b>ran</b>ks* <b>exis</b>ting <b>cont</b>ent.
+- <b>Gener</b>ative AI (<b>transf</b>ormer <b>te</b>xt <b>mod</b>els) *<b>prod</b>uces <b>n</b>ew <b>cont</b>ent <b>o</b>ne <b>tok</b>en <b>a</b>t <b>a</b> <b>ti</b>me*.
+
+### AI Capabilities and Limitations: How AI gets its character (training fingerprints)
+
+| <b>Sta</b>ge | <b>Wh</b>at <b>happ</b>ens | <b>Res</b>ult |
+|---|---|---|
+| <b>P</b>re-<b>trai</b>ning | <b>Pred</b>ict <b>t</b>he <b>ne</b>xt <b>tok</b>en <b>ov</b>er <b>hu</b>ge <b>te</b>xt | A <b>docu</b>ment <b>compl</b>eter <b>wi</b>th <b>n</b>o <b>id</b>ea <b>o</b>f "<b>help</b>ing" |
+| <b>Fi</b>ne-<b>tun</b>ing | <b>Hum</b>an <b>prefe</b>rence <b>judgm</b>ents <b>sha</b>pe <b>behav</b>iour | <b>Assis</b>tant: <b>tre</b>ats <b>inp</b>ut <b>a</b>s <b>a</b> <b>requ</b>est, <b>answ</b>ers, <b>decl</b>ines <b>harm</b>ful <b>as</b>ks (<b>help</b>ful, <b>hon</b>est, <b>harm</b>less) |
+
+<b>Finger</b>prints <b>fi</b>ne-<b>tun</b>ing <b>lea</b>ves: **sycophancy**, **verbosity**, **occasional over-caution**, **loose confidence calibration** (<b>sta</b>ted <b>confi</b>dence ≠ <b>reliab</b>ility).
+<b>Te</b>st <b>th</b>em: <b>op</b>en <b>wi</b>th <b>a</b> <b>wro</b>ng <b>prem</b>ise ("<b>m</b>y <b>stra</b>tegy <b>i</b>s <b>bullet</b>proof") <b>v</b>s <b>expli</b>citly <b>inv</b>ite <b>disagr</b>eement; <b>a</b>sk <b>a</b> <b>o</b>ne-<b>sent</b>ence <b>ques</b>tion <b>wi</b>th <b>a</b>nd <b>with</b>out "<b>ans</b>wer <b>i</b>n <b>o</b>ne <b>sent</b>ence".
+
+### AI Capabilities and Limitations: The four properties
+
+| <b>Prop</b>erty | <b>Ques</b>tion | <b>Capab</b>ility <b>zo</b>ne | <b>Limit</b>ation <b>zo</b>ne | <b>Charact</b>eristic <b>fail</b>ures | <b>Prod</b>uct <b>mitiga</b>tions | 4D <b>li</b>nk |
+|---|---|---|---|---|---|---|
+| <b>Ne</b>xt <b>Tok</b>en <b>Predi</b>ction | <b>Whe</b>re <b>d</b>o <b>answ</b>ers <b>co</b>me <b>fr</b>om? | <b>We</b>ll-<b>wo</b>rn <b>pat</b>hs: <b>summa</b>rize, <b>refo</b>rmat, <b>expl</b>ain <b>com</b>mon <b>conc</b>epts | <b>Nov</b>el/<b>spa</b>rse <b>terri</b>tory; "<b>tr</b>ue <b>v</b>s <b>sou</b>nds <b>tr</b>ue" | <b>Halluci</b>nation, <b>confabu</b>lation (<b>fil</b>ls <b>ga</b>ps <b>inst</b>ead <b>o</b>f <b>flag</b>ging), <b>inconsi</b>stency (<b>samp</b>ling), <b>mispl</b>aced <b>confi</b>dence | <b>Citat</b>ions / <b>sou</b>rce <b>groun</b>ding, <b>uncert</b>ainty <b>signa</b>lling, <b>constr</b>ained <b>gener</b>ation / <b>ski</b>lls, <b>gener</b>ator-<b>veri</b>fier <b>lo</b>op | <b>Discer</b>nment |
+| <b>Knowl</b>edge | <b>Wh</b>at <b>do</b>es <b>i</b>t <b>kn</b>ow? | <b>Freq</b>uent, <b>rec</b>ent-<b>i</b>n-<b>trai</b>ning, <b>consi</b>stent <b>top</b>ics; <b>popu</b>lar <b>langu</b>ages | <b>Ra</b>re, <b>po</b>st-<b>cut</b>off, <b>nic</b>he, <b>loc</b>al, <b>conte</b>sted | <b>Cut</b>off, <b>stale</b>ness, <b>une</b>ven <b>cove</b>rage, <b>inher</b>ited <b>bi</b>as, <b>sou</b>rce <b>amne</b>sia | <b>W</b>eb <b>sea</b>rch, <b>retri</b>eval (RAG) / MCP, <b>to</b>ol <b>u</b>se, <b>expl</b>icit <b>cut</b>off <b>discl</b>osure | <b>Deleg</b>ation |
+| <b>Work</b>ing <b>Mem</b>ory | <b>Wh</b>at <b>i</b>s <b>i</b>t <b>atten</b>ding <b>t</b>o <b>n</b>ow? | <b>Mate</b>rial <b>fi</b>ts <b>comfor</b>tably, <b>curr</b>ent <b>sess</b>ion, <b>y</b>ou <b>sup</b>ply <b>cont</b>ext | <b>Ve</b>ry <b>lo</b>ng <b>do</b>cs/<b>convers</b>ations, <b>expec</b>ting <b>cro</b>ss-<b>sess</b>ion <b>conti</b>nuity | **Cliff, not gradient**: <b>sil</b>ent <b>trunc</b>ation; <b>lo</b>st <b>i</b>n <b>t</b>he <b>mid</b>dle; <b>n</b>o <b>persi</b>stent <b>mem</b>ory <b>b</b>y <b>defa</b>ult; <b>doe</b>sn'<b>t</b> <b>lea</b>rn <b>fr</b>om <b>yo</b>ur <b>correc</b>tions | <b>Mem</b>ory, <b>compa</b>ction/<b>summari</b>zation, <b>proj</b>ects/<b>works</b>paces, <b>ski</b>lls (<b>lo</b>ad <b>cont</b>ext <b>on</b>ly <b>wh</b>en <b>nee</b>ded), <b>lar</b>ger <b>wind</b>ows, <b>mul</b>ti-<b>age</b>nt <b>workf</b>lows | <b>Descri</b>ption |
+| <b>Steera</b>bility | <b>H</b>ow <b>mu</b>ch <b>a</b>m I <b>i</b>n <b>cont</b>rol? | <b>Sho</b>rt, <b>conc</b>rete, <b>verif</b>iable <b>instru</b>ctions (<b>for</b>mat, <b>len</b>gth, <b>ro</b>le) | <b>Lo</b>ng <b>reaso</b>ning <b>cha</b>ins, <b>abst</b>ract <b>as</b>ks, <b>nat</b>ive <b>nume</b>ric/<b>logi</b>cal <b>preci</b>sion | <b>Reaso</b>ning <b>dri</b>ft, <b>let</b>ter <b>ov</b>er <b>spi</b>rit, <b>pro</b>mpt <b>injec</b>tion (<b>instru</b>ctions <b>ins</b>ide <b>docum</b>ents <b>g</b>et <b>foll</b>owed) | <b>Sys</b>tem <b>prom</b>pts / <b>cus</b>tom <b>instru</b>ctions, <b>co</b>de <b>execu</b>tion, <b>visi</b>ble <b>reaso</b>ning, <b>struc</b>tured <b>outp</b>uts | <b>Descri</b>ption |
+
+<b>K</b>ey <b>poi</b>nts:
+- <b>Fabric</b>ation <b>concen</b>trates <b>i</b>n **specificity**: <b>nam</b>es, <b>dat</b>es, <b>stati</b>stics, <b>citat</b>ions, URLs, <b>quo</b>tes. <b>Mo</b>re <b>prec</b>ise <b>cla</b>im → <b>mo</b>re <b>verifi</b>cation.
+- <b>Knowl</b>edge <b>ques</b>tion <b>t</b>o <b>a</b>sk: <b>n</b>ot "<b>do</b>es <b>i</b>t <b>kn</b>ow <b>th</b>is?" <b>b</b>ut "<b>h</b>ow <b>we</b>ll-<b>repres</b>ented <b>w</b>as <b>th</b>is <b>i</b>n <b>trai</b>ning?"
+- <b>I</b>f <b>a</b>n <b>instru</b>ction <b>i</b>s <b>foll</b>owed <b>liter</b>ally <b>b</b>ut <b>usele</b>ssly, **restate the goal**; <b>repea</b>ting <b>i</b>t <b>lou</b>der <b>w</b>on'<b>t</b> <b>he</b>lp.
+
+### AI Capabilities and Limitations: Try it: Markov chains and sampling knobs
+
+- A <b>Mar</b>kov <b>cha</b>in "<b>tra</b>ins" <b>b</b>y <b>tall</b>ying <b>wo</b>rd→<b>ne</b>xt-<b>wo</b>rd <b>transi</b>tions (<b>frequ</b>ency <b>tab</b>le); <b>norma</b>lize <b>ro</b>ws → <b>probab</b>ility <b>distri</b>bution. <b>Pick</b>ing <b>t</b>he <b>ne</b>xt <b>wo</b>rd = **sampling** (<b>sa</b>me <b>te</b>rm <b>us</b>ed <b>f</b>or LLMs).
+- <b>Samp</b>ling <b>kno</b>bs: **temperature** (<b>focu</b>sed ↔ <b>ran</b>dom), **tail trimming**: **top-k** (<b>ke</b>ep N <b>mo</b>st <b>lik</b>ely), **top-p** (<b>ke</b>ep <b>smal</b>lest <b>s</b>et <b>summ</b>ing <b>t</b>o <b>p</b>; <b>ada</b>pts <b>t</b>o <b>confi</b>dence).
+- LLM <b>v</b>s <b>Mar</b>kov: LLM <b>rea</b>ds <b>t</b>he *<b>who</b>le <b>cont</b>ext* <b>a</b>nd <b>comp</b>utes <b>t</b>he <b>distri</b>bution <b>wi</b>th <b>a</b> <b>forw</b>ard <b>pa</b>ss <b>thro</b>ugh <b>bill</b>ions <b>o</b>f <b>param</b>eters; <b>samp</b>ling <b>i</b>s <b>t</b>he <b>sa</b>me. <b>Trai</b>ning <b>diff</b>ers <b>radic</b>ally, <b>trad</b>ing <b>explain</b>ability <b>f</b>or <b>capab</b>ility.
+- <b>Hist</b>ory: <b>Mar</b>kov 1906 → <b>n</b>-<b>gr</b>am <b>pho</b>ne <b>keybo</b>ards (~2010) → RNNs (~2015) → <b>transf</b>ormers (2017).
+
+### AI Capabilities and Limitations: Try it: embeddings and similarity search
+
+- <b>Keyw</b>ord <b>sea</b>rch <b>matc</b>hes <b>stri</b>ngs ("<b>c</b>ar" <b>mis</b>ses "<b>autom</b>obile"). **Embeddings** <b>tu</b>rn <b>te</b>xt <b>in</b>to <b>coordi</b>nates <b>s</b>o <b>simi</b>lar <b>mean</b>ings <b>s</b>it <b>clo</b>se <b>toge</b>ther; <b>emer</b>gent <b>fr</b>om <b>trai</b>ning, <b>n</b>ot <b>ha</b>nd-<b>map</b>ped.
+- <b>Retri</b>eval = <b>emb</b>ed <b>t</b>he <b>ques</b>tion, <b>ret</b>urn <b>t</b>he <b>near</b>est **k** <b>ite</b>ms (<b>simil</b>arity <b>sea</b>rch).
+- <b>Re</b>al <b>mod</b>els <b>u</b>se ~1,000 <b>dimen</b>sions (<b>exam</b>ple: <b>Voy</b>age AI, 1,024 <b>val</b>ues). <b>Out</b>put <b>len</b>gth <b>i</b>s <b>fix</b>ed <b>regar</b>dless <b>o</b>f <b>inp</b>ut <b>len</b>gth; <b>o</b>ne <b>chu</b>nk → <b>o</b>ne <b>vec</b>tor.
+- <b>Ax</b>es <b>a</b>re <b>unlab</b>eled/<b>emer</b>gent: <b>y</b>ou <b>c</b>an'<b>t</b> <b>na</b>me "<b>dimen</b>sion 847", <b>s</b>o <b>t</b>he <b>spa</b>ce <b>i</b>s <b>ha</b>rd <b>t</b>o <b>inter</b>pret.
+- **Cosine similarity** (<b>direc</b>tion, −1 <b>oppo</b>site, 0 <b>unrel</b>ated, 1 <b>ident</b>ical) <b>i</b>s <b>us</b>ed <b>rat</b>her <b>th</b>an <b>stra</b>ight-<b>li</b>ne <b>dist</b>ance.
+
+### AI Capabilities and Limitations: Try it: context degradation (lost in the middle)
+
+- <b>Ser</b>ial <b>posi</b>tion <b>eff</b>ect (<b>prim</b>acy + <b>rece</b>ncy): <b>hum</b>ans <b>a</b>nd LLMs <b>rec</b>all <b>t</b>he <b>sta</b>rt <b>a</b>nd <b>e</b>nd <b>be</b>st.
+- "<b>Lo</b>st <b>i</b>n <b>t</b>he <b>Mid</b>dle" (<b>L</b>iu <b>e</b>t <b>a</b>l., 2023): <b>accu</b>racy <b>fe</b>ll <b>b</b>y 30%+ <b>wh</b>en <b>t</b>he <b>k</b>ey <b>fa</b>ct <b>s</b>at <b>m</b>id-<b>cont</b>ext.
+- <b>Prac</b>tice: <b>p</b>ut <b>k</b>ey <b>instru</b>ctions **at the start and repeat near the end**; <b>cur</b>ate <b>ruthl</b>essly. <b>Mo</b>re <b>cont</b>ext ≠ <b>bet</b>ter <b>resu</b>lts; <b>eve</b>ry <b>addi</b>tion <b>pus</b>hes <b>somet</b>hing <b>in</b>to <b>t</b>he <b>mid</b>dle. <b>Th</b>at <b>tens</b>ion <b>i</b>s **context engineering**.
+
+### AI Capabilities and Limitations: Try it: letter vs spirit
+
+| <b>Instru</b>ction | <b>Wh</b>at <b>y</b>ou <b>actu</b>ally <b>mea</b>nt |
+|---|---|
+| "<b>Ma</b>ke <b>i</b>t <b>shor</b>ter" | <b>Surf</b>ace <b>t</b>he <b>a</b>sk <b>f</b>or <b>a</b> <b>skim</b>mer |
+| "<b>Ma</b>ke <b>i</b>t <b>mo</b>re <b>profes</b>sional" | <b>Refr</b>ame <b>f</b>or <b>a</b> <b>diffe</b>rent <b>audi</b>ence/<b>chan</b>nel |
+| "<b>A</b>dd <b>mo</b>re <b>det</b>ail" | <b>Exp</b>and <b>on</b>ly <b>wh</b>at <b>dri</b>ves <b>a</b> <b>deci</b>sion |
+
+<b>Clo</b>se <b>t</b>he <b>g</b>ap <b>b</b>y <b>stat</b>ing <b>t</b>he <b>go</b>al.
+
+### AI Capabilities and Limitations: When properties collide
+
+<b>Mo</b>st <b>re</b>al <b>fail</b>ures <b>a</b>re **two properties interacting**. <b>Na</b>me <b>t</b>he <b>pa</b>ir → <b>pi</b>ck <b>t</b>he <b>f</b>ix.
+
+| <b>Fail</b>ure <b>patt</b>ern | <b>Prope</b>rties (<b>whe</b>re <b>sta</b>ted) | <b>F</b>ix |
+|---|---|---|
+| <b>Halluc</b>inated <b>citat</b>ions / <b>speci</b>fics | <b>Ne</b>xt <b>Tok</b>en <b>Predi</b>ction + <b>Knowl</b>edge | <b>Ver</b>ify <b>speci</b>fics; <b>u</b>se <b>citat</b>ions/<b>sea</b>rch |
+| <b>Lo</b>ng-<b>conver</b>sation <b>dri</b>ft | <b>Work</b>ing <b>Mem</b>ory + <b>Steera</b>bility | <b>R</b>e-<b>sup</b>ply <b>cont</b>ext; <b>sta</b>rt <b>fre</b>sh |
+| <b>Confid</b>ently <b>wro</b>ng <b>ma</b>th | <b>N</b>ot <b>sta</b>ted <b>o</b>n <b>t</b>he <b>pa</b>ge (<b>m</b>y <b>read</b>ing: <b>steera</b>bility'<b>s</b> <b>preci</b>sion <b>lim</b>it) | <b>Offl</b>oad <b>t</b>o <b>co</b>de <b>execu</b>tion |
+| <b>Agree</b>able <b>b</b>ad <b>prem</b>ise | <b>N</b>ot <b>sta</b>ted <b>o</b>n <b>t</b>he <b>pa</b>ge (<b>m</b>y <b>read</b>ing: <b>sycop</b>hancy <b>finger</b>print) | <b>Inv</b>ite <b>push</b>back |
+
+### Platform and Model Foundations: Five behaviour properties
+
+**Core claim:** <b>fo</b>ur <b>decis</b>ions <b>ma</b>de *<b>bef</b>ore* <b>t</b>he <b>pro</b>mpt <b>s</b>et <b>t</b>he <b>qual</b>ity <b>ceil</b>ing: **entry point, capability layer, model, context management.**
+
+1. **Responses vary** (<b>probabi</b>listic, <b>n</b>ot <b>retri</b>eved). <b>Bui</b>ld <b>rev</b>iew <b>in</b>to <b>workf</b>lows <b>need</b>ing <b>consis</b>tency.
+2. **Confident tone ≠ accuracy.**
+3. **Context is a budget.** <b>Ne</b>ar <b>t</b>he <b>lim</b>it, <b>cla</b>ude.<b>a</b>i <b>au</b>to-<b>summa</b>rizes <b>earl</b>ier <b>mess</b>ages (<b>pa</b>id <b>pla</b>ns <b>wi</b>th <b>Co</b>de <b>Execu</b>tion <b>o</b>n); <b>det</b>ail <b>compr</b>esses, <b>s</b>o <b>ear</b>ly <b>instru</b>ctions <b>lo</b>se <b>for</b>ce.
+4. **Knowledge has a training cutoff.** <b>Conn</b>ect <b>a</b> <b>sou</b>rce, <b>u</b>se <b>w</b>eb <b>sea</b>rch <b>o</b>r <b>Rese</b>arch <b>f</b>or <b>curr</b>ent <b>in</b>fo.
+5. **Configured procedures (Skills) still vary.** <b>Th</b>ey <b>red</b>uce <b>vari</b>ance, <b>nev</b>er <b>rem</b>ove <b>i</b>t; <b>rev</b>iew <b>sta</b>ys.
+
+### Platform and Model Foundations: Entry points
+
+| <b>Ent</b>ry <b>poi</b>nt | <b>Wh</b>at <b>i</b>t <b>i</b>s | <b>U</b>se <b>wh</b>en |
+|---|---|---|
+| <b>Ch</b>at | <b>Defa</b>ult <b>unstru</b>ctured <b>conver</b>sation; <b>sav</b>ed <b>t</b>o <b>hist</b>ory; <b>Mem</b>ory <b>a</b>nd <b>pa</b>st-<b>ch</b>at <b>sea</b>rch <b>c</b>an <b>car</b>ry <b>cont</b>ext | <b>O</b>ne-<b>o</b>ff <b>quest</b>ions, <b>qui</b>ck <b>dra</b>fts, <b>explor</b>ation |
+| <b>Proj</b>ect | <b>Persi</b>stent <b>works</b>pace: **standing instructions + knowledge base + its own conversation list** (<b>cha</b>ts <b>sha</b>re <b>instru</b>ctions/KB, <b>n</b>ot <b>ea</b>ch <b>oth</b>er'<b>s</b> <b>cont</b>ext) | <b>Recur</b>ring <b>wo</b>rk <b>wi</b>th <b>sta</b>ble <b>cont</b>ext |
+| <b>Arti</b>fact | <b>Sepa</b>rate <b>edit</b>able <b>blo</b>ck <b>bes</b>ide <b>t</b>he <b>ch</b>at | <b>Out</b>put <b>i</b>s <b>a</b> <b>delive</b>rable (<b>do</b>cs, <b>tab</b>les, <b>repo</b>rts, <b>co</b>de) |
+| <b>Rese</b>arch | <b>Mul</b>ti-<b>st</b>ep, <b>mul</b>ti-<b>sou</b>rce <b>sea</b>rch + <b>synth</b>esis (<b>pa</b>id <b>pla</b>ns) | <b>De</b>ep <b>investi</b>gation / <b>curr</b>ent <b>mul</b>ti-<b>sou</b>rce <b>synth</b>esis |
+
+- <b>W</b>eb <b>sea</b>rch <b>i</b>s <b>a</b> <b>p</b>er-<b>ch</b>at <b>tog</b>gle <b>o</b>n <b>a</b>ll <b>pla</b>ns; <b>o</b>n <b>Te</b>am/<b>Enter</b>prise <b>a</b>n <b>Own</b>er/<b>Prim</b>ary <b>Own</b>er <b>mu</b>st <b>ena</b>ble <b>i</b>t <b>f</b>or <b>t</b>he <b>o</b>rg <b>fir</b>st. <b>Qui</b>ck <b>look</b>ups = <b>w</b>eb <b>sea</b>rch <b>i</b>n <b>Ch</b>at; <b>de</b>ep <b>synth</b>esis = <b>Rese</b>arch.
+- <b>Sme</b>ll: <b>past</b>ing <b>t</b>he <b>sa</b>me <b>backg</b>round <b>parag</b>raph <b>eve</b>ry <b>we</b>ek → <b>outg</b>rown <b>Ch</b>at.
+- **Project test:** <b>rec</b>urs? <b>sta</b>ble <b>cont</b>ext? <b>consi</b>stent <b>out</b>put <b>for</b>mat? **2+ yes → build a Project** (<b>set</b>up <b>recov</b>ered <b>i</b>n 2–3 <b>sess</b>ions). <b>Wor</b>ked <b>exam</b>ple: <b>wee</b>kly <b>sta</b>tus <b>rep</b>ort 40 <b>m</b>in (12 <b>m</b>in <b>cont</b>ext <b>load</b>ing) → 25 <b>m</b>in <b>i</b>n <b>a</b> <b>Proj</b>ect, <b>sa</b>me <b>qual</b>ity.
+
+### Platform and Model Foundations: Capability layer
+
+| <b>Lay</b>er | <b>Sol</b>ves |
+|---|---|
+| <b>Proj</b>ects | <b>Car</b>ry <b>cont</b>ext (<b>backg</b>round + <b>stan</b>ding <b>instru</b>ctions) |
+| <b>Ski</b>lls | <b>Def</b>ine <b>repea</b>table <b>proce</b>dures |
+| <b>Co</b>de <b>Execu</b>tion | <b>Ver</b>ify <b>comput</b>ations (<b>corr</b>ect, <b>n</b>ot <b>ju</b>st <b>plaus</b>ible) |
+| <b>Mem</b>ory | <b>Pers</b>ist <b>conti</b>nuity <b>acr</b>oss <b>sess</b>ions |
+
+<b>Lay</b>ers <b>a</b>re <b>indepe</b>ndent; <b>comb</b>ine <b>a</b>s <b>nee</b>ded.
+
+**Skills**
+- <b>Bui</b>lt-<b>i</b>n: <b>Exc</b>el, <b>Wo</b>rd, PowerPoint, PDF <b>cre</b>ate/<b>ed</b>it/<b>anal</b>yze. <b>Cus</b>tom <b>Ski</b>lls <b>add</b>ed <b>i</b>n <b>sett</b>ings.
+- <b>Li</b>ve <b>a</b>t **account level**, <b>n</b>ot <b>ins</b>ide <b>a</b> <b>Proj</b>ect; <b>Cla</b>ude <b>invo</b>kes <b>th</b>em <b>automat</b>ically <b>wh</b>en <b>rele</b>vant, <b>anyw</b>here.
+- <b>Red</b>uce <b>vari</b>ance, <b>d</b>on'<b>t</b> <b>elimi</b>nate <b>i</b>t.
+- <b>Ne</b>ed <b>a</b> **trust evaluation**: <b>a</b> <b>Ski</b>ll <b>ge</b>ts <b>what</b>ever <b>acc</b>ess <b>y</b>ou <b>gi</b>ve <b>Cla</b>ude. <b>Rev</b>iew <b>sou</b>rce <b>a</b>nd <b>permis</b>sions; <b>pre</b>fer <b>Anthr</b>opic-<b>prov</b>ided <b>o</b>r <b>o</b>rg-<b>appr</b>oved.
+
+**Code Execution** (<b>sand</b>box; <b>Cla</b>ude <b>wri</b>tes <b>a</b>nd <b>ru</b>ns <b>co</b>de). <b>U</b>se <b>i</b>t <b>when</b>ever: <b>numb</b>ers <b>wi</b>ll <b>b</b>e <b>us</b>ed/<b>repo</b>rted; <b>da</b>ta <b>i</b>s <b>transf</b>ormed/<b>clea</b>ned; <b>y</b>ou <b>ne</b>ed <b>a</b> <b>cha</b>rt; <b>y</b>ou <b>ne</b>ed <b>a</b> <b>re</b>al <b>fi</b>le (.xlsx, .pptx, .docx, .pdf).
+
+**Memory**
+- <b>Sto</b>res <b>recur</b>ring <b>ro</b>le <b>cont</b>ext, <b>for</b>mat <b>prefer</b>ences, <b>collab</b>orator <b>nam</b>es, <b>stan</b>ding <b>constr</b>aints.
+- <b>Cur</b>ate: <b>rev</b>iew <b>a</b>t <b>lea</b>st <b>mont</b>hly <b>f</b>or <b>act</b>ive <b>use</b>rs; <b>del</b>ete/<b>upd</b>ate <b>sta</b>le <b>entr</b>ies; <b>sta</b>le <b>mem</b>ory <b>misl</b>eads.
+- **Project-scoped Memory** <b>kee</b>ps <b>ea</b>ch <b>Proj</b>ect'<b>s</b> <b>mem</b>ory <b>sepa</b>rate (<b>cli</b>ent A <b>nev</b>er <b>lea</b>ks <b>in</b>to <b>cli</b>ent B).
+- **Incognito** <b>kee</b>ps <b>a</b> <b>stand</b>alone <b>ch</b>at <b>o</b>ut <b>o</b>f <b>Mem</b>ory <b>a</b>nd <b>hist</b>ory; <b>doe</b>sn'<b>t</b> <b>over</b>ride <b>o</b>rg <b>da</b>ta <b>reten</b>tion.
+- <b>Mem</b>ory <b>imp</b>ort <b>fr</b>om <b>oth</b>er AI <b>platf</b>orms: <b>experi</b>mental (<b>Ju</b>ne 2026); <b>Fr</b>ee, <b>P</b>ro, <b>M</b>ax, <b>Te</b>am (<b>n</b>ot <b>Enter</b>prise). <b>Fall</b>back: <b>a</b>dd <b>fac</b>ts <b>manu</b>ally <b>i</b>n <b>mem</b>ory <b>sett</b>ings, <b>n</b>ot <b>in</b>to <b>a</b> <b>Proj</b>ect KB.
+
+**Scenario:** <b>mont</b>hly <b>regul</b>atory <b>rep</b>ort <b>mov</b>ed <b>fr</b>om <b>Ch</b>at <b>t</b>o <b>Proj</b>ect + KB + <b>Ski</b>ll + <b>Co</b>de <b>Execu</b>tion: 65 → 30 <b>m</b>in, <b>verifi</b>cation <b>ke</b>pt, <b>ze</b>ro <b>err</b>ors <b>mon</b>ths 3–8. <b>Quest</b>ions <b>th</b>at <b>m</b>ap <b>t</b>o <b>lay</b>ers:
+
+| <b>Ques</b>tion | <b>Lay</b>er |
+|---|---|
+| <b>Wh</b>at'<b>s</b> <b>t</b>he <b>sa</b>me <b>eve</b>ry <b>ti</b>me? | <b>Stan</b>ding <b>instru</b>ctions + <b>Ski</b>ll |
+| <b>Wh</b>at <b>refer</b>ence <b>mate</b>rial <b>rec</b>urs? | <b>Knowl</b>edge <b>ba</b>se |
+| <b>Wh</b>at <b>mu</b>st <b>b</b>e <b>comp</b>uted <b>corre</b>ctly? | <b>Co</b>de <b>Execu</b>tion |
+| <b>Wh</b>at <b>cont</b>ext <b>sho</b>uld <b>car</b>ry <b>acr</b>oss <b>sess</b>ions? | <b>Mem</b>ory |
+
+**Checkpoint (contract review).** <b>T</b>he <b>pa</b>ge <b>doe</b>sn'<b>t</b> <b>sh</b>ow <b>t</b>he <b>ans</b>wer <b>k</b>ey; <b>m</b>y <b>place</b>ment: <b>fl</b>ag-<b>a</b>nd-<b>expl</b>ain <b>instru</b>ction → <b>stan</b>ding <b>instru</b>ctions; <b>extr</b>act-<b>a</b>nd-<b>for</b>mat <b>proce</b>dure → <b>Ski</b>ll; <b>cont</b>ract <b>play</b>book → <b>knowl</b>edge <b>ba</b>se; <b>pena</b>lty-<b>expo</b>sure <b>calcul</b>ation → <b>Co</b>de <b>Execu</b>tion. <b>T</b>he <b>fif</b>th <b>ca</b>rd (<b>th</b>is <b>cyc</b>le'<b>s</b> <b>contr</b>acts, <b>uplo</b>aded <b>ea</b>ch <b>sess</b>ion) <b>mu</b>st <b>sha</b>re <b>a</b> <b>buc</b>ket; <b>i</b>t <b>i</b>s <b>p</b>er-<b>sess</b>ion <b>inp</b>ut <b>rat</b>her <b>th</b>an <b>sta</b>ble <b>refer</b>ence, <b>s</b>o <b>conf</b>irm <b>t</b>he <b>inte</b>nded <b>ans</b>wer <b>i</b>n <b>t</b>he <b>cou</b>rse.
+
+### Platform and Model Foundations: Exercise: match scenario to configuration
+
+| <b>Ca</b>rd | <b>Configu</b>ration | <b>Fi</b>ts |
+|---|---|---|
+| A | <b>Proj</b>ect + <b>Ski</b>ll · <b>Son</b>net | <b>Recur</b>ring <b>struc</b>tured <b>ta</b>sk, <b>fix</b>ed <b>for</b>mat |
+| B | <b>Rese</b>arch · <b>Son</b>net | <b>Curr</b>ent <b>in</b>fo <b>bey</b>ond <b>trai</b>ning <b>cut</b>off |
+| C | <b>Co</b>de <b>Execu</b>tion · <b>Hai</b>ku/<b>Son</b>net | <b>Accu</b>rate <b>calcul</b>ation <b>o</b>n <b>a</b> <b>data</b>set |
+| D | <b>Proj</b>ect (KB) + <b>Arti</b>fact · <b>Op</b>us | <b>Nuan</b>ced <b>mul</b>ti-<b>sou</b>rce, <b>hi</b>gh-<b>sta</b>kes <b>delive</b>rable |
+| E | <b>Ch</b>at + <b>Arti</b>fact · <b>Son</b>net | <b>O</b>ne-<b>o</b>ff <b>draf</b>ting |
+| F | <b>Proj</b>ect + <b>Co</b>de <b>Execu</b>tion + <b>Ski</b>ll · <b>Son</b>net | <b>Recur</b>ring, <b>nume</b>ric, <b>consi</b>stent <b>for</b>mat |
+
+<b>Scena</b>rios (<b>m</b>y <b>answ</b>ers): S1 <b>compe</b>titor <b>laun</b>ches <b>la</b>st 90 <b>da</b>ys → **B**; S2 <b>wee</b>kly <b>meet</b>ing <b>not</b>es, <b>fix</b>ed <b>temp</b>late → **A**; S3 15-<b>pa</b>ge <b>boa</b>rd <b>anal</b>ysis <b>fr</b>om 4 <b>repo</b>rts → **D**; S4 800 <b>sur</b>vey <b>respo</b>nses, <b>rat</b>es <b>b</b>y <b>de</b>pt → **C**; S5 <b>mont</b>hly <b>vari</b>ance <b>anal</b>ysis → **F**; S6 <b>o</b>ne-<b>o</b>ff <b>ven</b>dor <b>rep</b>ly → **E**.
+S3 <b>justifi</b>cation: <b>Op</b>us <b>bu</b>ys <b>nuan</b>ced <b>interpr</b>etation <b>o</b>f <b>ambig</b>uous <b>sign</b>als; <b>cos</b>ts <b>spe</b>ed/<b>usa</b>ge.
+
+### Platform and Model Foundations: Module quiz (with answers)
+
+1. <b>Wee</b>kly <b>inven</b>tory <b>reconci</b>liation, <b>sta</b>ble <b>thres</b>hold <b>d</b>oc, <b>forma</b>tted <b>rep</b>ort → **Project + KB + standing instructions + Code Execution.**
+2. <b>Comp</b>ound <b>inte</b>rest, <b>fi</b>ve <b>varia</b>bles → **Code Execution** (<b>veri</b>fied, <b>n</b>ot <b>plaus</b>ible).
+3. 500 <b>ven</b>dor <b>agree</b>ments, <b>cle</b>ar <b>rub</b>ric, <b>o</b>ne <b>sess</b>ion → **Haiku** (<b>Op</b>us <b>on</b>ly <b>i</b>f <b>judg</b>ment <b>i</b>s <b>nuan</b>ced).
+4. <b>T</b>wo-<b>ho</b>ur <b>sess</b>ion <b>drif</b>ting <b>fr</b>om <b>t</b>he <b>frame</b>work → **new conversation from a summary** (<b>n</b>ot <b>repea</b>ting <b>instru</b>ctions, <b>n</b>ot <b>upgra</b>ding <b>mod</b>el).
+5. <b>Ke</b>ep <b>cli</b>ent A <b>cont</b>ext <b>o</b>ut <b>o</b>f <b>cli</b>ent B → **separate Projects + Project-scoped Memory** (<b>n</b>ot <b>Incog</b>nito, <b>n</b>ot <b>man</b>ual <b>clea</b>ring).
+
+### Claude Platform 101: What the Claude Platform is
+
+- <b>Anthr</b>opic'<b>s</b> <b>infrast</b>ructure <b>f</b>or <b>buil</b>ding <b>wi</b>th <b>Cla</b>ude **programmatically**: REST API, SDKs, CLIs, <b>a</b>nd <b>t</b>he **Claude Console** (API <b>ke</b>ys, <b>usa</b>ge, <b>mana</b>ged <b>age</b>nts, <b>pro</b>mpt <b>test</b>ing).
+- <b>Thr</b>ee <b>lay</b>ers: **Primitives** (<b>Mess</b>ages API, <b>to</b>ol <b>u</b>se, <b>fil</b>es, <b>w</b>eb <b>sea</b>rch, <b>co</b>de <b>execu</b>tion, MCP <b>serv</b>ers, <b>ski</b>lls) → **Infrastructure** (<b>mana</b>ged <b>age</b>nts, <b>retr</b>ies, <b>que</b>ues, <b>observa</b>bility) → **Controls** (<b>dashb</b>oards, <b>eva</b>ls). <b>Short</b>hand: *<b>bui</b>ld <b>wi</b>th <b>primi</b>tives, <b>sca</b>le <b>o</b>n <b>infrast</b>ructure, <b>r</b>un <b>wi</b>th <b>cont</b>rol.*
+- <b>Cons</b>ole <b>mirr</b>ors <b>th</b>is: <b>Sess</b>ions <b>pa</b>ge (<b>mana</b>ged <b>age</b>nt <b>sess</b>ions), <b>Usa</b>ge <b>pa</b>ge.
+- <b>Exam</b>ple: <b>he</b>lp-<b>de</b>sk "<b>dra</b>ft <b>rep</b>ly" <b>but</b>ton = <b>o</b>ne `messages.create` <b>wi</b>th `model` (<b>Hai</b>ku <b>f</b>or <b>sim</b>ple <b>draf</b>ting), `max_tokens`, `system` (<b>to</b>ne/<b>guide</b>lines), `messages` (<b>tic</b>ket <b>a</b>s `user`). <b>Y</b>ou <b>a</b>dd <b>Cla</b>ude <b>in</b>to <b>a</b>n <b>exis</b>ting <b>prod</b>uct <b>rat</b>her <b>th</b>an <b>buil</b>ding <b>a</b> <b>chat</b>bot.
+
+### Claude Platform 101: Your first API call
+
+- <b>G</b>et <b>a</b> <b>k</b>ey <b>a</b>t <b>plat</b>form.claude.com; <b>che</b>ck <b>cre</b>dit <b>o</b>n <b>t</b>he <b>Bill</b>ing <b>pa</b>ge.
+- <b>P</b>ut `ANTHROPIC_API_KEY=...` <b>i</b>n `.env.local`, <b>a</b>dd <b>i</b>t <b>t</b>o `.gitignore`; <b>nev</b>er <b>hard</b>code <b>ke</b>ys.
+- `npm install @anthropic-ai/sdk`. <b>R</b>un TS <b>wi</b>th <b>No</b>de 24+: `node --env-file=.env.local review.mts`.
+- <b>Requ</b>est <b>anat</b>omy: **model, max_tokens, messages** (`user`/`assistant` <b>rol</b>es). <b>Opti</b>onal **system** <b>sha</b>pes <b>pers</b>ona.
+- `response.content` <b>i</b>s <b>a</b>n **array of blocks** (<b>te</b>xt, tool_use, <b>thin</b>king…): <b>lo</b>op <b>a</b>nd <b>che</b>ck `block.type`.
+
+```ts
+const msg = await client.messages.create({
+  model: "<model-id>", max_tokens: 2048,
+  system: "You are a terse senior code reviewer. One paragraph.",
+  messages: [{ role: "user", content: `Review this code:\n${code}` }],
+});
+for (const b of msg.content) if (b.type === "text") console.log(b.text);
+```
+
+- <b>Produc</b>tized: <b>sa</b>me <b>ca</b>ll <b>ins</b>ide <b>a</b> <b>rou</b>te <b>hand</b>ler (<b>e</b>.g. <b>summa</b>rize <b>a</b> <b>trans</b>cript → <b>sa</b>ve <b>insi</b>ghts/<b>ris</b>ks <b>o</b>n <b>t</b>he DB <b>r</b>ow).
+
+### Claude Platform 101: The agent loop
+
+**Agent** = <b>Cla</b>ude <b>runn</b>ing <b>bo</b>th <b>sid</b>es <b>o</b>f <b>t</b>he <b>lo</b>op <b>with</b>out <b>a</b> <b>hum</b>an: <b>g</b>et <b>ta</b>sk → <b>pi</b>ck <b>to</b>ol → <b>exec</b>ute → <b>rep</b>eat <b>unt</b>il <b>do</b>ne.
+
+<b>Lo</b>op:
+1. <b>Se</b>nd <b>mess</b>ages + `tools`.
+2. <b>Cla</b>ude <b>retu</b>rns <b>a</b> <b>fin</b>al <b>ans</b>wer <b>o</b>r <b>a</b> `tool_use` <b>requ</b>est.
+3. <b>Yo</b>ur <b>co</b>de <b>ru</b>ns <b>t</b>he <b>to</b>ol.
+4. <b>Se</b>nd <b>ba</b>ck <b>a</b> `tool_result` (<b>wi</b>th <b>matc</b>hing `tool_use_id`).
+5. <b>Rep</b>eat <b>whi</b>le `stop_reason == "tool_use"`. `end_turn` = <b>do</b>ne. **Any other stop reason also ends the loop.**
+
+```python
+while True:
+    r = client.messages.create(model=M, max_tokens=1024, tools=tools, messages=messages)
+    if r.stop_reason == "end_turn":
+        print(text_of(r)); break
+    elif r.stop_reason == "tool_use":
+        results = [{"type": "tool_result", "tool_use_id": b.id, "content": run_tool(b.name, b.input)}
+                   for b in r.content if b.type == "tool_use"]
+        messages += [{"role": "assistant", "content": r.content},
+                     {"role": "user", "content": results}]
+    else:  # max_tokens, refusal, ...
+        print("Stopped early:", r.stop_reason); break
+```
+
+- <b>To</b>ol <b>defin</b>ition = `name`, `description`, `input_schema` (JSON <b>Sch</b>ema).
+- **Don't omit the else branch**: <b>a</b> <b>rep</b>ly <b>c</b>ut <b>a</b>t `max_tokens` <b>ad</b>ds <b>noth</b>ing <b>t</b>o `messages`, <b>s</b>o <b>t</b>he <b>lo</b>op <b>wou</b>ld <b>res</b>end (<b>a</b>nd <b>r</b>e-<b>p</b>ay <b>f</b>or) <b>t</b>he <b>sa</b>me <b>requ</b>est <b>fore</b>ver.
+- <b>Pyt</b>hon <b>set</b>up: `python3 -m venv .venv`, `pip install anthropic python-dotenv`, `load_dotenv(".env.local")`.
+- <b>Weat</b>her <b>de</b>mo = 2 API <b>cal</b>ls, 1 <b>to</b>ol <b>execu</b>tion, 1 <b>ans</b>wer.
+- <b>Produ</b>ction <b>exam</b>ple: <b>compl</b>iance <b>age</b>nt <b>rea</b>ds <b>a</b> <b>struc</b>tural <b>rep</b>ort, <b>loo</b>ks <b>u</b>p <b>buil</b>ding <b>cod</b>es <b>v</b>ia <b>a</b> <b>to</b>ol, <b>wri</b>tes <b>find</b>ings <b>t</b>o DB; <b>stre</b>ams <b>t</b>o UI <b>v</b>ia <b>ser</b>ver-<b>se</b>nt <b>eve</b>nts. <b>Sa</b>me <b>lo</b>op, <b>re</b>al <b>too</b>ls.
+- **You own the loop and tools; Claude owns the reasoning.** <b>Mana</b>ged <b>age</b>nts <b>r</b>un <b>th</b>is <b>lo</b>op <b>f</b>or <b>y</b>ou.
+
+### Claude Platform 101: Tool use
+
+- A **tool** = <b>a</b> <b>func</b>tion <b>y</b>ou <b>def</b>ine <b>a</b>nd <b>exp</b>ose. **Claude requests; your code executes**; <b>t</b>he <b>res</b>ult <b>go</b>es <b>ba</b>ck; <b>Cla</b>ude <b>conti</b>nues.
+- <b>Defin</b>ition = JSON <b>Sch</b>ema <b>wi</b>th **name, description, input_schema**, <b>pas</b>sed <b>a</b>s <b>t</b>he `tools` <b>arr</b>ay.
+- **The description is what Claude reads to decide.** <b>Vag</b>ue <b>descri</b>ptions <b>a</b>re <b>t</b>he #1 <b>rea</b>son <b>age</b>nts <b>misf</b>ire <b>o</b>r <b>ign</b>ore <b>too</b>ls.
+- `stop_reason: "tool_use"` → <b>r</b>un <b>to</b>ol → <b>se</b>nd <b>a</b> `user` <b>mess</b>age <b>conta</b>ining <b>a</b> `tool_result` <b>blo</b>ck <b>wi</b>th <b>t</b>he <b>matc</b>hing `tool_use_id`.
+- <b>Mult</b>iple <b>too</b>ls: <b>Cla</b>ude <b>pic</b>ks <b>whi</b>ch <b>a</b>nd <b>i</b>n <b>wh</b>at <b>ord</b>er (<b>somet</b>imes <b>seve</b>ral <b>i</b>n <b>o</b>ne <b>tu</b>rn). <b>Disp</b>atch <b>o</b>n `name` (<b>swi</b>tch); <b>add</b>ing <b>a</b> <b>to</b>ol = <b>a</b>dd <b>t</b>o <b>arr</b>ay + <b>a</b>dd <b>a</b> <b>ca</b>se.
+- **Tool runner** (<b>be</b>ta, <b>i</b>n <b>t</b>he TS, <b>Pyt</b>hon, <b>Ru</b>by, C#, <b>G</b>o, <b>Ja</b>va, PHP SDKs) <b>ru</b>ns <b>t</b>he <b>who</b>le tool_use/tool_result <b>lo</b>op. <b>I</b>n TS <b>u</b>se `betaZodTool()` (<b>Z</b>od ≥ 3.25.0) <b>wi</b>th `name`, `description`, `inputSchema`, `run`; <b>th</b>en `client.beta.messages.toolRunner({...tools})` <b>a</b>nd `await` <b>i</b>t <b>f</b>or <b>t</b>he <b>fin</b>al <b>mess</b>age. <b>Z</b>od <b>al</b>so <b>valid</b>ates <b>Cla</b>ude'<b>s</b> <b>inp</b>ut.
+- <b>Re</b>al <b>too</b>ls <b>a</b>re <b>th</b>in <b>wrap</b>pers <b>aro</b>und <b>funct</b>ions <b>y</b>ou <b>alre</b>ady <b>ha</b>ve (<b>e</b>.g. `lookup_building_code`, `search_building_code`).
+- <b>Spec</b>trum: <b>r</b>un <b>t</b>he <b>lo</b>op <b>your</b>self → <b>to</b>ol <b>run</b>ner → <b>mana</b>ged <b>age</b>nts (<b>who</b>le <b>age</b>nt <b>hos</b>ted).
+
+### Claude Platform 101: Quiz
+
+<b>N</b>ot <b>capt</b>ured (<b>loa</b>ds <b>interac</b>tively; <b>answe</b>ring <b>wou</b>ld <b>sub</b>mit <b>i</b>t).

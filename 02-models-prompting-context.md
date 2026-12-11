@@ -10,15 +10,15 @@
 
 ## Table of contents
 
-- [<b>Ex</b>am <b>ski</b>lls](#exam-skills)
-- [2.1 <b>Mod</b>el <b>ti</b>er <b>selec</b>tion](#21-model-tier-selection)
-- [2.2 <b>Sys</b>tem <b>pro</b>mpt <b>diagn</b>osis <b>a</b>nd <b>revi</b>sion](#22-system-prompt-diagnosis-and-revision)
-- [2.3 <b>Promp</b>ting <b>techn</b>ique <b>selec</b>tion](#23-prompting-technique-selection)
-- [2.4 <b>Cont</b>ext <b>compos</b>ition <b>a</b>nd <b>tok</b>en <b>econo</b>mics](#24-context-composition-and-token-economics)
-- [2.5 <b>Cac</b>he <b>breakp</b>oints <b>a</b>nd <b>reus</b>able <b>packa</b>ging](#25-cache-breakpoints-and-reusable-packaging)
-- [2.6 <b>Reaso</b>ning <b>eff</b>ort <b>a</b>nd <b>cont</b>ext <b>lifec</b>ycle](#26-reasoning-effort-and-context-lifecycle)
-- [<b>Gotc</b>has <b>a</b>nd <b>ex</b>am <b>tra</b>ps](#gotchas-and-exam-traps)
-- [<b>Qui</b>ck-<b>rec</b>all <b>summ</b>ary](#quick-recall-summary)
+- [<b>Ex</b>am <b>ski</b>lls](02-models-prompting-context.md#exam-skills)
+- [2.1 <b>Mod</b>el <b>ti</b>er <b>selec</b>tion](02-models-prompting-context.md#21-model-tier-selection)
+- [2.2 <b>Sys</b>tem <b>pro</b>mpt <b>diagn</b>osis <b>a</b>nd <b>revi</b>sion](02-models-prompting-context.md#22-system-prompt-diagnosis-and-revision)
+- [2.3 <b>Promp</b>ting <b>techn</b>ique <b>selec</b>tion](02-models-prompting-context.md#23-prompting-technique-selection)
+- [2.4 <b>Cont</b>ext <b>compos</b>ition <b>a</b>nd <b>tok</b>en <b>econo</b>mics](02-models-prompting-context.md#24-context-composition-and-token-economics)
+- [2.5 <b>Cac</b>he <b>breakp</b>oints <b>a</b>nd <b>reus</b>able <b>packa</b>ging](02-models-prompting-context.md#25-cache-breakpoints-and-reusable-packaging)
+- [2.6 <b>Reaso</b>ning <b>eff</b>ort <b>a</b>nd <b>cont</b>ext <b>lifec</b>ycle](02-models-prompting-context.md#26-reasoning-effort-and-context-lifecycle)
+- [<b>Gotc</b>has <b>a</b>nd <b>ex</b>am <b>tra</b>ps](02-models-prompting-context.md#gotchas-and-exam-traps)
+- [<b>Qui</b>ck-<b>rec</b>all <b>summ</b>ary](02-models-prompting-context.md#quick-recall-summary)
 
 ## Exam skills
 
@@ -57,6 +57,98 @@
 ### Going deeper: model routing
 
 **Routing** <b>sen</b>ds <b>ea</b>ch <b>requ</b>est <b>t</b>o <b>t</b>he <b>chea</b>pest <b>mod</b>el <b>th</b>at <b>c</b>an <b>han</b>dle <b>i</b>t. <b>A</b> <b>com</b>mon <b>sha</b>pe: <b>a</b> <b>sma</b>ll <b>mod</b>el <b>class</b>ifies <b>o</b>r <b>tria</b>ges, <b>a</b> <b>m</b>id-<b>ti</b>er <b>mod</b>el <b>do</b>es <b>mo</b>st <b>o</b>f <b>t</b>he <b>wo</b>rk, <b>a</b>nd <b>t</b>he <b>t</b>op <b>ti</b>er <b>i</b>s <b>cal</b>led <b>on</b>ly <b>wh</b>en <b>t</b>he <b>m</b>id-<b>ti</b>er <b>fla</b>gs <b>l</b>ow <b>confi</b>dence <b>o</b>r <b>t</b>he <b>ta</b>sk <b>i</b>s <b>kno</b>wn <b>t</b>o <b>b</b>e <b>ha</b>rd. <b>T</b>he <b>rou</b>ter <b>its</b>elf <b>mu</b>st <b>b</b>e <b>che</b>ap <b>a</b>nd <b>i</b>s <b>evalu</b>ated <b>li</b>ke <b>a</b>ny <b>oth</b>er <b>compo</b>nent (<b>h</b>ow <b>oft</b>en <b>do</b>es <b>i</b>t <b>se</b>nd <b>ha</b>rd <b>cas</b>es <b>t</b>o <b>t</b>he <b>sma</b>ll <b>mod</b>el?). <b>Jud</b>ge <b>i</b>t <b>b</b>y **cost per correct outcome**, <b>n</b>ot <b>co</b>st <b>p</b>er <b>tok</b>en: <b>a</b> <b>chea</b>per <b>mod</b>el <b>th</b>at <b>fai</b>ls <b>a</b>nd <b>retr</b>ies <b>c</b>an <b>co</b>st <b>mo</b>re.
+
+### From the prep courses
+
+#### Course notes: two model frames
+
+<b>T</b>he <b>cour</b>ses <b>d</b>on'<b>t</b> <b>agr</b>ee <b>o</b>n <b>t</b>he <b>mod</b>el <b>lin</b>eup. <b>the Platform and Model Foundations and Product Foundations courses <b>tea</b>ch <b>t</b>he **three-tier Haiku / Sonnet / Opus** <b>fra</b>me <b>wi</b>th **Sonnet as the default**, <b>a</b>nd <b>the Platform and Model Foundations course says <b>t</b>he <b>certifi</b>cation <b>pi</b>ns <b>th</b>at <b>fra</b>me. <b>the Choosing the Right Claude Model and Claude Platform 101 courses <b>a</b>dd **Fable** <b>abo</b>ve <b>Op</b>us, <b>a</b>nd <b>the Choosing the Right Claude Model tutorial recommends **starting on Opus** <b>i</b>n <b>t</b>he <b>Cla</b>ude <b>ap</b>ps. <b>F</b>or <b>ex</b>am <b>quest</b>ions, <b>u</b>se <b>t</b>he <b>thr</b>ee-<b>ti</b>er <b>fra</b>me.
+
+#### Platform and Model Foundations: Choosing models
+
+| <b>Ti</b>er | <b>Stre</b>ngth | <b>Typi</b>cal <b>tas</b>ks |
+|---|---|---|
+| <b>Hai</b>ku | <b>Fast</b>est, <b>mo</b>st <b>effic</b>ient | <b>Classif</b>ication, <b>extra</b>ction, <b>forma</b>tting, <b>sim</b>ple <b>summa</b>ries, <b>hi</b>gh <b>vol</b>ume, <b>l</b>ow <b>co</b>st-<b>o</b>f-<b>err</b>or |
+| <b>Son</b>net | <b>Bala</b>nced; **default starting point** | <b>Draf</b>ting, <b>synth</b>esis, <b>anal</b>ysis, <b>rese</b>arch <b>he</b>lp, <b>docu</b>ment <b>rev</b>iew |
+| <b>Op</b>us | <b>High</b>est <b>capab</b>ility; <b>slo</b>wer | <b>Nuan</b>ced <b>judg</b>ment, <b>comp</b>lex <b>mul</b>ti-<b>st</b>ep <b>reaso</b>ning, <b>ambig</b>uous <b>inp</b>uts, <b>hi</b>gh-<b>sta</b>kes / <b>cli</b>ent-<b>fac</b>ing |
+
+- <b>Son</b>net <b>fal</b>ls <b>sho</b>rt <b>o</b>n <b>a</b> <b>comp</b>lex <b>ta</b>sk → <b>upgr</b>ade <b>t</b>o <b>Op</b>us. <b>Vol</b>ume + <b>struc</b>ture → <b>Hai</b>ku.
+- <b>O</b>n <b>mete</b>red/API <b>pla</b>ns <b>t</b>he <b>spe</b>ed/<b>capab</b>ility <b>tra</b>de-<b>o</b>ff <b>i</b>s <b>al</b>so <b>a</b> **per-call cost** <b>tra</b>de-<b>o</b>ff (<b>Op</b>us <b>us</b>es <b>mo</b>re <b>p</b>er <b>ca</b>ll).
+- <b>Pic</b>ker <b>lin</b>eup, <b>defa</b>ult <b>mod</b>el <b>a</b>nd <b>au</b>to-<b>switc</b>hing <b>va</b>ry <b>b</b>y <b>pl</b>an. <b>T</b>he <b>cou</b>rse <b>not</b>es <b>a</b> <b>fou</b>rth <b>ti</b>er <b>abo</b>ve <b>Op</b>us <b>exi</b>sts (<b>Cla</b>ude <b>Fab</b>le 5, GA 2026-06-09) <b>b</b>ut <b>t</b>he <b>ce</b>rt <b>pi</b>ns <b>t</b>he **three-tier Haiku/Sonnet/Opus frame** (<b>n</b>ot <b>ex</b>am-<b>rele</b>vant).
+
+#### Choosing the Right Claude Model: The four models (menu order)
+
+> **Exam note:** <b>th</b>is <b>tuto</b>rial <b>teac</b>hes <b>t</b>he <b>fo</b>ur-<b>mod</b>el <b>lin</b>eup (<b>Fab</b>le, <b>Op</b>us, <b>Son</b>net, <b>Hai</b>ku) <b>a</b>nd "<b>sta</b>rt <b>o</b>n <b>Op</b>us". <b>the Platform and Model Foundations course says <b>t</b>he <b>certifi</b>cation <b>pi</b>ns <b>t</b>he **three-tier Haiku/Sonnet/Opus frame** <b>wi</b>th <b>Son</b>net <b>a</b>s <b>t</b>he <b>usu</b>al <b>star</b>ting <b>poi</b>nt <b>f</b>or <b>knowl</b>edge <b>wo</b>rk. <b>F</b>or <b>t</b>he <b>ex</b>am, <b>u</b>se <b>cou</b>rse 3'<b>s</b> <b>fra</b>me; <b>u</b>se <b>th</b>is <b>tuto</b>rial <b>f</b>or <b>re</b>al-<b>wor</b>ld <b>prod</b>uct <b>u</b>se.
+
+| <b>Mod</b>el | <b>Usa</b>ge | <b>F</b>or | <b>Exc</b>els <b>a</b>t | <b>No</b>te |
+|---|---|---|---|---|
+| <b>Fab</b>le | <b>Heav</b>iest | <b>Toug</b>hest, <b>lo</b>ng-<b>runn</b>ing, <b>mo</b>st <b>impor</b>tant <b>proj</b>ects | <b>Ha</b>rd <b>op</b>en-<b>end</b>ed <b>prob</b>lems, <b>de</b>ep <b>investi</b>gation <b>ov</b>er <b>lo</b>ts <b>o</b>f <b>mate</b>rial, <b>lo</b>ng <b>wo</b>rk <b>wi</b>th <b>few</b>er <b>che</b>ck-<b>i</b>ns | <b>Bur</b>ns <b>lim</b>it <b>fas</b>ter <b>o</b>n <b>so</b>me <b>pla</b>ns; <b>ru</b>ns <b>o</b>n <b>usa</b>ge <b>cred</b>its <b>o</b>n <b>oth</b>ers |
+| <b>Op</b>us | <b>Hea</b>vy | **Start here.** <b>Dai</b>ly <b>dri</b>ver <b>f</b>or <b>comp</b>lex <b>cod</b>ing <b>a</b>nd <b>knowl</b>edge <b>wo</b>rk | <b>Produ</b>ction-<b>rea</b>dy <b>co</b>de, <b>comp</b>lex <b>anal</b>ysis <b>need</b>ing <b>judg</b>ment | <b>Us</b>es <b>mo</b>re <b>lim</b>it <b>th</b>an <b>Son</b>net <b>b</b>ut <b>oft</b>en <b>fini</b>shes <b>ha</b>rd <b>wo</b>rk <b>i</b>n <b>few</b>er <b>tur</b>ns |
+| <b>Son</b>net | <b>Mode</b>rate | <b>Effic</b>ient <b>f</b>or <b>simp</b>ler <b>tas</b>ks | <b>Ever</b>yday <b>poli</b>shed <b>do</b>cs, <b>sli</b>des, <b>she</b>ets | <b>Fas</b>ter, <b>chea</b>per, <b>so</b>me <b>qual</b>ity <b>lo</b>ss <b>o</b>n <b>ha</b>rd <b>wo</b>rk |
+| <b>Hai</b>ku | <b>Ligh</b>test | <b>Hi</b>gh-<b>vol</b>ume, <b>co</b>st-<b>sensi</b>tive <b>wo</b>rk; <b>mai</b>nly <b>f</b>or <b>peo</b>ple <b>buil</b>ding <b>prod</b>ucts | <b>Summa</b>ries, <b>compac</b>tions, DB <b>quer</b>ies, <b>classif</b>ication | <b>N</b>ot <b>recomm</b>ended <b>a</b>s <b>a</b> <b>defa</b>ult |
+
+- <b>Capab</b>ility = <b>t</b>he <b>knowl</b>edge, <b>reaso</b>ning <b>a</b>nd <b>judg</b>ment <b>t</b>he <b>mod</b>el <b>bri</b>ngs; <b>cont</b>ext <b>a</b>nd <b>stee</b>ring <b>c</b>an'<b>t</b> <b>rai</b>se <b>i</b>t.
+- <b>Mo</b>re <b>capa</b>ble → <b>bet</b>ter <b>wi</b>th <b>ambig</b>uity <b>a</b>nd <b>lo</b>ng <b>tas</b>ks <b>whe</b>re <b>o</b>ne <b>wro</b>ng <b>st</b>ep <b>casc</b>ades; <b>oft</b>en <b>few</b>er <b>tur</b>ns.
+- <b>Pla</b>ns: <b>Fr</b>ee = <b>Hai</b>ku + <b>Son</b>net. <b>Pa</b>id <b>ad</b>ds <b>Op</b>us <b>a</b>nd <b>mo</b>re <b>head</b>room. <b>Fab</b>le <b>acc</b>ess <b>depe</b>nds <b>o</b>n <b>pl</b>an (<b>somet</b>imes <b>usa</b>ge <b>cred</b>its). <b>Adm</b>ins <b>c</b>an <b>rest</b>rict <b>whi</b>ch <b>mod</b>els <b>app</b>ear.
+- <b>Op</b>us <b>i</b>s <b>t</b>he <b>defa</b>ult <b>o</b>n <b>P</b>ro, <b>M</b>ax, <b>Ult</b>ra <b>a</b>nd <b>Te</b>am. <b>I</b>f <b>yo</b>ur <b>o</b>rg <b>defa</b>ults <b>t</b>o <b>Son</b>net, <b>sta</b>rt <b>the</b>re.
+
+#### Choosing the Right Claude Model: Two knobs: model and effort
+
+- **Model** <b>se</b>ts <b>capab</b>ility (<b>a</b>nd <b>co</b>st <b>p</b>er <b>tok</b>en).
+- **Effort** <b>se</b>ts <b>thorou</b>ghness: <b>hig</b>her = <b>lon</b>ger <b>thin</b>king, <b>mo</b>re <b>to</b>ol <b>cal</b>ls, <b>mo</b>re <b>se</b>lf-<b>chec</b>king, <b>mo</b>re <b>tok</b>ens.
+
+**Procedure:** <b>sta</b>rt <b>a</b>t <b>defa</b>ult. <b>I</b>f <b>t</b>he <b>res</b>ult <b>i</b>s <b>o</b>ff, <b>fir</b>st <b>che</b>ck <b>pro</b>mpt <b>a</b>nd <b>fil</b>es <b>ga</b>ve <b>Cla</b>ude <b>wh</b>at <b>i</b>t <b>nee</b>ded. <b>Th</b>en <b>cha</b>nge **one setting at a time, effort first.**
+
+| <b>Wh</b>at <b>y</b>ou <b>not</b>ice | <b>D</b>o |
+|---|---|
+| <b>Mis</b>sed <b>instru</b>ctions, <b>lo</b>ng <b>wo</b>rk <b>sto</b>ps <b>ear</b>ly | <b>Rai</b>se <b>eff</b>ort |
+| <b>Sti</b>ll <b>sho</b>rt <b>o</b>f <b>qual</b>ity <b>wi</b>th <b>fu</b>ll <b>cont</b>ext <b>a</b>nd <b>rai</b>sed <b>eff</b>ort | <b>Swi</b>tch <b>t</b>o <b>a</b> <b>lar</b>ger <b>mod</b>el |
+| <b>Verb</b>ose <b>with</b>out <b>bet</b>ter <b>qual</b>ity, <b>sco</b>pe <b>cre</b>ep | <b>Low</b>er <b>eff</b>ort |
+| <b>Qual</b>ity <b>fi</b>ne <b>a</b>t <b>low</b>er <b>eff</b>ort <b>b</b>ut <b>wa</b>nt <b>fas</b>ter | <b>T</b>ry <b>a</b> <b>le</b>ss <b>capa</b>ble <b>mod</b>el (<b>comp</b>are <b>fir</b>st) |
+
+#### Choosing the Right Claude Model: Usage and cost
+
+- <b>Usa</b>ge <b>coun</b>ted <b>i</b>n **tokens** (<b>read</b>ing <b>pro</b>mpt, <b>fil</b>es, <b>thin</b>king, <b>writ</b>ing).
+- <b>Mod</b>el → <b>co</b>st **per token**. <b>Eff</b>ort → **how many tokens** <b>a</b> <b>ta</b>sk <b>us</b>es.
+- <b>Wh</b>at <b>matt</b>ers <b>i</b>s **cost per task**: <b>o</b>n <b>lo</b>ng/<b>ambig</b>uous <b>wo</b>rk <b>a</b> <b>capa</b>ble <b>mod</b>el <b>m</b>ay <b>ta</b>ke 2 <b>tur</b>ns <b>v</b>s 6, <b>s</b>o <b>i</b>t <b>c</b>an <b>b</b>e <b>chea</b>per <b>over</b>all.
+- <b>T</b>o <b>sa</b>ve <b>lim</b>it, **lower effort first**: <b>kee</b>ps <b>t</b>he <b>mod</b>el'<b>s</b> <b>judg</b>ment; <b>switc</b>hing <b>mod</b>el <b>chan</b>ges <b>bo</b>th <b>co</b>st <b>a</b>nd <b>capab</b>ility.
+
+#### Choosing the Right Claude Model: Picking by the work
+
+<b>T</b>wo <b>quest</b>ions: <b>h</b>ow <b>lo</b>ng <b>wou</b>ld <b>i</b>t <b>ta</b>ke <b>with</b>out AI? <b>H</b>ow <b>cle</b>ar <b>i</b>s <b>t</b>he <b>corr</b>ect <b>out</b>put? <b>Lon</b>ger + <b>le</b>ss <b>cle</b>ar → <b>mo</b>re <b>capa</b>ble <b>mod</b>el. <b>Al</b>so <b>wei</b>gh <b>sta</b>kes, <b>h</b>ow <b>eas</b>ily <b>y</b>ou <b>c</b>an <b>ver</b>ify, <b>a</b>nd <b>spe</b>ed <b>nee</b>ded. <b>Exam</b>ple: <b>after</b>noon-<b>t</b>o-<b>a</b>-<b>d</b>ay <b>wo</b>rk <b>wi</b>th <b>judg</b>ment <b>throu</b>ghout (<b>cont</b>ract <b>redli</b>ning, <b>fu</b>ll <b>repo</b>rts, <b>comp</b>lex <b>anal</b>ysis) → <b>Op</b>us <b>clo</b>se <b>f</b>it, <b>Fab</b>le/<b>Son</b>net <b>part</b>ial, <b>Hai</b>ku <b>n</b>ot <b>a</b> <b>f</b>it.
+
+**Try it:** <b>ta</b>ke <b>o</b>ne <b>boun</b>ded <b>ta</b>sk <b>a</b>nd <b>o</b>ne <b>lo</b>ng <b>mul</b>ti-<b>st</b>ep <b>ta</b>sk; <b>def</b>ine "<b>go</b>od" <b>fir</b>st; <b>r</b>un <b>bo</b>th <b>o</b>n <b>Op</b>us <b>a</b>nd <b>Son</b>net <b>wi</b>th <b>sa</b>me <b>pro</b>mpt/<b>fil</b>es <b>a</b>t <b>defa</b>ult <b>eff</b>ort <b>i</b>n <b>n</b>ew <b>cha</b>ts; <b>cou</b>nt <b>stee</b>ring <b>tur</b>ns/<b>retr</b>ies. <b>Sa</b>me <b>tur</b>ns → <b>ke</b>ep <b>yo</b>ur <b>usu</b>al <b>mod</b>el; <b>few</b>er <b>tur</b>ns <b>o</b>r <b>a</b> <b>bet</b>ter <b>fi</b>nd → <b>u</b>se <b>th</b>at <b>o</b>ne.
+
+**Over time:** <b>ea</b>ch <b>n</b>ew <b>mod</b>el (<b>inclu</b>ding <b>a</b> <b>new</b>er <b>vers</b>ion <b>o</b>f <b>you</b>rs) → <b>rer</b>un <b>g</b>o-<b>t</b>o <b>tas</b>ks; <b>y</b>ou <b>m</b>ay <b>g</b>et <b>t</b>he <b>sa</b>me <b>res</b>ult <b>a</b>t <b>low</b>er <b>eff</b>ort, <b>i</b>.e. <b>chea</b>per.
+
+#### Claude Platform 101: Choosing the right model (API)
+
+| <b>Ti</b>er | <b>U</b>se |
+|---|---|
+| <b>Fab</b>le | <b>Abo</b>ve <b>Op</b>us; <b>toug</b>hest <b>chall</b>enges; <b>cos</b>ts <b>mo</b>re <b>th</b>an <b>Op</b>us |
+| <b>Op</b>us | <b>Mo</b>st <b>capa</b>ble <b>co</b>re <b>ti</b>er; <b>slow</b>est, <b>pric</b>iest; <b>de</b>ep <b>reaso</b>ning, <b>comp</b>lex <b>anal</b>ysis, <b>mul</b>ti-<b>st</b>ep <b>cod</b>ing, <b>nuan</b>ced <b>writ</b>ing |
+| <b>Son</b>net | <b>Bala</b>nced; <b>mo</b>st <b>produ</b>ction <b>wo</b>rk |
+| <b>Hai</b>ku | <b>Fast</b>est, <b>chea</b>pest; <b>classif</b>ication, <b>extra</b>ction, <b>rout</b>ing <b>a</b>t <b>vol</b>ume |
+
+- <b>Bui</b>ld <b>a</b> **simple eval first**: 20–30 <b>represe</b>ntative <b>re</b>al <b>exam</b>ples, <b>sco</b>red <b>agai</b>nst <b>wh</b>at "<b>go</b>od" <b>mea</b>ns.
+- <b>R</b>un **Haiku first, step up only if quality fails** (<b>Hai</b>ku → <b>Son</b>net → <b>Op</b>us). *<b>T</b>he <b>rig</b>ht <b>mod</b>el <b>i</b>s <b>t</b>he <b>chea</b>pest <b>o</b>ne <b>who</b>se <b>out</b>put <b>y</b>ou'<b>d</b> <b>sh</b>ip.*
+- `response.usage` <b>retu</b>rns `input_tokens` / `output_tokens` (<b>wh</b>at <b>y</b>ou'<b>r</b>e <b>bil</b>led <b>o</b>n).
+- <b>Rec</b>ent <b>mod</b>els **think by default** <b>a</b>nd <b>thin</b>king <b>tok</b>ens <b>cou</b>nt <b>tow</b>ard `max_tokens`: <b>lea</b>ve <b>ro</b>om.
+- <b>Produ</b>ction: **route per task in one endpoint** (<b>clas</b>sify <b>wi</b>th <b>Hai</b>ku, <b>dra</b>ft <b>cli</b>ent <b>upda</b>tes <b>wi</b>th <b>Son</b>net, RFP <b>respo</b>nses <b>wi</b>th <b>Op</b>us).
+
+#### Product Foundations: Model selection and trade-offs
+
+| <b>Mod</b>el (<b>a</b>s <b>nam</b>ed <b>i</b>n <b>cou</b>rse) | <b>Co</b>st / <b>cont</b>ext | <b>Be</b>st <b>f</b>or |
+|---|---|---|
+| <b>Cla</b>ude <b>Hai</b>ku 4.5 | <b>Low</b>est; 200k | <b>Re</b>al-<b>ti</b>me <b>ap</b>ps, <b>s</b>ub-<b>age</b>nts, CI/CD, <b>inl</b>ine <b>comple</b>tions, <b>hi</b>gh-<b>vol</b>ume <b>scri</b>pted <b>tas</b>ks |
+| <b>Cla</b>ude <b>Son</b>net 4.6 | <b>M</b>id; 1M | **Production default**: <b>dai</b>ly <b>d</b>ev <b>wo</b>rk, <b>funct</b>ions, <b>tes</b>ts, <b>do</b>cs, <b>mo</b>st <b>feat</b>ures; <b>whe</b>re <b>pil</b>ots <b>sta</b>rt |
+| <b>Cla</b>ude <b>Op</b>us 4.8 | <b>High</b>est; 1M | <b>Auton</b>omous <b>refac</b>tors, <b>mul</b>ti-<b>ho</b>ur <b>tas</b>ks, <b>archit</b>ecture <b>rev</b>iew; <b>rig</b>ht-<b>fir</b>st-<b>ti</b>me <b>wo</b>rk |
+
+- <b>Deci</b>sion: **start with Sonnet**; <b>Op</b>us <b>f</b>or <b>susta</b>ined <b>reaso</b>ning / <b>lo</b>ng-<b>hori</b>zon / <b>hi</b>gh-<b>auto</b>nomy; <b>Hai</b>ku <b>wh</b>en <b>vol</b>ume <b>a</b>nd <b>co</b>st <b>domi</b>nate.
+- **Effort lever first** (<b>chea</b>per <b>th</b>an <b>switc</b>hing <b>ti</b>er): <b>o</b>n <b>Op</b>us 4.8 `xhigh` <b>i</b>s <b>recomm</b>ended <b>f</b>or <b>cod</b>ing/<b>agen</b>tic <b>wo</b>rk; <b>o</b>n <b>Son</b>net 4.6 <b>eff</b>ort <b>go</b>es <b>u</b>p <b>t</b>o `high`. <b>Sma</b>ll <b>tas</b>ks (<b>un</b>it <b>tes</b>ts <b>f</b>or <b>a</b> 20-<b>li</b>ne <b>func</b>tion) <b>ga</b>in <b>noth</b>ing <b>fr</b>om <b>mo</b>re <b>eff</b>ort; <b>mul</b>ti-<b>fi</b>le <b>refac</b>tors <b>wi</b>th <b>cro</b>ss-<b>mod</b>ule <b>anal</b>ysis <b>d</b>o.
+- **Model selection = architecture decision; effort = performance lever.**
+- <b>Scen</b>ario: 50 <b>de</b>vs <b>doi</b>ng <b>rout</b>ine <b>wo</b>rk + <b>sma</b>ll <b>gro</b>up <b>runn</b>ing <b>overn</b>ight <b>auton</b>omous <b>refac</b>tors → **Sonnet default, Opus for overnight runs** (C). <b>A</b>ll-<b>Hai</b>ku <b>degr</b>ades <b>t</b>he <b>ha</b>rd <b>wo</b>rk; <b>a</b>ll-<b>Op</b>us <b>ad</b>ds ~65% <b>co</b>st <b>f</b>or <b>n</b>o <b>ga</b>in <b>o</b>n <b>rout</b>ine <b>wo</b>rk; <b>a</b>ll-<b>Son</b>net <b>over</b>pays <b>f</b>or <b>hi</b>gh-<b>vol</b>ume <b>scri</b>pted <b>tas</b>ks <b>Hai</b>ku <b>c</b>an <b>d</b>o.
+
 
 ## 2.2 System prompt diagnosis and revision
 
@@ -118,6 +210,39 @@
 **Method.** (1) <b>Meas</b>ure <b>tok</b>en <b>cou</b>nts <b>p</b>er <b>pa</b>rt (<b>t</b>he API <b>repo</b>rts <b>usa</b>ge; <b>cou</b>nt-<b>tok</b>ens <b>endpo</b>ints <b>exi</b>st). (2) <b>Mult</b>iply <b>b</b>y <b>cal</b>ls <b>p</b>er <b>d</b>ay. (3) <b>C</b>ut <b>wh</b>at <b>i</b>sn'<b>t</b> **task-relevant**: <b>verb</b>ose <b>to</b>ol <b>outp</b>uts, <b>unu</b>sed <b>to</b>ol <b>defini</b>tions, <b>dupli</b>cated <b>instru</b>ctions. (4) <b>Cac</b>he <b>wh</b>at'<b>s</b> <b>sta</b>ble <b>a</b>nd <b>repe</b>ated.
 
 **Exam traps.** <b>Cutt</b>ing <b>tok</b>ens <b>th</b>at <b>t</b>he <b>ta</b>sk <b>nee</b>ds (<b>f</b>or <b>exam</b>ple <b>trunc</b>ating <b>t</b>he <b>cont</b>ract <b>cla</b>use <b>und</b>er <b>rev</b>iew) <b>fai</b>ls <b>t</b>he "<b>with</b>out <b>los</b>ing <b>ta</b>sk-<b>rele</b>vant <b>inform</b>ation" <b>condi</b>tion. <b>T</b>he <b>be</b>st <b>ans</b>wer <b>redu</b>ces <b>t</b>he <b>bigg</b>est **repeated** <b>co</b>st <b>fir</b>st.
+
+### From the prep courses
+
+#### Claude Platform 101: Context management (API)
+
+<b>Cont</b>ext = <b>every</b>thing <b>Cla</b>ude <b>se</b>es <b>o</b>n <b>a</b> <b>tu</b>rn: <b>sys</b>tem <b>pro</b>mpt, <b>mess</b>age <b>hist</b>ory, <b>to</b>ol <b>defini</b>tions <b>a</b>nd <b>resu</b>lts, <b>fil</b>es <b>a</b>nd <b>ski</b>lls, <b>thin</b>king <b>blo</b>cks. <b>Y</b>ou <b>p</b>ay <b>f</b>or <b>i</b>t <b>i</b>n <b>a</b>nd <b>o</b>ut; <b>wh</b>en <b>t</b>he <b>win</b>dow <b>i</b>s <b>fu</b>ll **the request fails**. <b>Go</b>al: <b>f</b>it <b>t</b>he *<b>rig</b>ht* <b>thi</b>ngs <b>i</b>n.
+
+<b>Fo</b>ur <b>patt</b>erns (<b>thr</b>ee API <b>feat</b>ures + <b>o</b>ne <b>des</b>ign <b>patt</b>ern):
+
+| <b>Patt</b>ern | <b>Wh</b>at | <b>Fix</b>es |
+|---|---|---|
+| <b>Ju</b>st-<b>i</b>n-<b>ti</b>me <b>cont</b>ext (<b>des</b>ign <b>patt</b>ern) | <b>Lo</b>ad <b>on</b>ly <b>wh</b>at'<b>s</b> <b>nee</b>ded <b>n</b>ow; <b>too</b>ls <b>pu</b>ll <b>mo</b>re <b>o</b>n <b>dem</b>and (<b>e</b>.g. `lookup_building_code` <b>inst</b>ead <b>o</b>f <b>t</b>he <b>who</b>le <b>co</b>de <b>bo</b>ok <b>i</b>n <b>t</b>he <b>pro</b>mpt) | <b>Win</b>dow <b>si</b>ze |
+| <b>Ser</b>ver-<b>si</b>de <b>compa</b>ction | `context_management={"edits": [{"type": "compact_20260112"}]}` (<b>be</b>ta `compact-2026-01-12`); <b>au</b>to-<b>summa</b>rizes <b>o</b>ld <b>tur</b>ns <b>pa</b>st <b>a</b> <b>trig</b>ger <b>thres</b>hold | <b>Win</b>dow <b>si</b>ze <b>o</b>n <b>lo</b>ng <b>ru</b>ns |
+| <b>Pro</b>mpt <b>cach</b>ing | <b>Ma</b>rk <b>sta</b>ble <b>par</b>ts (<b>sys</b>tem <b>pro</b>mpt, <b>to</b>ol <b>de</b>fs, <b>lo</b>ng <b>do</b>cs) <b>a</b>nd <b>reu</b>se <b>chea</b>ply (<b>e</b>.g. 4k-<b>tok</b>en <b>sys</b>tem <b>pro</b>mpt <b>×</b> 100 <b>cal</b>ls/<b>ho</b>ur) | <b>Co</b>st |
+| <b>Mem</b>ory <b>to</b>ol | <b>Cla</b>ude <b>rea</b>ds/<b>wri</b>tes <b>a</b> <b>mem</b>ory <b>direc</b>tory <b>v</b>ia <b>to</b>ol <b>cal</b>ls; **you implement the storage**; <b>Anthr</b>opic <b>au</b>to-<b>inje</b>cts <b>a</b>n <b>instru</b>ction <b>t</b>o <b>che</b>ck <b>mem</b>ory <b>fir</b>st | <b>Statele</b>ssness <b>acr</b>oss <b>sess</b>ions |
+
+<b>Lay</b>er <b>th</b>em <b>i</b>n <b>produ</b>ction. <b>Mana</b>ged <b>age</b>nts <b>sh</b>ip <b>wi</b>th **caching and compaction on by default**.
+
+#### CCDV-P Agent Architecture: How context affects performance and cost
+
+<b>Part</b>ial <b>over</b>lap <b>wi</b>th [AI Capabilities and Limitations](00-claude-basics.md#ai-capabilities-and-limitations-the-big-idea) (<b>knowl</b>edge, <b>work</b>ing <b>mem</b>ory). <b>Wro</b>ng <b>answ</b>ers <b>usua</b>lly <b>co</b>me <b>fr</b>om **missing, incorrect or low-quality context**, <b>n</b>ot <b>decep</b>tion.
+
+<b>Thr</b>ee <b>sour</b>ces <b>o</b>f <b>a</b>n <b>ans</b>wer, <b>i</b>n <b>ord</b>er:
+1. **Parametric memory**: <b>knowl</b>edge <b>bak</b>ed <b>in</b>to <b>t</b>he <b>weig</b>hts, <b>a</b> <b>si</b>de <b>eff</b>ect <b>o</b>f <b>lear</b>ning <b>t</b>o <b>pred</b>ict <b>te</b>xt; <b>str</b>ong <b>o</b>n <b>com</b>mon <b>fac</b>ts, <b>wea</b>ker <b>o</b>n <b>nic</b>he/<b>rec</b>ent <b>on</b>es.
+2. **Context you supply**: <b>past</b>ing <b>a</b> <b>fa</b>ct <b>o</b>r <b>attac</b>hing <b>a</b> <b>docu</b>ment <b>tur</b>ns <b>a</b>n <b>impos</b>sible <b>ques</b>tion ("<b>gue</b>st <b>wi</b>fi <b>pass</b>word <b>a</b>t <b>o</b>ur <b>Lake</b>side <b>off</b>ice?") <b>in</b>to <b>a</b>n <b>ea</b>sy <b>o</b>ne. <b>Giv</b>ing <b>i</b>t <b>every</b>thing = **context stuffing**; <b>i</b>t <b>wor</b>ks <b>wit</b>hin <b>lim</b>its.
+3. **Agentic context**: <b>Cla</b>ude <b>deci</b>des <b>ea</b>ch <b>tu</b>rn <b>whet</b>her <b>t</b>o <b>ans</b>wer <b>fr</b>om <b>wh</b>at <b>i</b>t <b>h</b>as <b>o</b>r <b>ca</b>ll <b>a</b> <b>to</b>ol (<b>sea</b>rch, <b>cale</b>ndar, <b>mess</b>ages), <b>a</b>nd <b>on</b>ly <b>too</b>ls <b>actu</b>ally <b>loa</b>ded. <b>Hig</b>her **effort** → <b>mo</b>re <b>lik</b>ely <b>t</b>o <b>sea</b>rch/<b>re</b>ad/<b>che</b>ck (<b>bet</b>ter <b>ans</b>wer, <b>big</b>ger <b>win</b>dow).
+
+- <b>Flag</b>ship <b>mod</b>els <b>ho</b>ld <b>u</b>p <b>t</b>o **~1M tokens** (~<b>thr</b>ee <b>cop</b>ies <b>o</b>f *<b>Mo</b>by-<b>Di</b>ck*). <b>I</b>t <b>sti</b>ll <b>fil</b>ls <b>beca</b>use <b>mo</b>st <b>tok</b>ens <b>ar</b>en'<b>t</b> <b>you</b>rs: <b>i</b>n <b>t</b>he <b>de</b>mo <b>t</b>he <b>typ</b>ed <b>ques</b>tion <b>w</b>as 28 <b>tok</b>ens, <b>sys</b>tem <b>pro</b>mpt 345, <b>o</b>ne <b>sea</b>rch <b>res</b>ult 184.
+- **Compaction:** <b>ne</b>ar <b>t</b>he <b>lim</b>it <b>t</b>he <b>a</b>pp <b>withh</b>olds <b>yo</b>ur <b>tu</b>rn, <b>as</b>ks <b>Cla</b>ude <b>t</b>o <b>summa</b>rize <b>t</b>he <b>conver</b>sation, <b>repl</b>aces <b>hist</b>ory <b>wi</b>th <b>t</b>he <b>summ</b>ary, <b>th</b>en <b>sen</b>ds <b>yo</b>ur <b>tu</b>rn. <b>Bet</b>ter <b>th</b>an <b>ear</b>ly <b>vers</b>ions <b>b</b>ut <b>sti</b>ll <b>a</b> <b>summ</b>ary <b>th</b>at **can lose details**.
+- **Written memory** (<b>v</b>s <b>param</b>etric): <b>Cla</b>ude <b>wri</b>tes <b>not</b>es <b>i</b>n <b>o</b>ne <b>conver</b>sation <b>th</b>at <b>a</b>re <b>inse</b>rted <b>a</b>t <b>t</b>he <b>sta</b>rt <b>o</b>f <b>t</b>he <b>ne</b>xt. <b>Cla</b>ude <b>Co</b>de <b>us</b>es **CLAUDE.md** <b>fil</b>es; <b>cla</b>ude.<b>a</b>i <b>kee</b>ps <b>mem</b>ory <b>i</b>n <b>sett</b>ings. <b>Go</b>od <b>mem</b>ory <b>kee</b>ps **durable** <b>fac</b>ts (<b>proj</b>ect, <b>prefer</b>ences, <b>relatio</b>nships) <b>a</b>nd **looks up** <b>chang</b>eable <b>deta</b>ils (RSVP <b>cou</b>nts, <b>quo</b>tes).
+- **Prepended context** (<b>exam</b>ple ~19k <b>tok</b>ens <b>bef</b>ore <b>yo</b>ur <b>fir</b>st <b>mess</b>age): <b>sys</b>tem <b>pro</b>mpt (~9k, <b>writ</b>ten <b>b</b>y <b>t</b>he <b>a</b>pp <b>devel</b>oper), <b>mem</b>ory, <b>too</b>ls, <b>ski</b>lls, <b>e</b>tc. <b>Anthr</b>opic <b>publi</b>shes <b>i</b>ts <b>ap</b>ps' <b>sys</b>tem <b>prom</b>pts.
+- **Context is re-sent every turn** → <b>a</b> <b>sho</b>rt <b>ques</b>tion <b>la</b>te <b>i</b>n <b>a</b> <b>lo</b>ng <b>ch</b>at <b>cos</b>ts <b>mo</b>re <b>th</b>an <b>i</b>n <b>a</b> <b>fre</b>sh <b>o</b>ne; **starting a new chat** <b>c</b>an <b>b</b>e <b>chea</b>pest <b>a</b>nd <b>fast</b>est.
+
 
 ## 2.5 Cache breakpoints and reusable packaging
 
@@ -189,6 +314,31 @@
 - **Scope it** <b>p</b>er <b>us</b>er (<b>personal</b>ization) <b>o</b>r <b>p</b>er <b>proj</b>ect (<b>a</b> <b>lo</b>ng-<b>runn</b>ing <b>age</b>nt'<b>s</b> <b>prog</b>ress <b>not</b>es). <b>Nev</b>er <b>o</b>ne <b>sha</b>red <b>direc</b>tory <b>acr</b>oss <b>tena</b>nts.
 - **Keep it append-mostly and prune it.** <b>What</b>ever <b>Cla</b>ude <b>loa</b>ds <b>fr</b>om <b>mem</b>ory <b>sti</b>ll <b>cos</b>ts <b>cont</b>ext.
 - **Secure it:** <b>vali</b>date <b>pat</b>hs <b>s</b>o <b>t</b>he <b>age</b>nt <b>c</b>an'<b>t</b> <b>esc</b>ape <b>i</b>ts <b>direc</b>tory; <b>tre</b>at <b>wh</b>at'<b>s</b> <b>writ</b>ten <b>the</b>re <b>a</b>s <b>untru</b>sted <b>inp</b>ut <b>ne</b>xt <b>ti</b>me <b>i</b>t'<b>s</b> <b>re</b>ad.
+
+### From the prep courses
+
+#### Platform and Model Foundations: Context management
+
+<b>Sig</b>ns <b>a</b> <b>sess</b>ion <b>nee</b>ds <b>he</b>lp: <b>Cla</b>ude <b>sto</b>ps <b>follo</b>wing <b>earl</b>ier <b>instru</b>ctions; <b>repl</b>ies <b>on</b>ly <b>tra</b>ck <b>t</b>he <b>lat</b>est <b>tu</b>rn; <b>accu</b>racy <b>dro</b>ps <b>i</b>n <b>wa</b>ys <b>consi</b>stent <b>wi</b>th <b>miss</b>ing <b>ear</b>ly <b>cont</b>ext.
+
+| <b>Resp</b>onse | <b>Wh</b>en |
+|---|---|
+| **Restart** | <b>Drif</b>ted <b>bey</b>ond <b>reco</b>very, <b>o</b>r <b>n</b>ew <b>ta</b>sk <b>i</b>n <b>sa</b>me <b>works</b>tream (<b>Proj</b>ect <b>instru</b>ctions/KB <b>car</b>ry <b>ov</b>er; <b>thr</b>ead <b>doe</b>sn'<b>t</b>) |
+| **Summarize** | <b>A</b>sk <b>f</b>or <b>sta</b>te <b>summ</b>ary (<b>decis</b>ions, WIP, <b>op</b>en <b>quest</b>ions), <b>pas</b>te <b>in</b>to <b>a</b> <b>n</b>ew <b>ch</b>at |
+| **Persist** | <b>In</b>fo <b>nee</b>ded <b>i</b>n <b>a</b>ll <b>fut</b>ure <b>sess</b>ions → <b>Mem</b>ory <b>o</b>r <b>Proj</b>ect KB |
+
+<b>Usa</b>ge <b>lim</b>its: <b>sho</b>rt <b>roll</b>ing <b>sess</b>ion <b>win</b>dow + <b>wee</b>kly <b>lim</b>its <b>o</b>n <b>pa</b>id <b>pla</b>ns (<b>sepa</b>rate <b>wee</b>kly <b>po</b>ol <b>f</b>or <b>t</b>op <b>ti</b>er); <b>va</b>ry <b>b</b>y <b>pl</b>an. <b>F</b>or <b>hea</b>vy <b>wo</b>rk: <b>segm</b>ent <b>tas</b>ks, <b>sa</b>ve <b>inte</b>rim <b>prog</b>ress <b>t</b>o KB, <b>rest</b>art <b>fr</b>om <b>summa</b>ries.
+
+#### Claude Platform 101: Extended thinking
+
+- <b>Cla</b>ude <b>reas</b>ons <b>st</b>ep <b>b</b>y <b>st</b>ep (<b>cha</b>in <b>o</b>f <b>thou</b>ght) <b>bef</b>ore <b>answe</b>ring; <b>prev</b>ents <b>confi</b>dent <b>wro</b>ng <b>answ</b>ers <b>o</b>n <b>mul</b>ti-<b>st</b>ep <b>prob</b>lems.
+- <b>O</b>n <b>Op</b>us 5: **adaptive thinking, on by default, no token budget**; <b>Cla</b>ude <b>deci</b>des <b>wh</b>en <b>a</b>nd <b>h</b>ow <b>mu</b>ch.
+- <b>Thin</b>king <b>te</b>xt <b>i</b>s <b>hid</b>den <b>unl</b>ess `thinking={"type": "adaptive", "display": "summarized"}` → <b>summ</b>ary <b>retu</b>rned <b>a</b>s `thinking` <b>blo</b>cks.
+- <b>Cont</b>rol <b>dep</b>th <b>wi</b>th **`effort` inside `output_config`** (<b>got</b>cha: <b>n</b>ot <b>ne</b>xt <b>t</b>o `thinking`): `low | medium | high` (<b>defa</b>ult) `| xhigh | max`.
+- <b>U</b>se <b>f</b>or <b>ma</b>th, <b>mul</b>ti-<b>st</b>ep <b>log</b>ic, <b>debug</b>ging, <b>regul</b>atory <b>anal</b>ysis, <b>tra</b>de-<b>of</b>fs. **Skip** <b>f</b>or <b>classif</b>ication, <b>extra</b>ction, <b>boiler</b>plate (<b>ad</b>ds <b>late</b>ncy <b>a</b>nd <b>co</b>st <b>on</b>ly).
+- <b>I</b>n <b>a</b> <b>to</b>ol <b>lo</b>op, <b>se</b>nd <b>Cla</b>ude'<b>s</b> <b>resp</b>onse <b>ba</b>ck **unchanged, thinking blocks included**. <b>Thin</b>king <b>m</b>ay <b>app</b>ear <b>bef</b>ore <b>to</b>ol <b>cal</b>ls, <b>aft</b>er, <b>o</b>r <b>bo</b>th.
+- <b>Produ</b>ction <b>val</b>ue: <b>conne</b>cting <b>iss</b>ues <b>acr</b>oss <b>a</b> <b>docu</b>ment (<b>e</b>.g. <b>wi</b>nd-<b>lo</b>ad <b>sp</b>ec <b>i</b>n §3 <b>confli</b>cting <b>wi</b>th <b>a</b> <b>mate</b>rial <b>sp</b>ec <b>elsew</b>here).
+
 
 ---
 
