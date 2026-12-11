@@ -16,7 +16,7 @@
 
 ## Course notes
 
-Notes from the Claude Architect learning path on Anthropic Partner Academy, one file per course: [course-notes/claude-architect-path](course-notes/claude-architect-path/README.md). They record what each prep course says; the domain files teach the exam. The CCDV-P course notes live in the [CCDV-P repo](https://github.com/sudu1994/CCDV-p/tree/main/course-notes/claude-developer-professional).
+Notes from the Claude Architect learning path on Anthropic Partner Academy, one file per course: [course-notes/claude-architect-path](course-notes/claude-architect-path/README.md). They record what each prep course says; the domain files teach the exam. Notes from the CCDV-P (Developer – Professional) prep courses are in [course-notes/claude-developer-professional](course-notes/claude-developer-professional/README.md), with a skip list of the lessons that repeat the Architect path and a map to the domain files here.
 
 ## Files
 
