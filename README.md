@@ -16,7 +16,7 @@
 
 ## Course notes
 
-<b>T</b>he <b>not</b>es <b>fr</b>om <b>t</b>he <b>offi</b>cial <b>pr</b>ep <b>cour</b>ses <b>a</b>re <b>fol</b>ded <b>in</b>to <b>t</b>he <b>dom</b>ain <b>fil</b>es, <b>s</b>o <b>every</b>thing <b>o</b>n <b>o</b>ne <b>top</b>ic <b>liv</b>es <b>i</b>n <b>o</b>ne <b>fi</b>le. <b>Ins</b>ide <b>ea</b>ch <b>ta</b>sk <b>y</b>ou'<b>l</b>l <b>fi</b>nd <b>a</b> **From the prep courses** <b>sect</b>ion <b>wi</b>th <b>t</b>he <b>rele</b>vant <b>less</b>ons, <b>labe</b>lled <b>b</b>y <b>cou</b>rse: <b>t</b>he <b>ele</b>ven <b>Cla</b>ude <b>Archi</b>tect <b>pa</b>th <b>cour</b>ses (<b>su</b>ch <b>a</b>s *<b>Cla</b>ude <b>Plat</b>form 101* <b>o</b>r *<b>Deplo</b>yment <b>Archit</b>ecture*) <b>a</b>nd <b>t</b>he <b>eig</b>ht CCDV-P <b>pr</b>ep <b>cour</b>ses, <b>whi</b>ch <b>over</b>lap <b>heav</b>ily <b>wi</b>th CCAR-P (<b>labe</b>lled *CCDV-P …*). <b>Plat</b>form <b>bas</b>ics <b>fr</b>om <b>t</b>he <b>cour</b>ses <b>s</b>it <b>a</b>t <b>t</b>he <b>e</b>nd <b>o</b>f [00-<b>cla</b>ude-<b>bas</b>ics.<b>m</b>d](00-claude-basics.md).
+<b>T</b>he <b>cou</b>rse <b>not</b>es <b>a</b>re <b>fol</b>ded <b>in</b>to <b>t</b>he <b>dom</b>ain <b>fil</b>es, <b>s</b>o <b>every</b>thing <b>o</b>n <b>o</b>ne <b>top</b>ic <b>liv</b>es <b>i</b>n <b>o</b>ne <b>fi</b>le, <b>ins</b>ide <b>t</b>he <b>ta</b>sk <b>i</b>t <b>belo</b>ngs <b>t</b>o.
 
 <b>H</b>ow <b>t</b>he <b>cou</b>rse <b>not</b>es <b>we</b>re <b>ma</b>de:
 
@@ -24,7 +24,7 @@
 - <b>Every</b>thing <b>i</b>s **paraphrased**, <b>n</b>ot <b>cop</b>ied, <b>a</b>nd <b>co</b>de <b>samp</b>les <b>a</b>re <b>short</b>ened.
 - <b>Prod</b>uct <b>deta</b>ils (<b>mod</b>el <b>nam</b>es, <b>I</b>Ds, <b>fla</b>gs, <b>sett</b>ings <b>ke</b>ys, <b>pri</b>ces, <b>pl</b>an <b>lim</b>its) <b>a</b>re <b>a</b>s <b>t</b>he <b>cour</b>ses <b>sta</b>te <b>th</b>em <b>i</b>n <b>la</b>te 2026. <b>Th</b>ey <b>cha</b>nge <b>fa</b>st, <b>s</b>o <b>che</b>ck <b>curr</b>ent <b>do</b>cs <b>bef</b>ore <b>rely</b>ing <b>o</b>n <b>th</b>em <b>i</b>n <b>produ</b>ction.
 - <b>Quiz</b>zes <b>wer</b>en'<b>t</b> <b>ope</b>ned, <b>beca</b>use <b>star</b>ting <b>o</b>ne <b>beg</b>ins <b>a</b> <b>gra</b>ded <b>atte</b>mpt. <b>Whe</b>re <b>a</b> <b>les</b>son <b>sho</b>ws <b>wor</b>ked <b>answ</b>ers, <b>th</b>ey <b>a</b>re <b>incl</b>uded; <b>oth</b>er <b>scen</b>ario <b>pic</b>ks <b>a</b>re <b>mar</b>ked <b>a</b>s <b>t</b>he <b>no</b>te-<b>tak</b>er'<b>s</b> <b>o</b>wn.
-- <b>T</b>he <b>cour</b>ses <b>disa</b>gree <b>o</b>n <b>t</b>he <b>mod</b>el <b>lin</b>eup; <b>s</b>ee [<b>t</b>he <b>t</b>wo <b>mod</b>el <b>fra</b>mes](02-models-prompting-context.md#course-notes-two-model-frames) <b>bef</b>ore <b>y</b>ou <b>re</b>ly <b>o</b>n <b>eit</b>her.
+- <b>T</b>he <b>cour</b>ses <b>disa</b>gree <b>o</b>n <b>t</b>he <b>mod</b>el <b>lin</b>eup; <b>s</b>ee [<b>t</b>he <b>t</b>wo <b>mod</b>el <b>fra</b>mes](02-models-prompting-context.md#two-model-frames) <b>bef</b>ore <b>y</b>ou <b>re</b>ly <b>o</b>n <b>eit</b>her.
 
 ## Files
 

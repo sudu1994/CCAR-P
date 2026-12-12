@@ -91,9 +91,7 @@
 - **Announce model changes** <b>t</b>o <b>use</b>rs <b>a</b>nd <b>stakeh</b>olders <b>bef</b>ore <b>th</b>ey <b>hap</b>pen, <b>wi</b>th <b>t</b>he <b>ev</b>al <b>compa</b>rison <b>beh</b>ind <b>t</b>he <b>deci</b>sion.
 - **Handoff artifacts checklist:** <b>archit</b>ecture <b>deci</b>sion <b>reco</b>rds, <b>da</b>ta-<b>fl</b>ow <b>diag</b>ram, <b>runb</b>ooks <b>a</b>nd <b>o</b>n-<b>ca</b>ll <b>proce</b>dure, <b>ev</b>al <b>rep</b>ort, <b>r</b>ed-<b>te</b>am <b>resu</b>lts, <b>trai</b>ning <b>mate</b>rial <b>f</b>or <b>use</b>rs <b>a</b>nd <b>supp</b>ort.
 
-### From the prep courses
-
-#### Delivery Methodology: Phased rollout and the adoption curve
+### Phased rollout and the adoption curve
 
 | <b>Sta</b>ge | <b>Wh</b>at <b>happ</b>ens |
 |---|---|
@@ -111,7 +109,7 @@
 
 **Scenario (Helios, Day 16):** <b>fl</b>at PR <b>cyc</b>le <b>ti</b>me + <b>ste</b>ady 45 <b>m</b>in/<b>d</b>ay + <b>uncha</b>nged <b>promp</b>ting = **plateau → Code 201**; <b>interv</b>ention = **Code 201 on plan mode and auto-accept for low-risk migration subtasks**; <b>fa</b>st-<b>mov</b>er <b>Pri</b>ya (−40%) → **30-minute peer demo** <b>o</b>f <b>h</b>er CLAUDE.md, <b>deleg</b>ation <b>patt</b>erns, <b>bef</b>ore/<b>aft</b>er PRs.
 
-#### Delivery Methodology: Champion enablement
+### Champion enablement
 
 - **Does:** <b>maint</b>ains/<b>evol</b>ves CLAUDE.md, <b>wee</b>kly <b>off</b>ice <b>hou</b>rs <b>o</b>r <b>te</b>am <b>chan</b>nel, <b>onbo</b>ards <b>n</b>ew <b>de</b>vs, <b>escal</b>ates <b>bloc</b>kers. **Doesn't:** <b>bec</b>ome <b>t</b>he <b>on</b>ly <b>exp</b>ert/<b>he</b>lp <b>de</b>sk (<b>frag</b>ile).
 - **Needs:** <b>popul</b>ated CLAUDE.md, **custom command catalogue of 3–5+ commands**, <b>escal</b>ation <b>li</b>ne <b>t</b>o <b>t</b>he <b>consu</b>ltant. <b>Hand</b>off <b>conver</b>sation **before** <b>D</b>ay 30.
@@ -122,7 +120,7 @@
 
 <b>Tr</b>ue/<b>fal</b>se: <b>cham</b>pion <b>sho</b>uld <b>b</b>e <b>t</b>he <b>mo</b>st <b>techni</b>cally <b>adva</b>nced <b>d</b>ev → **False** (<b>influ</b>ence + <b>motiv</b>ation <b>mat</b>ter <b>mo</b>re); CLAUDE.<b>m</b>d <b>sho</b>uld <b>b</b>e <b>final</b>ized <b>bef</b>ore <b>t</b>he <b>engag</b>ement <b>en</b>ds → **False** (<b>liv</b>ing <b>docu</b>ment <b>wi</b>th <b>a</b>n <b>own</b>er); <b>cus</b>tom <b>comm</b>ands <b>opti</b>onal <b>f</b>or <b>sma</b>ll <b>tea</b>ms → **False** (3–5 <b>i</b>s <b>n</b>on-<b>negot</b>iable).
 
-#### Delivery Methodology: Six failure modes
+### Six failure modes
 
 <b>No</b>ne <b>a</b>re <b>techn</b>ical; <b>a</b>ll <b>a</b>re <b>preemp</b>table.
 
@@ -139,7 +137,7 @@
 
 **Scenario (Day 30 in two days):** <b>ris</b>ks = **no baseline**, **no champion**, **no custom commands**. <b>N</b>ot <b>ris</b>ks: 4/12 <b>sti</b>ll <b>super</b>vised <b>a</b>t <b>D</b>ay 28 (<b>nor</b>mal), PR <b>cyc</b>le <b>ti</b>me −20% (<b>go</b>od), <b>thr</b>ee <b>hi</b>gh-<b>usa</b>ge <b>de</b>vs (<b>cham</b>pion <b>candi</b>dates).
 
-#### Delivery Methodology: The 30-day activation
+### The 30-day activation
 
 | <b>Pha</b>se | <b>Wo</b>rk | <b>Ex</b>it <b>condi</b>tion |
 |---|---|---|

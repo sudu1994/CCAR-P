@@ -129,9 +129,7 @@
 - <b>Gat</b>es <b>mu</b>st <b>b</b>e **deterministic** (<b>co</b>de <b>deci</b>des <b>wh</b>en <b>t</b>o <b>pau</b>se), <b>n</b>ot <b>mod</b>el <b>se</b>lf-<b>asses</b>sment.
 - <b>Ma</b>ke <b>appro</b>vals <b>fa</b>st: <b>sh</b>ow <b>t</b>he <b>hum</b>an <b>exac</b>tly <b>wh</b>at <b>wi</b>ll <b>hap</b>pen <b>a</b>nd <b>w</b>hy.
 
-### From the prep courses
-
-#### CCDV-P Runtime Guardrails: Claude Tag admin guide
+### Claude Tag admin guide
 
 <b>Cla</b>ude <b>T</b>ag (<b>pub</b>lic <b>be</b>ta) = <b>Cla</b>ude <b>i</b>n <b>Sla</b>ck <b>chan</b>nels **with its own accounts in your tools**; <b>any</b>one <b>i</b>n <b>t</b>he <b>works</b>pace <b>c</b>an <b>t</b>ag <b>i</b>t (<b>Cla</b>ude <b>acco</b>unt <b>n</b>ot <b>requ</b>ired); <b>c</b>an <b>r</b>un <b>stan</b>ding <b>rout</b>ines.
 
@@ -151,7 +149,7 @@
 
 **Rollout in rings:** (1) <b>a</b> <b>pil</b>ot <b>chan</b>nel <b>yo</b>ur <b>adm</b>in <b>te</b>am <b>us</b>es, (2) <b>o</b>ne <b>te</b>am <b>wi</b>th <b>re</b>al <b>wo</b>rk <b>a</b>nd <b>instru</b>ctions, (3) <b>ever</b>yone <b>w</b>ho <b>as</b>ks. <b>D</b>ay <b>o</b>ne: <b>pa</b>ir, <b>conn</b>ect GitHub/<b>too</b>ls <b>wi</b>th <b>Cla</b>ude <b>T</b>ag'<b>s</b> <b>o</b>wn <b>acco</b>unts, <b>fu</b>nd <b>a</b>nd <b>lim</b>it, <b>dec</b>ide <b>w</b>ho <b>m</b>ay <b>u</b>se <b>i</b>t, <b>bi</b>nd <b>pil</b>ot <b>acc</b>ess, <b>wri</b>te <b>pil</b>ot <b>instru</b>ctions, <b>r</b>un <b>a</b> <b>te</b>st <b>ta</b>sk.
 
-#### CCDV-P Runtime Guardrails: Multiplayer agents
+### Multiplayer agents
 
 - <b>Sin</b>gle-<b>pla</b>yer <b>age</b>nt = <b>a</b>n <b>exten</b>sion <b>o</b>f <b>y</b>ou (<b>yo</b>ur <b>creden</b>tials, <b>yo</b>ur <b>knowl</b>edge). **Multiplayer agent acts as itself**: <b>t</b>he <b>te</b>am <b>deci</b>des <b>i</b>ts <b>acc</b>ess; <b>i</b>ts <b>mem</b>ory <b>gro</b>ws <b>fr</b>om <b>ever</b>yone; <b>sha</b>red <b>cont</b>ext <b>kee</b>ps <b>i</b>t <b>curr</b>ent.
 - <b>Thr</b>ee <b>capabi</b>lities: **own identity and credentials, shared memory, shared context**.
@@ -193,9 +191,7 @@
 
 **Trap:** <b>wh</b>en <b>a</b> <b>gover</b>nance <b>ques</b>tion <b>as</b>ks <b>f</b>or <b>pol</b>icy <b>o</b>r <b>proc</b>ess, <b>a</b> <b>pur</b>ely <b>techn</b>ical <b>cont</b>rol <b>i</b>s <b>t</b>he <b>wro</b>ng <b>ans</b>wer.
 
-### From the prep courses
-
-#### Deployment Architecture: Data residency, compliance posture, ZDR
+### Data residency, compliance posture, ZDR
 
 <b>Secu</b>rity <b>questio</b>nnaire = <b>fir</b>st <b>p</b>re-<b>kick</b>off <b>ga</b>te. <b>Thr</b>ee <b>quest</b>ions:
 
@@ -226,7 +222,7 @@
 
 **Scenario (Corvane Health CISO), my picks:** <b>trai</b>ning → **"No under commercial terms unless you opt in"**; <b>reten</b>tion → <b>t</b>he <b>opt</b>ion <b>th</b>at **adds local plaintext transcripts** <b>f</b>or <b>endp</b>oint <b>secu</b>rity (<b>no</b>te: <b>th</b>at <b>opt</b>ion <b>quo</b>tes 30 <b>da</b>ys, <b>whi</b>le <b>t</b>he <b>les</b>son <b>bo</b>dy <b>sa</b>ys <b>t</b>o <b>conf</b>irm <b>t</b>he <b>win</b>dow <b>wi</b>th <b>t</b>he <b>acco</b>unt <b>te</b>am); ZDR + <b>w</b>eb → **they conflict; choose deliberately**; <b>Foun</b>dry <b>tena</b>ncy → **"No: Foundry routes to Anthropic infrastructure; Bedrock/Vertex if hard tenancy is required"**; <b>evid</b>ence → **send Trust Center links today**.
 
-#### CCDV-P Observability: Visibility: what you can measure
+### Visibility: what you can measure
 
 <b>Visib</b>ility <b>tel</b>ls <b>y</b>ou <b>whet</b>her <b>yo</b>ur <b>oth</b>er <b>roll</b>out <b>decis</b>ions <b>wo</b>rk <b>a</b>nd <b>le</b>ts <b>y</b>ou <b>ans</b>wer <b>aft</b>er-<b>t</b>he-<b>fa</b>ct <b>quest</b>ions <b>wi</b>th <b>evid</b>ence. **Set it up before members get access**: <b>ga</b>ps <b>betw</b>een <b>fir</b>st <b>acc</b>ess <b>a</b>nd <b>turn</b>ing <b>recor</b>ding <b>o</b>n <b>c</b>an'<b>t</b> <b>b</b>e <b>fil</b>led <b>lat</b>er (<b>so</b>me <b>reco</b>rds <b>exi</b>st <b>on</b>ly <b>whi</b>le <b>t</b>he <b>Compl</b>iance API <b>i</b>s <b>o</b>n: <b>acti</b>vity <b>fe</b>ed <b>eve</b>nts <b>a</b>nd <b>loc</b>al <b>sess</b>ion <b>transc</b>ripts).
 

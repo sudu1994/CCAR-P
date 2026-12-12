@@ -77,9 +77,7 @@
 
 <b>T</b>he **Files API** <b>le</b>ts <b>y</b>ou <b>upl</b>oad <b>a</b> <b>docu</b>ment <b>on</b>ce <b>a</b>nd <b>ref</b>er <b>t</b>o <b>i</b>t <b>b</b>y ID <b>i</b>n <b>lat</b>er <b>requ</b>ests, <b>inst</b>ead <b>o</b>f <b>resen</b>ding <b>i</b>t.
 
-### From the prep courses
-
-#### CCDV-P Evaluation Engineering: Creating tools that Claude picks
+### Creating tools that Claude picks
 
 <b>Symp</b>toms: <b>wro</b>ng <b>to</b>ol; <b>thr</b>ee <b>cal</b>ls <b>f</b>or <b>o</b>ne <b>fa</b>ct; <b>pas</b>ses `0142` <b>wh</b>en <b>co</b>de <b>wan</b>ts `MEG-2026-0142`. **Claude never sees your function**, <b>on</b>ly <b>t</b>he **definition** <b>y</b>ou <b>se</b>nd <b>a</b>nd <b>t</b>he **results** <b>y</b>ou <b>ret</b>urn → <b>f</b>ix <b>t</b>he <b>defin</b>ition <b>fir</b>st.
 
@@ -120,7 +118,7 @@
 
 **Fix only the part at fault**, <b>th</b>en <b>rer</b>un <b>t</b>he <b>ev</b>al.
 
-#### CCDV-P Runtime Guardrails: Connectors: three gates
+### Connectors: three gates
 
 (<b>Adm</b>in-<b>roll</b>out <b>les</b>son; <b>ficti</b>onal <b>comp</b>any <b>Plu</b>to.) A <b>conne</b>ctor <b>giv</b>es <b>Cla</b>ude <b>acc</b>ess <b>t</b>o <b>anot</b>her <b>a</b>pp (<b>dri</b>ve, <b>wi</b>ki, <b>trac</b>ker). <b>Ear</b>ly <b>conne</b>ctors <b>dri</b>ve <b>adop</b>tion.
 
@@ -189,9 +187,7 @@
 
 **Rule.** <b>Moni</b>tor **outcomes** (<b>qual</b>ity, <b>ta</b>sk <b>succ</b>ess) <b>a</b>s <b>we</b>ll <b>a</b>s **infrastructure** (<b>err</b>ors, <b>late</b>ncy). <b>Gener</b>ative <b>syst</b>ems <b>fa</b>il "<b>succes</b>sfully": HTTP 200 <b>wi</b>th <b>a</b> <b>wro</b>ng <b>ans</b>wer.
 
-### From the prep courses
-
-#### CCDV-P Observability: Closing the loop on metrics (Stage 6: Maintain)
+### Closing the loop on metrics (Stage 6: Maintain)
 
 <b>Tradit</b>ional <b>mainte</b>nance <b>i</b>s <b>reac</b>tive (3 <b>a</b>.m. <b>ale</b>rts <b>mis</b>sed, <b>tick</b>ets <b>wa</b>it, <b>po</b>st-<b>mor</b>tem <b>acti</b>ons <b>lo</b>st). AI-<b>nat</b>ive: <b>a</b> **trigger** (<b>cont</b>rol-<b>ba</b>nd <b>bre</b>ach, <b>tic</b>ket, <b>chan</b>nel <b>mess</b>age, <b>sche</b>dule) <b>invo</b>kes <b>Cla</b>ude **with no person in the path**; <b>Cla</b>ude <b>diagn</b>oses, <b>ac</b>ts <b>on</b>ly <b>thro</b>ugh **gated routes**, <b>a</b>nd <b>wri</b>tes **intent.md** <b>th</b>at <b>flo</b>ws <b>thro</b>ugh <b>pl</b>an → <b>bui</b>ld → <b>te</b>st → <b>rev</b>iew. <b>Peo</b>ple <b>tri</b>age <b>a</b>nd <b>rev</b>iew <b>rat</b>her <b>th</b>an <b>sta</b>rt <b>wo</b>rk. <b>Ru</b>ns **headless**, <b>wi</b>th <b>a</b>n <b>indepe</b>ndent **confidence gate** (<b>determi</b>nistic <b>che</b>ck <b>o</b>r <b>advers</b>arial <b>revi</b>ewer <b>age</b>nt) <b>betw</b>een <b>sta</b>ges.
 
@@ -241,9 +237,7 @@ tiers:
 - "<b>Answ</b>ers <b>ci</b>te <b>t</b>he <b>wro</b>ng <b>sect</b>ion" → <b>chu</b>nks <b>lo</b>st <b>cont</b>ext → <b>conte</b>xtual <b>retri</b>eval.
 - <b>Sma</b>ll <b>cor</b>pus + <b>hi</b>gh <b>accu</b>racy <b>requir</b>ement → <b>fu</b>ll <b>cont</b>ext <b>wi</b>th <b>cach</b>ing <b>c</b>an <b>be</b>at RAG.
 
-### From the prep courses
-
-#### CCDV-P Production Integration: Web search: answers from the sites you trust
+### Web search: answers from the sites you trust
 
 <b>Ca</b>se: <b>a</b>n <b>engine</b>ering <b>consul</b>tancy (<b>Meri</b>dian) <b>mu</b>st <b>ver</b>ify <b>fo</b>ur <b>Cana</b>dian <b>stand</b>ards <b>cit</b>ed <b>b</b>y <b>cla</b>use, <b>beca</b>use <b>i</b>t <b>carr</b>ies <b>liabi</b>lity <b>f</b>or <b>wro</b>ng <b>refer</b>ences.
 
@@ -281,9 +275,7 @@ answer = "".join(b.text for b in resp.content if b.type == "text")
 - **At scale:** <b>cac</b>he <b>t</b>he <b>to</b>ol <b>li</b>st <b>i</b>n <b>t</b>he <b>cli</b>ent <b>inst</b>ead <b>o</b>f <b>fetc</b>hing <b>i</b>t <b>p</b>er <b>requ</b>est; <b>s</b>et <b>a</b> <b>time</b>out <b>p</b>er <b>to</b>ol <b>a</b>nd <b>ret</b>urn <b>time</b>outs <b>a</b>s <b>to</b>ol <b>err</b>ors; <b>vers</b>ion <b>serv</b>ers <b>a</b>nd <b>exp</b>ose <b>t</b>he <b>vers</b>ion; <b>l</b>og <b>eve</b>ry <b>ca</b>ll (<b>w</b>ho, <b>whi</b>ch <b>to</b>ol, <b>argum</b>ents, <b>res</b>ult).
 - **MCP connector:** <b>t</b>he <b>Mess</b>ages API <b>c</b>an <b>ca</b>ll <b>a</b> <b>rem</b>ote MCP <b>ser</b>ver <b>f</b>or <b>y</b>ou, <b>ser</b>ver-<b>si</b>de, <b>s</b>o <b>y</b>ou <b>d</b>on'<b>t</b> <b>r</b>un <b>a</b> <b>cli</b>ent <b>your</b>self.
 
-### From the prep courses
-
-#### Claude Platform 101: Built-in tools
+### Built-in tools
 
 **Server tools** (<b>decl</b>ared <b>b</b>y <b>y</b>ou, **run by Anthropic**; <b>n</b>o <b>age</b>nt <b>lo</b>op <b>nee</b>ded, <b>res</b>ult <b>arri</b>ves <b>i</b>n <b>t</b>he <b>sa</b>me <b>resp</b>onse):
 - <b>W</b>eb <b>sea</b>rch (<b>wi</b>th <b>citat</b>ions), <b>co</b>de <b>execu</b>tion (<b>Pyt</b>hon <b>sand</b>box), <b>w</b>eb <b>fet</b>ch (<b>fu</b>ll URL <b>cont</b>ent).
@@ -295,7 +287,7 @@ answer = "".join(b.text for b in resp.content if b.type == "text")
 
 <b>U</b>se: <b>fa</b>ct-<b>che</b>ck <b>endp</b>oint <b>verif</b>ying <b>nume</b>ric/<b>regul</b>atory <b>cla</b>ims <b>v</b>ia <b>w</b>eb <b>sea</b>rch. <b>Sti</b>ll <b>dou</b>ble-<b>che</b>ck; "<b>o</b>n <b>t</b>he <b>inte</b>rnet" ≠ <b>tr</b>ue.
 
-#### Claude Platform 101: MCP (Model Context Protocol) via the API
+### MCP (Model Context Protocol) via the API
 
 - <b>W</b>hy MCP: <b>cus</b>tom <b>too</b>ls <b>f</b>or <b>Asa</b>na + <b>Cale</b>ndar + <b>Sla</b>ck = <b>thr</b>ee <b>integr</b>ations **you maintain** <b>fore</b>ver. <b>Wi</b>th MCP <b>t</b>he **service provider publishes and maintains the server** (<b>too</b>ls, <b>descri</b>ptions, <b>sche</b>mas, <b>au</b>th); <b>the</b>ir API <b>chan</b>ges, <b>y</b>ou <b>cha</b>nge <b>noth</b>ing.
 
@@ -311,7 +303,7 @@ answer = "".join(b.text for b in resp.content if b.type == "text")
 - **Least privilege:** `"default_config": {"enabled": False}` <b>th</b>en <b>ena</b>ble <b>spec</b>ific <b>too</b>ls <b>i</b>n `configs` (<b>e</b>.g. <b>on</b>ly `list_issues`, `get_issue` → <b>re</b>ad-<b>on</b>ly). <b>U</b>se <b>a</b> <b>re</b>ad-<b>on</b>ly API <b>k</b>ey <b>t</b>oo.
 - <b>Got</b>cha: <b>Cla</b>ude <b>m</b>ay <b>disp</b>lay <b>too</b>ls <b>pref</b>ixed <b>wi</b>th <b>t</b>he <b>ser</b>ver <b>na</b>me (`linear_list_issues`); **leave the prefix out of `configs`**. <b>Unkn</b>own <b>nam</b>es <b>a</b>re <b>igno</b>red <b>sile</b>ntly, <b>s</b>o <b>a</b> <b>pref</b>ixed <b>na</b>me <b>lea</b>ves <b>t</b>he <b>to</b>ol <b>disa</b>bled.
 
-#### Introduction to MCP: What MCP is and why it exists
+### What MCP is and why it exists
 
 - MCP = <b>a</b> **communication layer** <b>th</b>at <b>giv</b>es <b>Cla</b>ude <b>cont</b>ext <b>a</b>nd <b>too</b>ls <b>with</b>out <b>y</b>ou <b>writ</b>ing <b>lo</b>ts <b>o</b>f <b>integr</b>ation <b>co</b>de.
 - <b>T</b>wo <b>maj</b>or <b>elem</b>ents: **client** <b>a</b>nd **server**. A <b>ser</b>ver <b>hol</b>ds **tools, resources and prompts**.
@@ -322,7 +314,7 @@ answer = "".join(b.text for b in resp.content if b.type == "text")
   - *<b>H</b>ow <b>i</b>s <b>i</b>t <b>diffe</b>rent <b>fr</b>om <b>call</b>ing <b>t</b>he API <b>dire</b>ctly?* <b>Call</b>ing <b>dire</b>ctly <b>mea</b>ns <b>y</b>ou <b>aut</b>hor <b>t</b>he <b>to</b>ol <b>sch</b>ema <b>a</b>nd <b>func</b>tion <b>your</b>self; MCP <b>sav</b>es <b>y</b>ou <b>th</b>at <b>wo</b>rk.
   - *"MCP <b>i</b>s <b>ju</b>st <b>to</b>ol <b>u</b>se."* <b>N</b>o: <b>th</b>ey'<b>r</b>e **complementary**. MCP <b>i</b>s <b>abo</b>ut **who does the work** <b>o</b>f <b>autho</b>ring <b>a</b>nd <b>runn</b>ing <b>too</b>ls.
 
-#### Introduction to MCP: MCP clients and the message flow
+### MCP clients and the message flow
 
 - <b>T</b>he <b>cli</b>ent <b>i</b>s <b>yo</b>ur <b>co</b>de'<b>s</b> <b>acc</b>ess <b>poi</b>nt <b>t</b>o <b>a</b>n MCP <b>ser</b>ver'<b>s</b> <b>capabi</b>lities.
 - MCP <b>i</b>s **transport-agnostic**: <b>comm</b>only **stdio** (<b>cli</b>ent <b>a</b>nd <b>ser</b>ver <b>o</b>n <b>t</b>he <b>sa</b>me <b>mach</b>ine), <b>al</b>so HTTP, WebSockets, <b>e</b>tc.
@@ -337,13 +329,13 @@ answer = "".join(b.text for b in resp.content if b.type == "text")
 6. <b>Yo</b>ur <b>ser</b>ver <b>sen</b>ds <b>a</b> **tool_result** <b>i</b>n <b>a</b> <b>us</b>er <b>mess</b>age <b>t</b>o <b>Cla</b>ude.
 7. <b>Cla</b>ude <b>wri</b>tes <b>t</b>he <b>fin</b>al <b>ans</b>wer → <b>us</b>er.
 
-#### Introduction to MCP: Project: CLI chatbot over documents
+### Project: CLI chatbot over documents
 
 - <b>Bui</b>ld <b>a</b> CLI <b>chat</b>bot <b>th</b>at <b>wor</b>ks <b>wi</b>th <b>fa</b>ke <b>i</b>n-<b>mem</b>ory <b>docum</b>ents; <b>a</b> <b>cus</b>tom MCP <b>ser</b>ver <b>initi</b>ally <b>expo</b>ses <b>t</b>wo <b>too</b>ls: **read a document** <b>a</b>nd **edit a document**.
 - <b>Re</b>al <b>proj</b>ects <b>usua</b>lly <b>bui</b>ld **either** <b>a</b> <b>cli</b>ent (<b>t</b>o <b>cons</b>ume <b>oth</b>ers' <b>serv</b>ers) **or** <b>a</b> <b>ser</b>ver (<b>t</b>o <b>publ</b>ish <b>a</b> <b>serv</b>ice). <b>Th</b>is <b>cou</b>rse <b>bui</b>lds <b>bo</b>th <b>on</b>ly <b>t</b>o <b>sh</b>ow <b>bo</b>th <b>sid</b>es.
 - <b>Star</b>ter <b>co</b>de: `CLIproject.zip`; API <b>k</b>ey <b>i</b>n `.env`; <b>inst</b>all <b>wi</b>th <b>o</b>r <b>with</b>out `uv`; <b>r</b>un `uv run main.py` (<b>o</b>r `python main.py`).
 
-#### Introduction to MCP: Defining tools (server)
+### Defining tools (server)
 
 - <b>Us</b>es <b>t</b>he **official MCP Python SDK**: <b>o</b>ne <b>li</b>ne <b>crea</b>tes <b>t</b>he <b>ser</b>ver; <b>too</b>ls <b>a</b>re <b>decl</b>ared <b>wi</b>th <b>a</b> <b>decor</b>ator <b>a</b>nd <b>t</b>he SDK **generates the JSON schema** <b>f</b>or <b>y</b>ou.
 - <b>Patt</b>ern:
@@ -359,13 +351,13 @@ def read_document(doc_id: str = Field(description="Id of the document to read"))
 - `Field` <b>com</b>es <b>fr</b>om `pydantic`. <b>Sec</b>ond <b>to</b>ol `edit_document(doc_id, old_string, new_string)` <b>do</b>es <b>a</b> <b>fi</b>nd-<b>a</b>nd-<b>repl</b>ace (<b>o</b>ld <b>str</b>ing <b>mu</b>st <b>mat</b>ch <b>exac</b>tly, <b>inclu</b>ding <b>white</b>space).
 - <b>I</b>n <b>re</b>al <b>wo</b>rk <b>wri</b>te <b>a</b> <b>ful</b>ler <b>descri</b>ption <b>s</b>o <b>Cla</b>ude <b>kno</b>ws <b>exac</b>tly <b>wh</b>en <b>t</b>o <b>u</b>se <b>t</b>he <b>to</b>ol.
 
-#### Introduction to MCP: The MCP Inspector
+### The MCP Inspector
 
 - <b>T</b>he <b>Pyt</b>hon SDK <b>giv</b>es <b>a</b>n **in-browser debugger**: <b>acti</b>vate <b>yo</b>ur <b>e</b>nv, <b>r</b>un `mcp dev mcp_server.py`, <b>op</b>en <b>t</b>he <b>prin</b>ted <b>addr</b>ess (<b>ser</b>ver <b>o</b>n <b>po</b>rt 6277).
 - **Connect** <b>sta</b>rts <b>t</b>he <b>ser</b>ver. <b>Me</b>nu: <b>Resou</b>rces, <b>Prom</b>pts, <b>Too</b>ls… → **List Tools** → <b>sel</b>ect <b>a</b> <b>to</b>ol → <b>fi</b>ll <b>inp</b>uts → **Run Tool**.
 - <b>Le</b>ts <b>y</b>ou <b>te</b>st <b>a</b> <b>ser</b>ver <b>li</b>ve <b>with</b>out <b>wir</b>ing <b>i</b>t <b>in</b>to <b>a</b>n <b>a</b>pp. UI <b>i</b>s <b>und</b>er <b>act</b>ive <b>develo</b>pment <b>a</b>nd <b>m</b>ay <b>lo</b>ok <b>diffe</b>rent.
 
-#### Introduction to MCP: Implementing the client
+### Implementing the client
 
 - `mcp_client.py` <b>hol</b>ds <b>a</b>n `MCPClient` <b>cla</b>ss <b>wrap</b>ping <b>a</b> **`ClientSession`** (<b>t</b>he SDK'<b>s</b> <b>act</b>ual <b>conne</b>ction <b>t</b>o <b>t</b>he <b>ser</b>ver). <b>T</b>he <b>wrap</b>per <b>exi</b>sts <b>mai</b>nly <b>f</b>or **resource cleanup** (<b>conn</b>ect, <b>clea</b>nup, <b>asy</b>nc <b>ent</b>er/<b>ex</b>it); <b>wrap</b>ping <b>t</b>he <b>sess</b>ion <b>i</b>s <b>com</b>mon <b>prac</b>tice.
 - <b>T</b>he <b>cli</b>ent <b>expo</b>ses <b>ser</b>ver <b>functio</b>nality <b>t</b>o <b>t</b>he <b>re</b>st <b>o</b>f <b>yo</b>ur <b>co</b>de (<b>li</b>st <b>too</b>ls, <b>ca</b>ll <b>to</b>ol, <b>li</b>st <b>prom</b>pts, <b>g</b>et <b>pro</b>mpt…).
@@ -381,7 +373,7 @@ async def call_tool(self, tool_name, tool_input):
 
 - <b>Te</b>st <b>harn</b>ess <b>a</b>t <b>t</b>he <b>bot</b>tom <b>o</b>f <b>t</b>he <b>fi</b>le <b>sta</b>rts <b>t</b>he <b>ser</b>ver <b>a</b>nd <b>pri</b>nts <b>t</b>he <b>to</b>ol <b>li</b>st (<b>ea</b>ch <b>wi</b>th <b>descri</b>ption + <b>inp</b>ut <b>sch</b>ema = <b>wh</b>at <b>ge</b>ts <b>pas</b>sed <b>t</b>o <b>Cla</b>ude). <b>Th</b>en <b>t</b>he CLI <b>c</b>an <b>ans</b>wer "<b>wh</b>at'<b>s</b> <b>i</b>n <b>rep</b>ort.pdf?" <b>b</b>y <b>call</b>ing <b>t</b>he <b>to</b>ol.
 
-#### Introduction to MCP: Resources
+### Resources
 
 - <b>Feat</b>ure: <b>typ</b>ing `@` <b>sho</b>ws <b>a</b>n <b>autoco</b>mplete <b>o</b>f <b>docum</b>ents; <b>send</b>ing <b>a</b> <b>mess</b>age <b>wi</b>th `@doc` **fetches the doc and inserts it into the prompt**, <b>s</b>o <b>Cla</b>ude <b>doe</b>sn'<b>t</b> <b>ne</b>ed <b>a</b> <b>to</b>ol <b>ca</b>ll.
 - **Resources expose data from the server to the client.** <b>Typic</b>ally **one resource per distinct read operation** (<b>he</b>re: <b>li</b>st <b>d</b>oc IDs; <b>re</b>ad <b>o</b>ne <b>d</b>oc).
@@ -402,7 +394,7 @@ def fetch_doc(doc_id: str) -> str: ...
 
 - <b>Inspe</b>ctor <b>lis</b>ts **static resources** <b>a</b>nd **resource templates** <b>separ</b>ately.
 
-#### Introduction to MCP: Accessing resources from the client
+### Accessing resources from the client
 
 ```python
 async def read_resource(self, uri: str):
@@ -415,7 +407,7 @@ async def read_resource(self, uri: str):
 
 - <b>U</b>se <b>t</b>he MIME <b>ty</b>pe <b>t</b>o <b>dec</b>ide <b>whet</b>her <b>t</b>o <b>par</b>se JSON. <b>Wi</b>th <b>th</b>is <b>i</b>n <b>pla</b>ce, `@report.pdf` <b>i</b>n <b>t</b>he CLI <b>inje</b>cts <b>t</b>he <b>docu</b>ment <b>a</b>nd <b>Cla</b>ude <b>answ</b>ers **without using a tool**.
 
-#### Introduction to MCP: Prompts
+### Prompts
 
 - <b>Feat</b>ure: <b>sla</b>sh <b>comm</b>and `/format <doc_id>` → <b>Cla</b>ude <b>rewr</b>ites <b>t</b>he <b>docu</b>ment <b>i</b>n <b>Mark</b>down (<b>rea</b>ds <b>i</b>t <b>v</b>ia <b>to</b>ol, <b>rewr</b>ites, <b>sav</b>es <b>v</b>ia <b>ed</b>it <b>to</b>ol).
 - <b>Use</b>rs <b>cou</b>ld <b>ju</b>st <b>ty</b>pe "<b>refo</b>rmat <b>th</b>is <b>i</b>n <b>Mark</b>down", <b>b</b>ut <b>a</b> **pre-written, tested, evaluated prompt** <b>fr</b>om <b>t</b>he <b>ser</b>ver <b>aut</b>hor <b>giv</b>es <b>bet</b>ter <b>resu</b>lts.
@@ -433,7 +425,7 @@ def format_document(doc_id: str = Field(description="Id of the document to forma
 
 - <b>Inspe</b>ctor: <b>Prom</b>pts → <b>Li</b>st → <b>pi</b>ck → <b>ent</b>er <b>ar</b>gs → **Get Prompt** <b>sho</b>ws <b>t</b>he <b>interp</b>olated <b>mess</b>ages.
 
-#### Introduction to MCP: Tools vs resources vs prompts
+### Tools vs resources vs prompts
 
 | <b>Primi</b>tive | <b>Purp</b>ose | <b>W</b>ho <b>trig</b>gers <b>i</b>t (<b>a</b>s <b>tau</b>ght) |
 |---|---|---|
@@ -455,9 +447,7 @@ def format_document(doc_id: str = Field(description="Id of the document to forma
 
 **Exam traps.** A <b>lar</b>ge MCP <b>to</b>ol <b>cata</b>log <b>loa</b>ded <b>in</b>to <b>eve</b>ry <b>requ</b>est → <b>to</b>ol <b>sea</b>rch <b>o</b>r <b>o</b>n-<b>dem</b>and <b>load</b>ing. <b>B</b>ut <b>f</b>or <b>a</b> <b>sho</b>rt, <b>late</b>ncy-<b>crit</b>ical <b>intera</b>ction <b>wi</b>th <b>thr</b>ee <b>too</b>ls, <b>progre</b>ssive <b>disco</b>very <b>ad</b>ds <b>rou</b>nd <b>tri</b>ps <b>f</b>or <b>n</b>o <b>bene</b>fit.
 
-### From the prep courses
-
-#### Claude Platform 101: Skills (API)
+### Skills (API)
 
 - A <b>Ski</b>ll = <b>fol</b>der <b>wi</b>th **`SKILL.md`** (+ <b>scri</b>pts, <b>resou</b>rces) <b>teac</b>hing <b>Cla</b>ude <b>a</b> <b>proce</b>dure.
 - **Tools = what Claude can do; Skills = how you want it done.**
@@ -496,9 +486,7 @@ def format_document(doc_id: str = Field(description="Id of the document to forma
 - **Streaming** <b>shor</b>tens <b>ti</b>me <b>t</b>o <b>t</b>he <b>fir</b>st <b>tok</b>en. <b>Tot</b>al <b>ti</b>me <b>sta</b>ys <b>t</b>he <b>sa</b>me; <b>i</b>t <b>mak</b>es <b>t</b>he <b>wa</b>it **feel** <b>shor</b>ter.
 - **Smaller requests and nearer regions** <b>c</b>ut <b>late</b>ncy; <b>s</b>o <b>do</b>es <b>trim</b>ming <b>cont</b>ext <b>a</b>nd <b>lowe</b>ring <b>eff</b>ort <b>o</b>n <b>rout</b>ine <b>ste</b>ps.
 
-### From the prep courses
-
-#### CCDV-P Production Integration: CI/CD integration and deployment
+### CI/CD integration and deployment
 
 **Shift:** <b>tradit</b>ional <b>pipel</b>ines <b>r</b>un <b>determi</b>nistic <b>scri</b>pts <b>a</b>nd <b>wa</b>it <b>f</b>or <b>hum</b>ans <b>o</b>n <b>judg</b>ment <b>ste</b>ps (<b>fla</b>ky <b>tes</b>ts, <b>chang</b>elogs, <b>w</b>hy <b>t</b>he <b>bui</b>ld <b>bro</b>ke). AI-<b>nat</b>ive: <b>Cla</b>ude <b>ru</b>ns **non-interactively** <b>f</b>or <b>judg</b>ment <b>ste</b>ps, **sandboxed with scoped credentials**; <b>deplo</b>yment <b>expo</b>sed <b>v</b>ia **MCP**, <b>ins</b>ide <b>p</b>er-<b>enviro</b>nment <b>gat</b>es.
 

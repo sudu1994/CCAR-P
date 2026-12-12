@@ -33,21 +33,19 @@
 
 ## How Claude behaves: capabilities, limits and product layers
 
-<b>Pr</b>ep-<b>cou</b>rse <b>mate</b>rial (<b>A</b>I <b>Capabi</b>lities <b>a</b>nd <b>Limita</b>tions; <b>Plat</b>form <b>a</b>nd <b>Mod</b>el <b>Founda</b>tions) <b>o</b>n <b>h</b>ow <b>t</b>he <b>mod</b>el <b>beha</b>ves <b>a</b>nd <b>whi</b>ch <b>Cla</b>ude <b>prod</b>uct <b>lay</b>er <b>fi</b>ts <b>a</b> <b>ta</b>sk. <b>Sect</b>ions <b>abo</b>ut <b>o</b>ne <b>plat</b>form <b>feat</b>ure <b>s</b>it <b>und</b>er <b>th</b>at <b>feat</b>ure <b>bel</b>ow.
-
-### AI Capabilities and Limitations: The big idea
+### The big idea
 
 - <b>T</b>he **4D Framework** = <b>hum</b>an <b>compet</b>encies. **Capabilities & Limitations** = <b>t</b>he <b>mach</b>ine <b>prope</b>rties <b>tho</b>se <b>compet</b>encies <b>resp</b>ond <b>t</b>o. <b>T</b>wo <b>hal</b>ves <b>o</b>f <b>o</b>ne <b>sys</b>tem.
 - <b>Fo</b>ur <b>co</b>re <b>prope</b>rties: **Next Token Prediction, Knowledge, Working Memory, Steerability**.
 - <b>Dura</b>ble <b>mate</b>rial: <b>bound</b>aries <b>mo</b>ve <b>a</b>s <b>mod</b>els <b>impr</b>ove, <b>b</b>ut <b>t</b>he <b>prope</b>rties <b>st</b>ay.
 - **Calibrated trust** = <b>pla</b>ce <b>t</b>he <b>ta</b>sk <b>o</b>n <b>ea</b>ch <b>prop</b>erty'<b>s</b> <b>conti</b>nuum (<b>capab</b>ility ↔ <b>limit</b>ation) <b>a</b>nd <b>ver</b>ify <b>accord</b>ingly; <b>d</b>on'<b>t</b> <b>tru</b>st <b>o</b>r <b>dist</b>rust <b>whole</b>sale. <b>Sca</b>le: <b>tru</b>st <b>i</b>t → <b>sp</b>ot-<b>che</b>ck → <b>che</b>ck <b>deta</b>ils → <b>ver</b>ify <b>caref</b>ully → <b>hi</b>gh <b>ri</b>sk.
 
-### AI Capabilities and Limitations: Generative vs other AI
+### Generative vs other AI
 
 - <b>Mo</b>st <b>depl</b>oyed AI (<b>sp</b>am <b>filt</b>ers, <b>recommen</b>dations, <b>fra</b>ud <b>detec</b>tion) *<b>class</b>ifies/<b>ran</b>ks* <b>exis</b>ting <b>cont</b>ent.
 - <b>Gener</b>ative AI (<b>transf</b>ormer <b>te</b>xt <b>mod</b>els) *<b>prod</b>uces <b>n</b>ew <b>cont</b>ent <b>o</b>ne <b>tok</b>en <b>a</b>t <b>a</b> <b>ti</b>me*.
 
-### AI Capabilities and Limitations: How AI gets its character (training fingerprints)
+### How AI gets its character (training fingerprints)
 
 | <b>Sta</b>ge | <b>Wh</b>at <b>happ</b>ens | <b>Res</b>ult |
 |---|---|---|
@@ -57,7 +55,7 @@
 <b>Finger</b>prints <b>fi</b>ne-<b>tun</b>ing <b>lea</b>ves: **sycophancy**, **verbosity**, **occasional over-caution**, **loose confidence calibration** (<b>sta</b>ted <b>confi</b>dence ≠ <b>reliab</b>ility).
 <b>Te</b>st <b>th</b>em: <b>op</b>en <b>wi</b>th <b>a</b> <b>wro</b>ng <b>prem</b>ise ("<b>m</b>y <b>stra</b>tegy <b>i</b>s <b>bullet</b>proof") <b>v</b>s <b>expli</b>citly <b>inv</b>ite <b>disagr</b>eement; <b>a</b>sk <b>a</b> <b>o</b>ne-<b>sent</b>ence <b>ques</b>tion <b>wi</b>th <b>a</b>nd <b>with</b>out "<b>ans</b>wer <b>i</b>n <b>o</b>ne <b>sent</b>ence".
 
-### AI Capabilities and Limitations: The four properties
+### The four properties
 
 | <b>Prop</b>erty | <b>Ques</b>tion | <b>Capab</b>ility <b>zo</b>ne | <b>Limit</b>ation <b>zo</b>ne | <b>Charact</b>eristic <b>fail</b>ures | <b>Prod</b>uct <b>mitiga</b>tions | 4D <b>li</b>nk |
 |---|---|---|---|---|---|---|
@@ -71,7 +69,7 @@
 - <b>Knowl</b>edge <b>ques</b>tion <b>t</b>o <b>a</b>sk: <b>n</b>ot "<b>do</b>es <b>i</b>t <b>kn</b>ow <b>th</b>is?" <b>b</b>ut "<b>h</b>ow <b>we</b>ll-<b>repres</b>ented <b>w</b>as <b>th</b>is <b>i</b>n <b>trai</b>ning?"
 - <b>I</b>f <b>a</b>n <b>instru</b>ction <b>i</b>s <b>foll</b>owed <b>liter</b>ally <b>b</b>ut <b>usele</b>ssly, **restate the goal**; <b>repea</b>ting <b>i</b>t <b>lou</b>der <b>w</b>on'<b>t</b> <b>he</b>lp.
 
-### AI Capabilities and Limitations: Try it: letter vs spirit
+### Try it: letter vs spirit
 
 | <b>Instru</b>ction | <b>Wh</b>at <b>y</b>ou <b>actu</b>ally <b>mea</b>nt |
 |---|---|
@@ -81,7 +79,7 @@
 
 <b>Clo</b>se <b>t</b>he <b>g</b>ap <b>b</b>y <b>stat</b>ing <b>t</b>he <b>go</b>al.
 
-### AI Capabilities and Limitations: When properties collide
+### When properties collide
 
 <b>Mo</b>st <b>re</b>al <b>fail</b>ures <b>a</b>re **two properties interacting**. <b>Na</b>me <b>t</b>he <b>pa</b>ir → <b>pi</b>ck <b>t</b>he <b>f</b>ix.
 
@@ -92,7 +90,7 @@
 | <b>Confid</b>ently <b>wro</b>ng <b>ma</b>th | <b>N</b>ot <b>sta</b>ted <b>o</b>n <b>t</b>he <b>pa</b>ge (<b>m</b>y <b>read</b>ing: <b>steera</b>bility'<b>s</b> <b>preci</b>sion <b>lim</b>it) | <b>Offl</b>oad <b>t</b>o <b>co</b>de <b>execu</b>tion |
 | <b>Agree</b>able <b>b</b>ad <b>prem</b>ise | <b>N</b>ot <b>sta</b>ted <b>o</b>n <b>t</b>he <b>pa</b>ge (<b>m</b>y <b>read</b>ing: <b>sycop</b>hancy <b>finger</b>print) | <b>Inv</b>ite <b>push</b>back |
 
-### Platform and Model Foundations: Five behaviour properties
+### Five behaviour properties
 
 **Core claim:** <b>fo</b>ur <b>decis</b>ions <b>ma</b>de *<b>bef</b>ore* <b>t</b>he <b>pro</b>mpt <b>s</b>et <b>t</b>he <b>qual</b>ity <b>ceil</b>ing: **entry point, capability layer, model, context management.**
 
@@ -102,7 +100,7 @@
 4. **Knowledge has a training cutoff.** <b>Conn</b>ect <b>a</b> <b>sou</b>rce, <b>u</b>se <b>w</b>eb <b>sea</b>rch <b>o</b>r <b>Rese</b>arch <b>f</b>or <b>curr</b>ent <b>in</b>fo.
 5. **Configured procedures (Skills) still vary.** <b>Th</b>ey <b>red</b>uce <b>vari</b>ance, <b>nev</b>er <b>rem</b>ove <b>i</b>t; <b>rev</b>iew <b>sta</b>ys.
 
-### Platform and Model Foundations: Capability layer
+### Capability layer
 
 | <b>Lay</b>er | <b>Sol</b>ves |
 |---|---|
@@ -139,7 +137,7 @@
 
 **Checkpoint (contract review).** <b>T</b>he <b>pa</b>ge <b>doe</b>sn'<b>t</b> <b>sh</b>ow <b>t</b>he <b>ans</b>wer <b>k</b>ey; <b>m</b>y <b>place</b>ment: <b>fl</b>ag-<b>a</b>nd-<b>expl</b>ain <b>instru</b>ction → <b>stan</b>ding <b>instru</b>ctions; <b>extr</b>act-<b>a</b>nd-<b>for</b>mat <b>proce</b>dure → <b>Ski</b>ll; <b>cont</b>ract <b>play</b>book → <b>knowl</b>edge <b>ba</b>se; <b>pena</b>lty-<b>expo</b>sure <b>calcul</b>ation → <b>Co</b>de <b>Execu</b>tion. <b>T</b>he <b>fif</b>th <b>ca</b>rd (<b>th</b>is <b>cyc</b>le'<b>s</b> <b>contr</b>acts, <b>uplo</b>aded <b>ea</b>ch <b>sess</b>ion) <b>mu</b>st <b>sha</b>re <b>a</b> <b>buc</b>ket; <b>i</b>t <b>i</b>s <b>p</b>er-<b>sess</b>ion <b>inp</b>ut <b>rat</b>her <b>th</b>an <b>sta</b>ble <b>refer</b>ence, <b>s</b>o <b>conf</b>irm <b>t</b>he <b>inte</b>nded <b>ans</b>wer <b>i</b>n <b>t</b>he <b>cou</b>rse.
 
-### Platform and Model Foundations: Exercise: match scenario to configuration
+### Exercise: match scenario to configuration
 
 | <b>Ca</b>rd | <b>Configu</b>ration | <b>Fi</b>ts |
 |---|---|---|
@@ -153,7 +151,7 @@
 <b>Scena</b>rios (<b>m</b>y <b>answ</b>ers): S1 <b>compe</b>titor <b>laun</b>ches <b>la</b>st 90 <b>da</b>ys → **B**; S2 <b>wee</b>kly <b>meet</b>ing <b>not</b>es, <b>fix</b>ed <b>temp</b>late → **A**; S3 15-<b>pa</b>ge <b>boa</b>rd <b>anal</b>ysis <b>fr</b>om 4 <b>repo</b>rts → **D**; S4 800 <b>sur</b>vey <b>respo</b>nses, <b>rat</b>es <b>b</b>y <b>de</b>pt → **C**; S5 <b>mont</b>hly <b>vari</b>ance <b>anal</b>ysis → **F**; S6 <b>o</b>ne-<b>o</b>ff <b>ven</b>dor <b>rep</b>ly → **E**.
 S3 <b>justifi</b>cation: <b>Op</b>us <b>bu</b>ys <b>nuan</b>ced <b>interpr</b>etation <b>o</b>f <b>ambig</b>uous <b>sign</b>als; <b>cos</b>ts <b>spe</b>ed/<b>usa</b>ge.
 
-### Platform and Model Foundations: Module quiz (with answers)
+### Module quiz (with answers)
 
 1. <b>Wee</b>kly <b>inven</b>tory <b>reconci</b>liation, <b>sta</b>ble <b>thres</b>hold <b>d</b>oc, <b>forma</b>tted <b>rep</b>ort → **Project + KB + standing instructions + Code Execution.**
 2. <b>Comp</b>ound <b>inte</b>rest, <b>fi</b>ve <b>varia</b>bles → **Code Execution** (<b>veri</b>fied, <b>n</b>ot <b>plaus</b>ible).
@@ -171,14 +169,14 @@ S3 <b>justifi</b>cation: <b>Op</b>us <b>bu</b>ys <b>nuan</b>ced <b>interpr</b>et
 
 **On the exam.** <b>Quest</b>ions <b>gi</b>ve <b>y</b>ou <b>a</b>n <b>age</b>nt <b>th</b>at <b>ru</b>ns <b>o</b>ut <b>o</b>f <b>ro</b>om <b>o</b>r <b>cos</b>ts <b>t</b>oo <b>mu</b>ch, <b>a</b>nd <b>a</b>sk <b>wh</b>at <b>t</b>o <b>cha</b>nge. <b>T</b>he <b>ans</b>wer <b>i</b>s <b>usua</b>lly <b>t</b>o <b>se</b>nd <b>le</b>ss, <b>n</b>ot <b>t</b>o <b>b</b>uy <b>a</b> <b>big</b>ger <b>win</b>dow: <b>cou</b>nt <b>wh</b>at <b>ea</b>ch <b>requ</b>est <b>cos</b>ts ([2.4 Context composition and token economics](02-models-prompting-context.md#24-context-composition-and-token-economics)), <b>tr</b>im <b>o</b>r <b>comp</b>act <b>t</b>he <b>conver</b>sation <b>a</b>s <b>i</b>t <b>gro</b>ws ([2.6 Reasoning effort and context lifecycle](02-models-prompting-context.md#26-reasoning-effort-and-context-lifecycle)), <b>a</b>nd <b>lo</b>ad <b>too</b>ls <b>a</b>nd <b>docum</b>ents <b>on</b>ly <b>wh</b>en <b>a</b> <b>st</b>ep <b>nee</b>ds <b>th</b>em <b>inst</b>ead <b>o</b>f <b>a</b>ll <b>u</b>p <b>fro</b>nt ([3.7 Progressive discovery vs monolithic context loading](03-integration.md#37-progressive-discovery-vs-monolithic-context-loading)).
 
-### AI Capabilities and Limitations: Try it: Markov chains and sampling knobs
+### Try it: Markov chains and sampling knobs
 
 - A <b>Mar</b>kov <b>cha</b>in "<b>tra</b>ins" <b>b</b>y <b>tall</b>ying <b>wo</b>rd→<b>ne</b>xt-<b>wo</b>rd <b>transi</b>tions (<b>frequ</b>ency <b>tab</b>le); <b>norma</b>lize <b>ro</b>ws → <b>probab</b>ility <b>distri</b>bution. <b>Pick</b>ing <b>t</b>he <b>ne</b>xt <b>wo</b>rd = **sampling** (<b>sa</b>me <b>te</b>rm <b>us</b>ed <b>f</b>or LLMs).
 - <b>Samp</b>ling <b>kno</b>bs: **temperature** (<b>focu</b>sed ↔ <b>ran</b>dom), **tail trimming**: **top-k** (<b>ke</b>ep N <b>mo</b>st <b>lik</b>ely), **top-p** (<b>ke</b>ep <b>smal</b>lest <b>s</b>et <b>summ</b>ing <b>t</b>o <b>p</b>; <b>ada</b>pts <b>t</b>o <b>confi</b>dence).
 - LLM <b>v</b>s <b>Mar</b>kov: LLM <b>rea</b>ds <b>t</b>he *<b>who</b>le <b>cont</b>ext* <b>a</b>nd <b>comp</b>utes <b>t</b>he <b>distri</b>bution <b>wi</b>th <b>a</b> <b>forw</b>ard <b>pa</b>ss <b>thro</b>ugh <b>bill</b>ions <b>o</b>f <b>param</b>eters; <b>samp</b>ling <b>i</b>s <b>t</b>he <b>sa</b>me. <b>Trai</b>ning <b>diff</b>ers <b>radic</b>ally, <b>trad</b>ing <b>explain</b>ability <b>f</b>or <b>capab</b>ility.
 - <b>Hist</b>ory: <b>Mar</b>kov 1906 → <b>n</b>-<b>gr</b>am <b>pho</b>ne <b>keybo</b>ards (~2010) → RNNs (~2015) → <b>transf</b>ormers (2017).
 
-### AI Capabilities and Limitations: Try it: context degradation (lost in the middle)
+### Try it: context degradation (lost in the middle)
 
 - <b>Ser</b>ial <b>posi</b>tion <b>eff</b>ect (<b>prim</b>acy + <b>rece</b>ncy): <b>hum</b>ans <b>a</b>nd LLMs <b>rec</b>all <b>t</b>he <b>sta</b>rt <b>a</b>nd <b>e</b>nd <b>be</b>st.
 - "<b>Lo</b>st <b>i</b>n <b>t</b>he <b>Mid</b>dle" (<b>L</b>iu <b>e</b>t <b>a</b>l., 2023): <b>accu</b>racy <b>fe</b>ll <b>b</b>y 30%+ <b>wh</b>en <b>t</b>he <b>k</b>ey <b>fa</b>ct <b>s</b>at <b>m</b>id-<b>cont</b>ext.
@@ -192,7 +190,7 @@ S3 <b>justifi</b>cation: <b>Op</b>us <b>bu</b>ys <b>nuan</b>ced <b>interpr</b>et
 
 **On the exam.** <b>A</b> <b>r</b>aw <b>lo</b>op <b>ov</b>er <b>t</b>he <b>Mess</b>ages API <b>i</b>s <b>o</b>ne <b>o</b>f <b>t</b>he <b>runt</b>ime <b>opti</b>ons <b>y</b>ou <b>cho</b>ose <b>betw</b>een ([1.6 Deployment surface and agent runtime selection](01-solution-design-architecture.md#16-deployment-surface-and-agent-runtime-selection)). <b>I</b>t <b>giv</b>es <b>t</b>he <b>mo</b>st <b>cont</b>rol, <b>b</b>ut **you** <b>o</b>wn <b>sta</b>te, <b>retr</b>ies, <b>sandb</b>oxing <b>a</b>nd <b>to</b>ol <b>execu</b>tion.
 
-### Claude Platform 101: Your first API call
+### Your first API call
 
 - <b>G</b>et <b>a</b> <b>k</b>ey <b>a</b>t <b>plat</b>form.claude.com; <b>che</b>ck <b>cre</b>dit <b>o</b>n <b>t</b>he <b>Bill</b>ing <b>pa</b>ge.
 - <b>P</b>ut `ANTHROPIC_API_KEY=...` <b>i</b>n `.env.local`, <b>a</b>dd <b>i</b>t <b>t</b>o `.gitignore`; <b>nev</b>er <b>hard</b>code <b>ke</b>ys.
@@ -240,7 +238,7 @@ for (const b of msg.content) if (b.type === "text") console.log(b.text);
 
 **On the exam.** <b>To</b>ol <b>u</b>se <b>sho</b>ws <b>u</b>p <b>a</b>ll <b>ov</b>er <b>t</b>he <b>ex</b>am. <b>Thr</b>ee <b>rul</b>es <b>rec</b>ur: <b>gi</b>ve <b>ea</b>ch <b>age</b>nt <b>on</b>ly <b>t</b>he <b>too</b>ls <b>i</b>t <b>nee</b>ds ([3.1 Least-privilege tool configuration](03-integration.md#31-least-privilege-tool-configuration)); <b>ma</b>ke <b>too</b>ls <b>th</b>at <b>cha</b>nge <b>thi</b>ngs <b>sa</b>fe <b>t</b>o <b>ret</b>ry, <b>s</b>o <b>a</b> <b>rep</b>eat <b>doe</b>sn'<b>t</b> <b>cha</b>rge <b>o</b>r <b>se</b>nd <b>twi</b>ce ([3.8 Production reliability controls](03-integration.md#38-production-reliability-controls)); <b>p</b>ut <b>a</b> <b>hum</b>an <b>appr</b>oval <b>i</b>n <b>fro</b>nt <b>o</b>f <b>ris</b>ky <b>acti</b>ons ([5.4 Human-in-the-loop checkpoints](05-governance-safety-risk.md#54-human-in-the-loop-checkpoints)).
 
-### Claude Platform 101: The agent loop
+### The agent loop
 
 **Agent** = <b>Cla</b>ude <b>runn</b>ing <b>bo</b>th <b>sid</b>es <b>o</b>f <b>t</b>he <b>lo</b>op <b>with</b>out <b>a</b> <b>hum</b>an: <b>g</b>et <b>ta</b>sk → <b>pi</b>ck <b>to</b>ol → <b>exec</b>ute → <b>rep</b>eat <b>unt</b>il <b>do</b>ne.
 
@@ -272,7 +270,7 @@ while True:
 - <b>Produ</b>ction <b>exam</b>ple: <b>compl</b>iance <b>age</b>nt <b>rea</b>ds <b>a</b> <b>struc</b>tural <b>rep</b>ort, <b>loo</b>ks <b>u</b>p <b>buil</b>ding <b>cod</b>es <b>v</b>ia <b>a</b> <b>to</b>ol, <b>wri</b>tes <b>find</b>ings <b>t</b>o DB; <b>stre</b>ams <b>t</b>o UI <b>v</b>ia <b>ser</b>ver-<b>se</b>nt <b>eve</b>nts. <b>Sa</b>me <b>lo</b>op, <b>re</b>al <b>too</b>ls.
 - **You own the loop and tools; Claude owns the reasoning.** <b>Mana</b>ged <b>age</b>nts <b>r</b>un <b>th</b>is <b>lo</b>op <b>f</b>or <b>y</b>ou.
 
-### Claude Platform 101: Tool use
+### Tool use
 
 - A **tool** = <b>a</b> <b>func</b>tion <b>y</b>ou <b>def</b>ine <b>a</b>nd <b>exp</b>ose. **Claude requests; your code executes**; <b>t</b>he <b>res</b>ult <b>go</b>es <b>ba</b>ck; <b>Cla</b>ude <b>conti</b>nues.
 - <b>Defin</b>ition = JSON <b>Sch</b>ema <b>wi</b>th **name, description, input_schema**, <b>pas</b>sed <b>a</b>s <b>t</b>he `tools` <b>arr</b>ay.
@@ -283,7 +281,7 @@ while True:
 - <b>Re</b>al <b>too</b>ls <b>a</b>re <b>th</b>in <b>wrap</b>pers <b>aro</b>und <b>funct</b>ions <b>y</b>ou <b>alre</b>ady <b>ha</b>ve (<b>e</b>.g. `lookup_building_code`, `search_building_code`).
 - <b>Spec</b>trum: <b>r</b>un <b>t</b>he <b>lo</b>op <b>your</b>self → <b>to</b>ol <b>run</b>ner → <b>mana</b>ged <b>age</b>nts (<b>who</b>le <b>age</b>nt <b>hos</b>ted).
 
-### Claude Platform 101: Quiz
+### Quiz
 
 <b>N</b>ot <b>capt</b>ured (<b>loa</b>ds <b>interac</b>tively; <b>answe</b>ring <b>wou</b>ld <b>sub</b>mit <b>i</b>t).
 
@@ -342,7 +340,7 @@ while True:
 
 **On the exam.** <b>T</b>he <b>offi</b>cial <b>sam</b>ple <b>ques</b>tion ([1.6 Deployment surface and agent runtime selection](01-solution-design-architecture.md#16-deployment-surface-and-agent-runtime-selection)): <b>leg</b>al <b>requ</b>ires <b>inp</b>uts <b>t</b>o <b>st</b>ay <b>ins</b>ide <b>t</b>he <b>fi</b>rm'<b>s</b> <b>clo</b>ud <b>boun</b>dary → <b>t</b>he <b>market</b>place <b>surf</b>ace <b>wi</b>ns, <b>a</b>nd <b>t</b>he <b>fi</b>rm <b>acce</b>pts <b>feat</b>ure <b>l</b>ag. <b>Ze</b>ro <b>da</b>ta <b>reten</b>tion <b>i</b>s <b>abo</b>ut **how long** <b>da</b>ta <b>i</b>s <b>ke</b>pt, <b>n</b>ot **where** <b>i</b>t <b>i</b>s <b>proce</b>ssed.
 
-### Platform and Model Foundations: Entry points
+### Entry points
 
 | <b>Ent</b>ry <b>poi</b>nt | <b>Wh</b>at <b>i</b>t <b>i</b>s | <b>U</b>se <b>wh</b>en |
 |---|---|---|
@@ -355,7 +353,7 @@ while True:
 - <b>Sme</b>ll: <b>past</b>ing <b>t</b>he <b>sa</b>me <b>backg</b>round <b>parag</b>raph <b>eve</b>ry <b>we</b>ek → <b>outg</b>rown <b>Ch</b>at.
 - **Project test:** <b>rec</b>urs? <b>sta</b>ble <b>cont</b>ext? <b>consi</b>stent <b>out</b>put <b>for</b>mat? **2+ yes → build a Project** (<b>set</b>up <b>recov</b>ered <b>i</b>n 2–3 <b>sess</b>ions). <b>Wor</b>ked <b>exam</b>ple: <b>wee</b>kly <b>sta</b>tus <b>rep</b>ort 40 <b>m</b>in (12 <b>m</b>in <b>cont</b>ext <b>load</b>ing) → 25 <b>m</b>in <b>i</b>n <b>a</b> <b>Proj</b>ect, <b>sa</b>me <b>qual</b>ity.
 
-### Claude Platform 101: What the Claude Platform is
+### What the Claude Platform is
 
 - <b>Anthr</b>opic'<b>s</b> <b>infrast</b>ructure <b>f</b>or <b>buil</b>ding <b>wi</b>th <b>Cla</b>ude **programmatically**: REST API, SDKs, CLIs, <b>a</b>nd <b>t</b>he **Claude Console** (API <b>ke</b>ys, <b>usa</b>ge, <b>mana</b>ged <b>age</b>nts, <b>pro</b>mpt <b>test</b>ing).
 - <b>Thr</b>ee <b>lay</b>ers: **Primitives** (<b>Mess</b>ages API, <b>to</b>ol <b>u</b>se, <b>fil</b>es, <b>w</b>eb <b>sea</b>rch, <b>co</b>de <b>execu</b>tion, MCP <b>serv</b>ers, <b>ski</b>lls) → **Infrastructure** (<b>mana</b>ged <b>age</b>nts, <b>retr</b>ies, <b>que</b>ues, <b>observa</b>bility) → **Controls** (<b>dashb</b>oards, <b>eva</b>ls). <b>Short</b>hand: *<b>bui</b>ld <b>wi</b>th <b>primi</b>tives, <b>sca</b>le <b>o</b>n <b>infrast</b>ructure, <b>r</b>un <b>wi</b>th <b>cont</b>rol.*
@@ -412,7 +410,7 @@ while True:
 
 **On the exam.** <b>Retri</b>eval <b>des</b>ign <b>i</b>s <b>ta</b>sk [3.5 Retrieval architecture selection](03-integration.md#35-retrieval-architecture-selection): <b>ind</b>ex <b>t</b>he <b>docum</b>ents, <b>o</b>r <b>l</b>et <b>t</b>he <b>age</b>nt <b>sea</b>rch <b>th</b>em. <b>I</b>f <b>y</b>ou <b>cho</b>ose <b>inde</b>xing, <b>spec</b>ify <b>conte</b>xtual <b>retri</b>eval <b>a</b>nd <b>a</b> <b>fall</b>back (<b>f</b>or <b>exam</b>ple <b>keyw</b>ord <b>sea</b>rch, <b>o</b>r <b>escal</b>ating <b>t</b>o <b>agen</b>tic <b>sea</b>rch <b>wh</b>en <b>confi</b>dence <b>i</b>s <b>l</b>ow).
 
-### AI Capabilities and Limitations: Try it: embeddings and similarity search
+### Try it: embeddings and similarity search
 
 - <b>Keyw</b>ord <b>sea</b>rch <b>matc</b>hes <b>stri</b>ngs ("<b>c</b>ar" <b>mis</b>ses "<b>autom</b>obile"). **Embeddings** <b>tu</b>rn <b>te</b>xt <b>in</b>to <b>coordi</b>nates <b>s</b>o <b>simi</b>lar <b>mean</b>ings <b>s</b>it <b>clo</b>se <b>toge</b>ther; <b>emer</b>gent <b>fr</b>om <b>trai</b>ning, <b>n</b>ot <b>ha</b>nd-<b>map</b>ped.
 - <b>Retri</b>eval = <b>emb</b>ed <b>t</b>he <b>ques</b>tion, <b>ret</b>urn <b>t</b>he <b>near</b>est **k** <b>ite</b>ms (<b>simil</b>arity <b>sea</b>rch).

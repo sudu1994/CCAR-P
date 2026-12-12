@@ -57,9 +57,7 @@
 
 **Rule.** <b>Anyt</b>hing <b>th</b>at <b>kee</b>ps **unattended** <b>ru</b>ns <b>sa</b>fe (<b>de</b>ny <b>rul</b>es, <b>allow</b>lists, <b>aud</b>it) <b>i</b>s <b>cent</b>ral. <b>Anyt</b>hing <b>abo</b>ut **how** <b>a</b> <b>te</b>am <b>wor</b>ks <b>ins</b>ide <b>tho</b>se <b>lim</b>its <b>i</b>s <b>loc</b>al.
 
-### From the prep courses
-
-#### CCDV-P Agent Architecture: Sharing skills
+### Sharing skills
 
 | <b>Met</b>hod | <b>H</b>ow | <b>Be</b>st <b>f</b>or |
 |---|---|---|
@@ -80,7 +78,7 @@ skills: accessibility-audit, performance-check
 ---
 ```
 
-#### CCDV-P Agent Architecture: Validating skills for plugins (evals)
+### Validating skills for plugins (evals)
 
 - A <b>sha</b>red <b>ski</b>ll <b>i</b>s <b>a</b> <b>sma</b>ll <b>prod</b>uct. <b>Yo</b>ur <b>o</b>wn <b>u</b>se <b>hid</b>es <b>ed</b>ge <b>cas</b>es; <b>teamm</b>ates <b>phr</b>ase <b>thi</b>ngs <b>differ</b>ently. <b>A</b>n **eval** = <b>reali</b>stic <b>requ</b>est <b>i</b>n, <b>jud</b>ge <b>wh</b>at <b>com</b>es <b>o</b>ut, <b>te</b>ll <b>Cla</b>ude <b>wh</b>at <b>t</b>o <b>f</b>ix. <b>N</b>o <b>co</b>de <b>nee</b>ded.
 - **skill-creator** (<b>Cla</b>ude'<b>s</b> <b>bui</b>lt-<b>i</b>n <b>ski</b>ll-<b>buil</b>ding <b>hel</b>per) <b>gener</b>ates **2+ realistic prompts** <b>a</b>nd, <b>f</b>or <b>ea</b>ch, <b>a</b> **pair of outputs: with the skill and without it** (<b>base</b>line), <b>s</b>o <b>y</b>ou <b>s</b>ee <b>t</b>he <b>diffe</b>rence <b>t</b>he <b>ski</b>ll <b>mak</b>es.
@@ -88,7 +86,7 @@ skills: accessibility-audit, performance-check
 - **Change one thing at a time.** <b>Usua</b>lly 1–2 <b>rou</b>nds. <b>Sh</b>ip <b>b</b>ar: <b>t</b>he <b>cas</b>es <b>y</b>ou <b>ca</b>re <b>abo</b>ut <b>a</b>re **meaningfully better than baseline**, <b>a</b>nd <b>y</b>ou'<b>v</b>e **named the cases you don't handle yet**. <b>Gre</b>at <b>o</b>n <b>fir</b>st <b>pa</b>ss → <b>do</b>ne.
 - <b>De</b>mo: <b>meet</b>ing-<b>rec</b>ap <b>ski</b>ll <b>chec</b>ked <b>agai</b>nst "<b>hou</b>se <b>rul</b>es" (<b>lea</b>ds <b>wi</b>th <b>decis</b>ions; <b>eve</b>ry <b>act</b>ion <b>it</b>em <b>h</b>as <b>own</b>er + <b>da</b>te; <b>op</b>en <b>quest</b>ions <b>cal</b>led <b>o</b>ut; <b>und</b>er 150 <b>wor</b>ds): <b>wi</b>th <b>ski</b>ll 4/4, <b>with</b>out 1/4.
 
-#### CCDV-P Agent Architecture: Skills as institutional knowledge
+### Skills as institutional knowledge
 
 > <b>Wri</b>te <b>a</b> <b>ski</b>ll <b>f</b>or <b>institu</b>tional <b>knowl</b>edge <b>th</b>at **must be applied consistently**; <b>d</b>on'<b>t</b> <b>wri</b>te <b>o</b>ne <b>f</b>or <b>thi</b>ngs <b>th</b>at <b>bel</b>ong <b>i</b>n CLAUDE.<b>m</b>d <b>o</b>r <b>a</b> <b>pro</b>mpt.
 
@@ -111,7 +109,7 @@ skills: accessibility-audit, performance-check
 - **Edit|Write hooks don't fire when a shell command rewrites a file** → <b>r</b>un <b>t</b>he <b>sa</b>me <b>scr</b>ipt <b>a</b>s <b>a</b> **required PR check** (<b>bra</b>nch <b>prote</b>ction).
 - <b>Appr</b>oval-<b>ask</b>ing <b>hoo</b>ks <b>bel</b>ong <b>a</b>t **deploy** <b>gat</b>es, <b>n</b>ot <b>bui</b>ld (<b>a</b> <b>hum</b>an <b>pro</b>mpt <b>dur</b>ing <b>bui</b>ld <b>blo</b>cks <b>eve</b>ry <b>para</b>llel <b>sess</b>ion).
 
-#### CCDV-P Agent Architecture: Plugins
+### Plugins
 
 - A **plugin** = <b>o</b>ne <b>instal</b>lable, <b>versi</b>oned <b>un</b>it <b>bund</b>ling **skills, subagents, hooks, MCP server configs**, <b>pl</b>us LSP <b>serv</b>ers, <b>backg</b>round <b>moni</b>tors, <b>the</b>mes, <b>a</b>nd <b>a</b> <b>sli</b>ce <b>o</b>f <b>sett</b>ings.
 - <b>Inst</b>all: `/plugin install github@claude-plugins-official` (<b>sho</b>ws <b>deta</b>ils <b>a</b>nd <b>sco</b>pe <b>fir</b>st; <b>m</b>ay <b>pro</b>mpt `/reload-plugins`, <b>o</b>r `--force` <b>i</b>f <b>a</b> <b>rel</b>oad <b>wou</b>ld <b>r</b>e-<b>re</b>ad <b>t</b>he <b>who</b>le <b>conver</b>sation).
@@ -120,7 +118,7 @@ skills: accessibility-audit, performance-check
 - **Components run alongside yours:** **hooks stack** (<b>plu</b>gin + <b>you</b>rs <b>bo</b>th <b>fi</b>re). <b>Ski</b>lls/<b>age</b>nts/<b>comm</b>ands <b>a</b>re **namespaced** <b>b</b>y <b>plu</b>gin <b>na</b>me. A <b>plu</b>gin `settings.json` <b>i</b>s <b>hono</b>red <b>f</b>or <b>on</b>ly **two keys**: `agent` <b>a</b>nd <b>t</b>he <b>suba</b>gent <b>sta</b>tus <b>li</b>ne. **`agent` promotes a plugin subagent to the main thread** (<b>i</b>ts <b>sys</b>tem <b>pro</b>mpt, <b>too</b>ls, <b>mod</b>el) → <b>chan</b>ges <b>defa</b>ult <b>behav</b>iour.
 - **Packaging:** <b>sa</b>me `.claude` <b>sha</b>pe: <b>o</b>ne <b>fol</b>der <b>p</b>er <b>ski</b>ll, <b>o</b>ne <b>m</b>d <b>p</b>er <b>suba</b>gent <b>und</b>er `agents/`, `hooks/hooks.json` <b>a</b>nd `.mcp.json` <b>a</b>t <b>plu</b>gin <b>ro</b>ot; <b>disco</b>vered <b>b</b>y <b>conve</b>ntion. <b>Opti</b>onal <b>mani</b>fest **`.claude-plugin/plugin.json`** (<b>na</b>me, <b>vers</b>ion, <b>descri</b>ption, <b>aut</b>hor). **`name` is the only required field**; <b>i</b>t <b>names</b>paces <b>ski</b>lls <b>a</b>s **`/plugin-name:skill-name`**. <b>Vers</b>ion <b>i</b>t <b>li</b>ke <b>a</b> <b>depen</b>dency.
 
-#### CCDV-P Agent Fleet Operations: Governing customizations
+### Governing customizations
 
 <b>Customi</b>zations <b>gove</b>rned: **skills and plugins**, **projects**, **organization instructions**. <b>Ques</b>tion: <b>h</b>ow <b>f</b>ar <b>c</b>an <b>wh</b>at <b>o</b>ne <b>mem</b>ber <b>se</b>ts <b>u</b>p <b>rea</b>ch <b>oth</b>ers? <b>Bene</b>fit = <b>sha</b>red <b>workf</b>lows; <b>ri</b>sk = **sprawl** (<b>ne</b>ar-<b>dupli</b>cates, <b>unte</b>sted <b>workf</b>lows <b>assu</b>med <b>revi</b>ewed, <b>sensi</b>tive <b>da</b>ta <b>v</b>ia <b>o</b>rg-<b>wi</b>de <b>proj</b>ects).
 
@@ -140,7 +138,7 @@ skills: accessibility-audit, performance-check
 
 - <b>Exam</b>ple <b>spl</b>it <b>post</b>ure: <b>mo</b>st <b>gro</b>ups <b>bui</b>ld <b>fre</b>ely <b>a</b>nd <b>sha</b>re <b>wit</b>hin <b>t</b>he <b>gro</b>up, <b>wid</b>er <b>spr</b>ead <b>v</b>ia <b>a</b> <b>nam</b>ed <b>revi</b>ewer; <b>a</b> <b>regul</b>ated <b>un</b>it <b>i</b>s **approve-first** (<b>enfo</b>rced <b>b</b>y <b>revi</b>ewer + <b>pol</b>icy; <b>a</b> <b>cus</b>tom <b>ro</b>le <b>c</b>an <b>swi</b>tch <b>o</b>ff <b>ski</b>ll/<b>proj</b>ect <b>shar</b>ing).
 
-#### CCDV-P Agent Fleet Operations: Put recurring work on a schedule (Claude Tag routines)
+### Put recurring work on a schedule (Claude Tag routines)
 
 - <b>Rout</b>ines <b>i</b>n <b>a</b> <b>Sla</b>ck <b>chan</b>nel: <b>wee</b>kly/<b>dai</b>ly <b>repo</b>rts, <b>conti</b>nuous <b>monit</b>oring, <b>regu</b>lar <b>che</b>cks.
 - <b>O</b>ne <b>mess</b>age: <b>wh</b>at <b>t</b>o <b>re</b>ad, <b>wh</b>at <b>t</b>o <b>lo</b>ok <b>f</b>or, <b>wh</b>at <b>t</b>o <b>po</b>st, <b>wh</b>en, <b>t</b>he <b>for</b>mat, <b>a</b>nd **what to do when there's nothing** (<b>e</b>.g. "<b>po</b>st <b>noth</b>ing", <b>s</b>o <b>a</b>ny <b>po</b>st <b>mea</b>ns <b>act</b>ion <b>nee</b>ded).
@@ -181,16 +179,14 @@ skills: accessibility-audit, performance-check
 - **Shared MCP servers** <b>gi</b>ve <b>eve</b>ry <b>te</b>am <b>t</b>he <b>sa</b>me <b>gove</b>rned <b>to</b>ol <b>acc</b>ess. <b>Vers</b>ion <b>th</b>em <b>a</b>nd <b>l</b>og <b>eve</b>ry <b>ca</b>ll.
 - **Testing agents:** <b>repl</b>ace <b>re</b>al <b>too</b>ls <b>wi</b>th <b>fak</b>es <b>th</b>at <b>ret</b>urn <b>reco</b>rded <b>respo</b>nses, <b>s</b>o <b>ru</b>ns <b>a</b>re <b>repea</b>table <b>a</b>nd <b>che</b>ap.
 
-### From the prep courses
-
-#### Claude Platform 101: Building with Claude Code
+### Building with Claude Code
 
 - <b>Cla</b>ude <b>Co</b>de = <b>age</b>nt <b>th</b>at <b>edi</b>ts <b>fil</b>es <b>a</b>nd <b>ru</b>ns <b>comm</b>ands <b>i</b>n <b>yo</b>ur <b>term</b>inal.
 - <b>Bui</b>lt-<b>i</b>n **Claude API skill**: <b>au</b>to-<b>loa</b>ds <b>wh</b>en <b>i</b>t <b>dete</b>cts <b>t</b>he TS SDK, <b>o</b>r <b>inv</b>oke `/claude-api`.
 - <b>Go</b>od <b>pro</b>mpt <b>nam</b>es **the file, the pattern, the end state**. <b>Cla</b>ude <b>Co</b>de <b>wri</b>tes, <b>ru</b>ns, <b>rea</b>ds <b>err</b>ors, <b>patc</b>hes.
 - <b>Sha</b>pe <b>o</b>f <b>mo</b>st API <b>co</b>de: <b>def</b>ine <b>a</b> <b>to</b>ol → <b>ha</b>nd <b>t</b>o <b>a</b> <b>run</b>ner → <b>ret</b>urn <b>res</b>ult. *<b>St</b>ub <b>i</b>t, <b>dele</b>gate <b>i</b>t, <b>rev</b>iew <b>t</b>he <b>di</b>ff.*
 
-#### Claude Code 101: What Claude Code is
+### What Claude Code is
 
 - <b>Agen</b>tic <b>cod</b>ing <b>to</b>ol: <b>unders</b>tands <b>t</b>he <b>code</b>base, <b>edi</b>ts <b>fil</b>es, <b>ru</b>ns <b>comm</b>ands, <b>integ</b>rates <b>wi</b>th <b>d</b>ev <b>too</b>ls. <b>Avail</b>able <b>i</b>n <b>term</b>inal, VS <b>Co</b>de, JetBrains, <b>Cla</b>ude <b>Desk</b>top, <b>w</b>eb.
 - <b>Diffe</b>rence <b>fr</b>om <b>Cla</b>ude.ai: **direct access to files, terminal and codebase**; <b>i</b>t <b>do</b>es <b>t</b>he <b>wo</b>rk <b>inst</b>ead <b>o</b>f <b>co</b>py-<b>pas</b>te.
@@ -198,7 +194,7 @@ skills: accessibility-audit, performance-check
 - <b>C</b>an: <b>re</b>ad/<b>expl</b>ain <b>co</b>de <b>a</b>nd <b>tra</b>ce <b>bu</b>gs; <b>ed</b>it <b>acr</b>oss <b>fil</b>es (<b>refa</b>ctor + <b>upd</b>ate <b>refer</b>ences); <b>r</b>un <b>bui</b>lds/<b>tes</b>ts/<b>inst</b>alls <b>a</b>nd <b>u</b>se <b>out</b>put; <b>sea</b>rch <b>t</b>he <b>w</b>eb.
 - <b>Thr</b>ee <b>thi</b>ngs <b>t</b>o <b>reme</b>mber: **context window** (<b>i</b>t <b>sear</b>ches <b>strateg</b>ically <b>rat</b>her <b>th</b>an <b>load</b>ing <b>every</b>thing), **you control permissions**, **it can make mistakes** (<b>misr</b>ead <b>int</b>ent, <b>bu</b>gs, <b>ov</b>er-<b>engine</b>ering) → <b>st</b>ay <b>i</b>n <b>t</b>he <b>lo</b>op.
 
-#### Claude Code 101: How Claude Code works
+### How Claude Code works
 
 **Agentic loop:** <b>pro</b>mpt → <b>gat</b>her <b>cont</b>ext (<b>mod</b>el <b>retu</b>rns <b>te</b>xt <b>o</b>r <b>a</b> <b>to</b>ol <b>ca</b>ll) → <b>a</b>ct (<b>ed</b>it, <b>r</b>un) → <b>ver</b>ify <b>agai</b>nst <b>t</b>he <b>go</b>al → <b>do</b>ne, <b>o</b>r <b>lo</b>op <b>aga</b>in. <b>Y</b>ou <b>c</b>an <b>a</b>dd <b>cont</b>ext, <b>inter</b>rupt <b>o</b>r <b>ste</b>er <b>a</b>ny <b>ti</b>me.
 
@@ -215,7 +211,7 @@ skills: accessibility-audit, performance-check
 
 - <b>Star</b>ting <b>mo</b>de <b>depe</b>nds <b>o</b>n <b>vers</b>ion <b>a</b>nd <b>sett</b>ings; <b>config</b>urable <b>i</b>n <b>t</b>he <b>sett</b>ings <b>fi</b>le. <b>B</b>e <b>care</b>ful <b>skip</b>ping <b>permis</b>sions.
 
-#### Claude Code 101: Installing
+### Installing
 
 - <b>Nee</b>ds **Pro, Max, Ultra, Team or Enterprise**, <b>a</b> <b>Cla</b>ude <b>Cons</b>ole <b>acco</b>unt, <b>o</b>r <b>a</b> <b>suppo</b>rted <b>clo</b>ud <b>prov</b>ider (<b>e</b>.g. <b>Ama</b>zon <b>Bedr</b>ock). <b>Fr</b>ee <b>pl</b>an <b>excl</b>uded.
 - macOS/<b>Lin</b>ux/WSL: `curl -fsSL https://claude.ai/install.sh | bash`. <b>Home</b>brew: `brew install --cask claude-code` (<b>n</b>o <b>au</b>to-<b>upd</b>ate <b>b</b>y <b>defa</b>ult).
@@ -224,14 +220,14 @@ skills: accessibility-audit, performance-check
 - VS <b>Co</b>de: <b>Anthr</b>opic <b>exten</b>sion (<b>bl</b>ue <b>che</b>ck) → "<b>Cla</b>ude <b>Co</b>de: <b>Op</b>en <b>i</b>n <b>N</b>ew <b>T</b>ab". JetBrains: <b>plu</b>gin <b>ru</b>ns <b>t</b>he `claude` CLI, <b>s</b>o <b>inst</b>all CLI <b>fir</b>st. <b>Desk</b>top <b>a</b>pp: "<b>Co</b>de" <b>t</b>ab (<b>pa</b>id <b>pla</b>ns), <b>fol</b>der-<b>sco</b>ped, <b>c</b>an <b>u</b>se <b>a</b> <b>clo</b>ud <b>enviro</b>nment. <b>W</b>eb: <b>cla</b>ude.ai/<b>co</b>de, **GitHub repos only**.
 - <b>Whi</b>ch: <b>term</b>inal <b>ge</b>ts <b>feat</b>ures <b>fir</b>st; IDE ≈ <b>sa</b>me; <b>Desk</b>top <b>go</b>od <b>f</b>or <b>backg</b>round <b>wo</b>rk; <b>w</b>eb <b>f</b>or <b>rem</b>ote GitHub <b>wo</b>rk.
 
-#### Claude Code 101: Your first prompt: permission modes and Plan Mode
+### Your first prompt: permission modes and Plan Mode
 
 - **Shift+Tab** <b>cyc</b>les <b>mod</b>es (<b>man</b>ual, <b>acc</b>ept <b>edi</b>ts, <b>au</b>to, <b>pl</b>an).
 - **Plan Mode:** <b>rea</b>ds <b>a</b>nd <b>ru</b>ns <b>comm</b>ands <b>t</b>o <b>rese</b>arch, <b>as</b>ks <b>clari</b>fying <b>quest</b>ions, <b>retu</b>rns <b>a</b> <b>deta</b>iled <b>execu</b>table <b>pl</b>an; <b>edi</b>ts <b>noth</b>ing. <b>U</b>se <b>f</b>or <b>comp</b>lex <b>mul</b>ti-<b>st</b>ep <b>chan</b>ges <b>a</b>nd <b>sa</b>fe <b>co</b>de <b>rev</b>iew.
 - <b>Che</b>ck <b>t</b>he <b>pl</b>an <b>nam</b>es <b>t</b>he <b>fil</b>es <b>y</b>ou <b>expe</b>cted <b>bef</b>ore <b>accep</b>ting.
 - <b>B</b>e <b>a</b>s <b>descri</b>ptive <b>a</b>s <b>poss</b>ible <b>i</b>n <b>prom</b>pts.
 
-#### Claude Code 101: Explore → Plan → Code → Commit
+### Explore → Plan → Code → Commit
 
 <b>T</b>he <b>work</b>flow <b>t</b>o <b>reme</b>mber. <b>Skip</b>ping <b>stra</b>ight <b>t</b>o "<b>wri</b>te <b>co</b>de" <b>cau</b>ses <b>cou</b>rse-<b>corre</b>ction <b>lat</b>er.
 
@@ -239,21 +235,21 @@ skills: accessibility-audit, performance-check
 - **Code:** <b>accep</b>ting <b>t</b>he <b>pl</b>an <b>se</b>ts <b>t</b>he <b>permi</b>ssion <b>mo</b>de (<b>a</b>sk <b>p</b>er <b>ed</b>it, <b>o</b>r <b>au</b>to / <b>au</b>to-<b>acc</b>ept <b>edi</b>ts). <b>Ti</b>ps: **define success criteria**; **add tools** (<b>e</b>.g. <b>Cla</b>ude <b>i</b>n <b>Chr</b>ome <b>s</b>o <b>i</b>t <b>c</b>an <b>te</b>st UI <b>i</b>n <b>a</b> <b>brow</b>ser <b>t</b>ab); **give it a reliable test suite** (<b>bew</b>are <b>fal</b>se <b>posit</b>ives). <b>Recur</b>ring <b>iss</b>ue → <b>a</b>sk <b>Cla</b>ude <b>t</b>o <b>sa</b>ve <b>t</b>he <b>f</b>ix <b>t</b>o CLAUDE.md.
 - **Commit:** <b>te</b>st <b>your</b>self, <b>th</b>en <b>r</b>un <b>a</b> **subagent code reviewer** (<b>fre</b>sh <b>cont</b>ext, <b>n</b>o <b>sess</b>ion <b>bi</b>as), <b>th</b>en <b>ha</b>ve <b>Cla</b>ude <b>wri</b>te <b>t</b>he <b>com</b>mit <b>mess</b>age <b>i</b>n <b>yo</b>ur <b>sty</b>le.
 
-#### Claude Code 101: Context management
+### Context management
 
 - <b>Every</b>thing (<b>prom</b>pts, <b>fi</b>le <b>rea</b>ds, <b>to</b>ol <b>cal</b>ls <b>a</b>nd <b>resu</b>lts) <b>cons</b>umes <b>t</b>he <b>win</b>dow. <b>Ne</b>ar <b>t</b>he <b>lim</b>it → **auto-compaction** (<b>m</b>ay <b>lo</b>se <b>det</b>ail).
 - `/compact` = <b>summa</b>rize <b>s</b>o <b>f</b>ar, <b>ke</b>ep <b>goi</b>ng <b>o</b>n <b>t</b>he <b>sa</b>me <b>feat</b>ure. `/clear` = <b>wi</b>pe <b>every</b>thing; <b>u</b>se <b>f</b>or <b>a</b> **new feature** <b>t</b>o <b>avo</b>id <b>bi</b>as. `/context` = <b>si</b>ze, <b>bigg</b>est <b>categ</b>ories, <b>vis</b>ual <b>break</b>down.
 - <b>Cro</b>ss-<b>sess</b>ion <b>knowl</b>edge → **CLAUDE.md**.
 - <b>Sa</b>ve <b>cont</b>ext: **be specific** (<b>vag</b>ue <b>prom</b>pts <b>cau</b>se <b>mo</b>re <b>explor</b>ation = <b>mo</b>re <b>cont</b>ext); **manage MCP servers** (<b>ea</b>ch <b>loa</b>ds <b>to</b>ol <b>nam</b>es + <b>instru</b>ctions <b>b</b>y <b>defa</b>ult, <b>fu</b>ll <b>deta</b>ils <b>o</b>n <b>dem</b>and; <b>tu</b>rn <b>o</b>ff <b>unrel</b>ated <b>on</b>es); **use subagents** (<b>sepa</b>rate <b>cont</b>ext <b>win</b>dow, <b>ret</b>urn <b>on</b>ly <b>a</b> <b>summ</b>ary).
 
-#### Claude Code 101: CLAUDE.md
+### CLAUDE.md
 
 - <b>Mark</b>down <b>fi</b>le <b>a</b>t <b>proj</b>ect <b>ro</b>ot, **read automatically every session** <b>a</b>nd <b>appe</b>nded <b>t</b>o <b>t</b>he <b>pro</b>mpt: <b>a</b>n <b>onboa</b>rding <b>scr</b>ipt (<b>sta</b>ck, <b>comm</b>ands, <b>co</b>de <b>sty</b>le).
 - <b>I</b>f <b>the</b>re'<b>s</b> <b>n</b>o CLAUDE.<b>m</b>d <b>o</b>r CLAUDE.local.<b>m</b>d <b>i</b>n <b>t</b>he <b>work</b>ing <b>direc</b>tory <b>o</b>r <b>abo</b>ve, <b>Cla</b>ude <b>Co</b>de <b>rea</b>ds **AGENTS.md** <b>inst</b>ead <b>b</b>y <b>defa</b>ult.
 - <b>Hiera</b>rchy: **project-level** (<b>re</b>po <b>ro</b>ot, <b>com</b>mit <b>i</b>t, <b>sha</b>red) <b>a</b>nd **user-level** (<b>yo</b>ur <b>con</b>fig <b>fol</b>der, <b>pers</b>onal, <b>a</b>ll <b>proj</b>ects).
 - <b>Ti</b>ps: <b>sa</b>ve <b>repe</b>ated <b>correc</b>tions <b>in</b>to <b>i</b>t; <b>imp</b>ort <b>do</b>cs <b>wi</b>th `@path` (<b>e</b>.g. `See @README.md`), <b>b</b>ut <b>impo</b>rts <b>lo</b>ad <b>eve</b>ry <b>sess</b>ion, <b>s</b>o <b>on</b>ly <b>wh</b>at'<b>s</b> <b>alw</b>ays <b>nee</b>ded; **start without one** <b>t</b>o <b>s</b>ee <b>whe</b>re <b>y</b>ou <b>corr</b>ect <b>t</b>he <b>mod</b>el, <b>th</b>en `/init` <b>t</b>o <b>gene</b>rate; <b>pru</b>ne <b>lin</b>es <b>y</b>ou <b>wou</b>ldn'<b>t</b> <b>te</b>ll <b>a</b> <b>n</b>ew <b>team</b>mate.
 
-#### Claude Code 101: Subagents
+### Subagents
 
 - <b>Cla</b>ude <b>deleg</b>ates <b>a</b> <b>ta</b>sk <b>t</b>o <b>a</b> <b>suba</b>gent <b>th</b>at <b>ru</b>ns **in parallel in its own isolated context window**, <b>do</b>es <b>t</b>he <b>explor</b>ation, <b>a</b>nd <b>retu</b>rns **only a summary**. <b>Kee</b>ps <b>t</b>he <b>ma</b>in <b>cont</b>ext <b>cle</b>an.
 - <b>Defi</b>ned <b>a</b>s **Markdown with YAML front matter** (<b>na</b>me, <b>descri</b>ption, <b>pro</b>mpt). <b>Easi</b>est: <b>a</b>sk <b>Cla</b>ude <b>t</b>o <b>gene</b>rate <b>o</b>ne, <b>e</b>.g. <b>a</b> <b>re</b>ad-<b>on</b>ly <b>co</b>de-<b>revi</b>ewer <b>i</b>n `.claude/agents/`.
@@ -261,11 +257,11 @@ skills: accessibility-audit, performance-check
 - <b>T</b>he <b>descri</b>ption <b>tel</b>ls <b>Cla</b>ude **when** <b>t</b>o <b>ca</b>ll <b>i</b>t.
 - <b>Ext</b>ras: **persistent memory** <b>acr</b>oss <b>convers</b>ations; **preload skills** <b>v</b>ia <b>a</b> `skills` <b>k</b>ey (<b>unl</b>ike <b>t</b>he <b>ma</b>in <b>conver</b>sation, <b>t</b>he **whole** <b>ski</b>ll <b>loa</b>ds <b>in</b>to <b>t</b>he <b>suba</b>gent'<b>s</b> <b>cont</b>ext).
 
-#### Claude Code 101: Skills (Claude Code)
+### Skills (Claude Code)
 
 - <b>Mos</b>tly <b>a</b> <b>vid</b>eo <b>les</b>son. <b>Upd</b>ate <b>not</b>ed <b>o</b>n <b>t</b>he <b>pa</b>ge: **custom slash commands have been merged into skills.** `/name` <b>ru</b>ns <b>a</b> <b>ski</b>ll <b>o</b>r <b>cus</b>tom <b>comm</b>and, <b>a</b>nd <b>Cla</b>ude <b>c</b>an <b>al</b>so <b>r</b>un <b>eit</b>her <b>its</b>elf <b>wh</b>en <b>i</b>t <b>recog</b>nizes <b>t</b>he <b>situa</b>tion. <b>A</b>dd `disable-model-invocation: true` <b>t</b>o <b>t</b>he <b>fro</b>nt <b>mat</b>ter <b>t</b>o <b>st</b>op <b>autom</b>atic <b>invoc</b>ation.
 
-#### Claude Code 101: MCP in Claude Code
+### MCP in Claude Code
 
 - MCP = <b>op</b>en <b>stan</b>dard <b>conne</b>cting <b>Cla</b>ude <b>Co</b>de <b>t</b>o <b>exte</b>rnal <b>too</b>ls/<b>da</b>ta (<b>e</b>.g. <b>Lin</b>ear <b>iss</b>ues, Context7 <b>do</b>cs <b>ser</b>ver).
 - `claude mcp add`. <b>T</b>wo <b>typ</b>es: **HTTP** (<b>rem</b>ote, <b>prov</b>ider-<b>hos</b>ted) <b>a</b>nd **stdio** (<b>loc</b>al <b>proc</b>ess).
@@ -273,7 +269,7 @@ skills: accessibility-audit, performance-check
 - <b>Sco</b>pes: **Local** (<b>th</b>is <b>proj</b>ect, <b>ju</b>st <b>y</b>ou), **User** (<b>a</b>ll <b>yo</b>ur <b>proj</b>ects), **Project** (`.mcp.json` <b>chec</b>ked <b>in</b>to <b>t</b>he <b>re</b>po; <b>who</b>le <b>te</b>am <b>ge</b>ts <b>t</b>he <b>sa</b>me <b>serv</b>ers).
 - <b>Cont</b>ext <b>co</b>st: <b>ea</b>ch <b>ser</b>ver <b>ad</b>ds <b>to</b>ol <b>nam</b>es + <b>instru</b>ctions <b>ev</b>en <b>wh</b>en <b>id</b>le → <b>disa</b>ble <b>unu</b>sed <b>on</b>es. A **CLI equivalent** (`gh`, `aws`) <b>i</b>s <b>mo</b>re <b>cont</b>ext-<b>effic</b>ient. <b>Pa</b>ir <b>a</b> <b>ser</b>ver <b>wi</b>th <b>a</b> **Skill** <b>th</b>at <b>teac</b>hes <b>go</b>od <b>u</b>se. **Tool search is on by default**: <b>fu</b>ll <b>to</b>ol <b>defini</b>tions <b>st</b>ay <b>o</b>ut <b>o</b>f <b>cont</b>ext <b>unt</b>il <b>nee</b>ded.
 
-#### Claude Code 101: Hooks
+### Hooks
 
 - <b>R</b>un <b>comm</b>ands <b>a</b>t <b>lifec</b>ycle <b>poi</b>nts. **Deterministic: they always run** (<b>v</b>s CLAUDE.<b>m</b>d <b>instru</b>ctions, <b>whi</b>ch <b>Cla</b>ude <b>usua</b>lly <b>foll</b>ows).
 - <b>Us</b>es: <b>au</b>to-<b>for</b>mat <b>aft</b>er <b>edi</b>ts, <b>l</b>og <b>comm</b>ands <b>f</b>or <b>compl</b>iance, <b>blo</b>ck <b>dange</b>rous <b>o</b>ps (<b>e</b>.g. <b>produ</b>ction <b>fil</b>es), <b>not</b>ify <b>wh</b>en <b>do</b>ne.
@@ -285,11 +281,11 @@ skills: accessibility-audit, performance-check
 - `.claude/settings.json` = <b>proj</b>ect-<b>lev</b>el, <b>com</b>mit <b>f</b>or <b>t</b>he <b>te</b>am; <b>u</b>se `$CLAUDE_PROJECT_DIR` <b>t</b>o <b>refer</b>ence <b>proj</b>ect <b>scri</b>pts.
 - <b>Ru</b>le: *<b>i</b>f <b>i</b>t <b>mu</b>st <b>hap</b>pen <b>eve</b>ry <b>ti</b>me <b>with</b>out <b>fa</b>il, <b>p</b>ut <b>i</b>t <b>i</b>n <b>a</b> <b>ho</b>ok, <b>n</b>ot <b>a</b> <b>pro</b>mpt.*
 
-#### Claude Code 101: Quiz
+### Quiz
 
 7 <b>quest</b>ions; <b>n</b>ot <b>capt</b>ured (<b>star</b>ting <b>i</b>t <b>wou</b>ld <b>beg</b>in <b>a</b>n <b>atte</b>mpt).
 
-#### Product Foundations: What Claude Code is and how it behaves
+### What Claude Code is and how it behaves
 
 | <b>Ch</b>at <b>inter</b>face | <b>Cla</b>ude <b>Co</b>de |
 |---|---|
@@ -311,7 +307,7 @@ skills: accessibility-audit, performance-check
 - <b>I</b>t <b>c</b>an <b>r</b>un <b>ba</b>sh <b>a</b>nd <b>ed</b>it <b>fil</b>es <b>o</b>n <b>i</b>ts <b>mach</b>ine → **True** (<b>too</b>ls <b>a</b>re <b>config</b>urable <b>a</b>nd <b>adm</b>in-<b>restri</b>ctable).
 - <b>T</b>he IDE <b>exten</b>sion <b>h</b>as <b>diffe</b>rent <b>capabi</b>lities <b>th</b>an <b>t</b>he CLI → **False** (<b>sa</b>me <b>age</b>nt; <b>wh</b>at <b>matt</b>ers <b>i</b>s <b>acc</b>ess <b>surf</b>ace).
 
-#### Deployment Architecture: Corporate proxy configuration
+### Corporate proxy configuration
 
 - <b>Fir</b>st <b>tic</b>ket <b>o</b>f <b>eve</b>ry <b>enter</b>prise <b>activ</b>ation <b>i</b>s <b>a</b> <b>netw</b>ork <b>tic</b>ket. <b>Fi</b>nd <b>wh</b>at <b>si</b>ts <b>betw</b>een <b>term</b>inal <b>a</b>nd <b>mod</b>el <b>endp</b>oint **before** <b>for</b>ty <b>peo</b>ple <b>inst</b>all.
 - **Corporate proxy** (<b>th</b>is <b>les</b>son) = <b>ge</b>ts <b>traf</b>fic <b>o</b>ut <b>o</b>f <b>t</b>he <b>buil</b>ding (HTTP/HTTPS <b>pro</b>xy, TLS <b>inspe</b>ction, <b>allow</b>lists), <b>confi</b>gured <b>v</b>ia <b>stan</b>dard <b>pro</b>xy <b>e</b>nv <b>va</b>rs, <b>own</b>ed <b>b</b>y <b>netw</b>ork/<b>secu</b>rity. **LLM gateway** (<b>les</b>son 4) = <b>gove</b>rns <b>mod</b>el <b>traf</b>fic (<b>au</b>th, <b>budg</b>ets, <b>attrib</b>ution), <b>confi</b>gured <b>v</b>ia <b>ba</b>se-URL <b>overr</b>ides. <b>Th</b>ey <b>sta</b>ck.
@@ -349,7 +345,7 @@ export CLAUDE_CODE_CLIENT_KEY=/path/to/client-key.pem
 
 **Scenario (Halvern Bank, 40 hanging terminals), my picks:** <b>g</b>et <b>t</b>he <b>netw</b>ork <b>te</b>am <b>o</b>n (<b>pro</b>xy? TLS <b>inspe</b>ction?) → **push `HTTPS_PROXY`/`NO_PROXY` via MDM** (<b>n</b>ot <b>ch</b>at <b>expo</b>rts; <b>n</b>ot SOCKS) → **`NODE_EXTRA_CA_CERTS`** <b>t</b>o <b>t</b>he <b>corpo</b>rate <b>ro</b>ot CA (<b>nev</b>er `NODE_TLS_REJECT_UNAUTHORIZED=0`) → <b>se</b>nd <b>t</b>he **allowlist with per-domain rationale** (<b>n</b>ot <b>wildc</b>ards, <b>n</b>ot "<b>i</b>t'<b>s</b> <b>ju</b>st 443").
 
-#### Deployment Architecture: LLM gateway pattern
+### LLM gateway pattern
 
 **Proxy forwards traffic; gateway understands it** (<b>par</b>ses <b>requ</b>ests, <b>appl</b>ies <b>au</b>th, <b>attri</b>butes <b>co</b>st, <b>ra</b>te-<b>lim</b>its, <b>lo</b>gs, <b>rou</b>tes). <b>Mul</b>ti-<b>te</b>am <b>clie</b>nts <b>wi</b>ll <b>a</b>sk "<b>w</b>ho <b>i</b>s <b>spen</b>ding <b>wh</b>at?"; <b>on</b>ly <b>a</b> <b>gate</b>way <b>answ</b>ers.
 
@@ -386,7 +382,7 @@ export CLAUDE_CODE_SKIP_VERTEX_AUTH=1
 - **LiteLLM** <b>i</b>s <b>t</b>he <b>refer</b>ence <b>impleme</b>ntation <b>i</b>n <b>Anthr</b>opic'<b>s</b> <b>gate</b>way <b>do</b>cs (<b>supp</b>orts <b>Anthr</b>opic <b>Mess</b>ages <b>a</b>nd OpenAI-<b>compa</b>tible <b>pa</b>ss-<b>thro</b>ugh). **Security notice: LiteLLM PyPI 1.82.7 and 1.82.8 were compromised with credential-stealing malware; don't install them; verify the safe version against code.claude.com/docs/en/llm-gateway.**
 - <b>Positi</b>oning: <b>recom</b>mend <b>a</b> <b>gate</b>way **before** <b>t</b>he <b>fir</b>st <b>invo</b>ice <b>surp</b>rise: <b>mo</b>re <b>th</b>an <b>o</b>ne <b>te</b>am, <b>a</b> <b>charg</b>eback <b>requir</b>ement, <b>o</b>r <b>mul</b>ti-<b>clo</b>ud <b>rout</b>ing.
 
-#### CCDV-P Runtime Guardrails: Hooks (deep dive)
+### Hooks (deep dive)
 
 CLAUDE.<b>m</b>d <b>i</b>s <b>a</b> **request**; <b>a</b> <b>ho</b>ok <b>i</b>s <b>a</b> **guarantee** ("<b>Cla</b>ude <b>c</b>an'<b>t</b> <b>sk</b>ip <b>i</b>t"). ~**30 hook events** <b>exi</b>st; <b>t</b>he <b>on</b>es <b>th</b>at <b>mat</b>ter:
 
@@ -406,7 +402,7 @@ CLAUDE.<b>m</b>d <b>i</b>s <b>a</b> **request**; <b>a</b> <b>ho</b>ok <b>i</b>s 
 - <b>Matc</b>her <b>pic</b>ks <b>t</b>he <b>to</b>ol; <b>a</b>n <b>opti</b>onal **`if`** <b>cla</b>use <b>narr</b>ows <b>t</b>o <b>a</b> <b>spec</b>ific <b>comm</b>and.
 - <b>Patt</b>erns: <b>gua</b>rd <b>too</b>ls (PreToolUse), <b>ga</b>te <b>t</b>he <b>tu</b>rn (<b>St</b>op), <b>pres</b>erve <b>sta</b>te <b>acr</b>oss <b>compa</b>ction (SessionStart `compact` <b>prin</b>ting <b>a</b> <b>summ</b>ary <b>o</b>f <b>work</b>ing <b>fil</b>es).
 
-#### CCDV-P Runtime Guardrails: Hooks as approval gates + regulated managed settings
+### Hooks as approval gates + regulated managed settings
 
 <b>Hoo</b>ks <b>c</b>an **allow, ask, or block**; <b>wh</b>en <b>t</b>he <b>appr</b>over <b>i</b>s <b>some</b>one <b>el</b>se (<b>rele</b>ase <b>mana</b>ger), <b>t</b>he <b>ho</b>ok <b>che</b>cks <b>f</b>or <b>the</b>ir **recorded approval** <b>a</b>nd <b>blo</b>cks <b>unt</b>il <b>i</b>t <b>exi</b>sts. <b>N</b>ot <b>dep</b>loy-<b>spec</b>ific: <b>e</b>.g. <b>blo</b>ck <b>edi</b>ts <b>t</b>o <b>migra</b>tions/<b>inf</b>ra <b>with</b>out <b>a</b> <b>cha</b>nge <b>tic</b>ket (<b>bui</b>ld), <b>st</b>op <b>edi</b>ts <b>t</b>o <b>te</b>st <b>fil</b>es <b>dur</b>ing <b>a</b> <b>f</b>ix <b>ta</b>sk (<b>te</b>st).
 
@@ -433,7 +429,7 @@ CLAUDE.<b>m</b>d <b>i</b>s <b>a</b> **request**; <b>a</b> <b>ho</b>ok <b>i</b>s 
 
 <b>Meas</b>ure: <b>lead</b>ing = <b>wa</b>it <b>ti</b>me <b>p</b>er <b>ga</b>te (<b>ho</b>ok <b>decis</b>ions <b>i</b>n OTel <b>wi</b>th <b>times</b>tamps); <b>lagg</b>ing = <b>ga</b>te <b>viola</b>tions <b>reac</b>hing <b>produ</b>ction <b>bef</b>ore <b>v</b>s <b>aft</b>er.
 
-#### CCDV-P Runtime Guardrails: Permission modes (all six)
+### Permission modes (all six)
 
 | <b>Mo</b>de | <b>Behav</b>iour |
 |---|---|
@@ -448,7 +444,7 @@ CLAUDE.<b>m</b>d <b>i</b>s <b>a</b> **request**; <b>a</b> <b>ho</b>ok <b>i</b>s 
 - <b>Au</b>to <b>class</b>ifier **guards intent**: <b>blo</b>cks <b>pr</b>od <b>depl</b>oys/<b>migra</b>tions, <b>for</b>ce <b>pus</b>hes, <b>pip</b>ing <b>downl</b>oads <b>in</b>to <b>a</b> <b>she</b>ll, <b>send</b>ing <b>sensi</b>tive <b>da</b>ta <b>exter</b>nally, <b>irreve</b>rsibly <b>dele</b>ting <b>p</b>re-<b>exis</b>ting <b>fil</b>es; <b>all</b>ows <b>loc</b>al <b>edi</b>ts, <b>lo</b>ck-<b>fi</b>le <b>inst</b>alls, <b>re</b>ad-<b>on</b>ly <b>requ</b>ests, <b>push</b>ing <b>t</b>o <b>yo</b>ur <b>o</b>wn <b>bra</b>nch.
 - <b>I</b>t **doesn't check correctness** → <b>pa</b>ir <b>au</b>to <b>wi</b>th <b>a</b> **Stop hook that runs tests** (<b>int</b>ent <b>bef</b>ore, <b>correc</b>tness <b>aft</b>er).
 
-#### CCDV-P Runtime Guardrails: Verifying unsupervised runs
+### Verifying unsupervised runs
 
 **Verify in proportion to how little you watched.**
 - <b>Ke</b>ep <b>unatt</b>ended <b>ru</b>ns <b>i</b>n **auto, not bypass** (<b>class</b>ifier <b>sti</b>ll <b>scre</b>ens <b>dan</b>ger, <b>b</b>ut <b>nev</b>er <b>jud</b>ges <b>correc</b>tness).
@@ -457,7 +453,7 @@ CLAUDE.<b>m</b>d <b>i</b>s <b>a</b> **request**; <b>a</b> <b>ho</b>ok <b>i</b>s 
 - <b>Ver</b>ify **headless runs by JSON result and exit code**.
 - **Cold second opinion**: <b>fre</b>sh <b>sess</b>ion/<b>suba</b>gent <b>revi</b>ews <b>wi</b>th <b>n</b>o <b>mem</b>ory <b>o</b>f <b>h</b>ow <b>i</b>t <b>w</b>as <b>bui</b>lt.
 
-#### CCDV-P Agent Fleet Operations: Scheduled tasks and headless
+### Scheduled tasks and headless
 
 <b>Spec</b>trum <b>fr</b>om <b>lea</b>st <b>t</b>o <b>mo</b>st <b>y</b>ou <b>bui</b>ld: **cloud scheduled tasks → headless `-p` → `--bare` → Agent SDK.**
 
@@ -469,7 +465,7 @@ CLAUDE.<b>m</b>d <b>i</b>s <b>a</b> **request**; <b>a</b> <b>ho</b>ok <b>i</b>s 
 - **`--bare`**: <b>ski</b>ps <b>au</b>to-<b>disco</b>very <b>o</b>f <b>hoo</b>ks, <b>ski</b>lls, <b>plug</b>ins, MCP, CLAUDE.md; <b>on</b>ly <b>Ba</b>sh/<b>re</b>ad/<b>ed</b>it + <b>wh</b>at <b>y</b>ou <b>pa</b>ss (`--settings`, `--mcp-config`); <b>fas</b>ter <b>a</b>nd <b>ident</b>ical <b>o</b>n <b>eve</b>ry <b>mach</b>ine; **no subscription login → set `ANTHROPIC_API_KEY`**.
 - **Agent SDK** (TS/<b>Pyt</b>hon): `query` <b>wi</b>th <b>pro</b>mpt + <b>opti</b>ons (`allowedTools`, <b>sys</b>tem <b>pro</b>mpt, <b>permi</b>ssion <b>mo</b>de); <b>iter</b>ate <b>stre</b>amed <b>mess</b>ages; <b>sa</b>me <b>eng</b>ine <b>ins</b>ide <b>yo</b>ur <b>prod</b>uct.
 
-#### CCDV-P Agent Fleet Operations: Steering long sessions
+### Steering long sessions
 
 - **Scope first with plan mode**; <b>actu</b>ally <b>re</b>ad <b>a</b>nd <b>iter</b>ate <b>t</b>he <b>pl</b>an.
 - **Directed compaction:** `/compact Focus on the --version flag implementation` (<b>te</b>xt <b>aft</b>er <b>t</b>he <b>comm</b>and <b>sha</b>pes <b>wh</b>at <b>surv</b>ives).
@@ -493,9 +489,7 @@ CLAUDE.<b>m</b>d <b>i</b>s <b>a</b> **request**; <b>a</b> <b>ho</b>ok <b>i</b>s 
 - "<b>B</b>an AI <b>too</b>ls" → <b>n</b>ot <b>a</b> <b>gover</b>nance <b>cont</b>rol; <b>i</b>t <b>degr</b>ades <b>produc</b>tivity <b>a</b>nd <b>dri</b>ves <b>sha</b>dow <b>u</b>se.
 - <b>T</b>he <b>rig</b>ht <b>ans</b>wer <b>kee</b>ps <b>a</b> <b>nam</b>ed <b>hum</b>an <b>appro</b>ving <b>t</b>he <b>cha</b>nge, <b>wi</b>th <b>tracea</b>bility.
 
-### From the prep courses
-
-#### AI Fluency for Builders: Discernment for code: the five lenses
+### Discernment for code: the five lenses
 
 | <b>Le</b>ns | <b>Ques</b>tion | <b>Pa</b>ss <b>loo</b>ks <b>li</b>ke | <b>Com</b>mon AI <b>fail</b>ure |
 |---|---|---|---|
@@ -509,7 +503,7 @@ CLAUDE.<b>m</b>d <b>i</b>s <b>a</b> **request**; <b>a</b> <b>ho</b>ok <b>i</b>s 
 - AI <b>bli</b>nd <b>spo</b>ts: **concurrency, security, anything that only breaks at scale**.
 - <b>Tas</b>te <b>i</b>s <b>a</b> <b>buil</b>der <b>ski</b>ll: AI <b>deli</b>vers "<b>funct</b>ional"; <b>wor</b>th-<b>usi</b>ng <b>i</b>s <b>o</b>n <b>y</b>ou.
 
-#### AI Fluency for Builders: Discernment for user experience
+### Discernment for user experience
 
 <b>Fo</b>ur <b>princ</b>iples (UX <b>L</b>ab, <b>fo</b>od-<b>deli</b>very <b>scr</b>een):
 
@@ -524,7 +518,7 @@ CLAUDE.<b>m</b>d <b>i</b>s <b>a</b> **request**; <b>a</b> <b>ho</b>ok <b>i</b>s 
 - AI <b>doe</b>sn'<b>t</b> <b>g</b>et <b>accessi</b>bility <b>rig</b>ht <b>b</b>y <b>defa</b>ult: <b>spec</b>ify <b>i</b>t, <b>th</b>en <b>aud</b>it (<b>cont</b>rast, <b>scr</b>een <b>rea</b>der, <b>keyb</b>oard).
 - A <b>crit</b>ique <b>f</b>or <b>a</b> <b>colle</b>ague ≠ <b>a</b>n <b>actio</b>nable AI <b>descri</b>ption; <b>lea</b>rn <b>t</b>o <b>trans</b>late.
 
-#### AI Fluency for Builders: Diligence: stand behind what you build
+### Diligence: stand behind what you build
 
 - <b>Y</b>ou <b>o</b>wn <b>t</b>he *<b>outc</b>ome*, <b>n</b>ot <b>t</b>he <b>out</b>put. "AI <b>wro</b>te <b>i</b>t" <b>excu</b>ses <b>noth</b>ing.
 - <b>Sh</b>ip-<b>ti</b>me <b>vocab</b>ulary AI <b>w</b>on'<b>t</b> <b>rai</b>se <b>unl</b>ess <b>ask</b>ed: **migrations, versioning, rate limits, feature flags**.
@@ -533,13 +527,13 @@ CLAUDE.<b>m</b>d <b>i</b>s <b>a</b> **request**; <b>a</b> <b>ho</b>ok <b>i</b>s 
 - <b>Acc</b>ess <b>i</b>s <b>a</b> <b>des</b>ign <b>deci</b>sion: <b>che</b>ck <b>wh</b>om <b>yo</b>ur <b>assump</b>tions <b>excl</b>ude.
 - <b>P</b>re-<b>sh</b>ip <b>check</b>list: <b>Underst</b>anding (<b>c</b>an <b>y</b>ou <b>expl</b>ain <b>t</b>he <b>co</b>de?), <b>Test</b>ing (<b>ed</b>ge <b>cas</b>es), <b>Acc</b>ess, <b>Respons</b>ibility (<b>mis</b>use? AI <b>ro</b>le <b>discl</b>osed?), <b>Feed</b>back <b>lo</b>op (<b>h</b>ow <b>wi</b>ll <b>y</b>ou <b>kn</b>ow <b>i</b>t <b>wor</b>ks?).
 
-#### AI Fluency for Builders: Closure
+### Closure
 
 - AI <b>i</b>s <b>stron</b>gest <b>i</b>n <b>t</b>he <b>mid</b>dle <b>o</b>f <b>t</b>he <b>tool</b>kit (<b>impleme</b>ntation). <b>Ke</b>ep <b>empa</b>thy, <b>judg</b>ment <b>a</b>nd <b>ship</b>ping.
 - <b>Rob</b>ust <b>descri</b>ption = <b>t</b>he <b>fu</b>ll <b>cha</b>in, <b>end</b>ing <b>i</b>n <b>tes</b>ts; <b>a</b> <b>bro</b>ken <b>li</b>nk <b>casc</b>ades.
 - <b>Out</b>put <b>oft</b>en <b>pas</b>ses "<b>do</b>es <b>i</b>t <b>wo</b>rk?" <b>b</b>ut <b>fai</b>ls "<b>i</b>s <b>i</b>t <b>t</b>he <b>rig</b>ht <b>thi</b>ng?".
 
-#### Claude Code 101: Code review
+### Code review
 
 A <b>tr</b>ue <b>summ</b>ary <b>c</b>an <b>sti</b>ll <b>om</b>it <b>chan</b>ges <b>y</b>ou'<b>d</b> <b>wa</b>nt <b>t</b>o <b>kn</b>ow <b>abo</b>ut, <b>a</b>nd <b>t</b>he <b>writ</b>ing <b>sess</b>ion <b>i</b>sn'<b>t</b> <b>t</b>he <b>be</b>st <b>jud</b>ge. **Check twice:** <b>re</b>ad <b>t</b>he <b>di</b>ff <b>your</b>self, <b>th</b>en <b>g</b>et <b>a</b> <b>cle</b>an-<b>cont</b>ext <b>rev</b>iew.
 
@@ -553,7 +547,7 @@ A <b>tr</b>ue <b>summ</b>ary <b>c</b>an <b>sti</b>ll <b>om</b>it <b>chan</b>ges 
 - <b>N</b>ot <b>t</b>he <b>sa</b>me <b>a</b>s **Claude Code Review** (<b>sepa</b>rate <b>te</b>am <b>prod</b>uct <b>a</b>n <b>o</b>rg <b>Own</b>er <b>enab</b>les <b>p</b>er GitHub <b>re</b>po; <b>pos</b>ts <b>find</b>ings <b>o</b>n PRs).
 - <b>Repe</b>ated <b>revi</b>ewer <b>find</b>ing → <b>wri</b>te <b>a</b> <b>ru</b>le <b>i</b>n CLAUDE.md.
 
-#### CCDV-P Agent Fleet Operations: Parallel sessions and subagents
+### Parallel sessions and subagents
 
 - **Parallel session** = <b>anot</b>her <b>fu</b>ll <b>Cla</b>ude <b>Co</b>de <b>inst</b>ance <b>o</b>n <b>a</b> <b>sepa</b>rate <b>ta</b>sk <b>i</b>n <b>i</b>ts **own Git worktree**; <b>sess</b>ions <b>kn</b>ow <b>noth</b>ing <b>o</b>f <b>ea</b>ch <b>oth</b>er. **Subagent** = <b>sco</b>ped <b>hel</b>per <b>ins</b>ide <b>o</b>ne <b>sess</b>ion (<b>o</b>wn <b>cont</b>ext, <b>to</b>ol <b>lim</b>its) <b>f</b>or <b>recur</b>ring <b>jo</b>bs.
 - <b>Para</b>llel <b>sess</b>ions <b>rai</b>se **tasks in flight**; <b>subag</b>ents <b>ke</b>ep <b>ea</b>ch <b>sess</b>ion <b>focu</b>sed. <b>T</b>he <b>engi</b>neer <b>ste</b>ers <b>a</b>nd <b>revi</b>ews.
@@ -562,7 +556,7 @@ A <b>tr</b>ue <b>summ</b>ary <b>c</b>an <b>sti</b>ll <b>om</b>it <b>chan</b>ges 
 - <b>Gover</b>nance: <b>cont</b>rols <b>co</b>me <b>fr</b>om <b>re</b>po <b>con</b>fig (<b>hoo</b>ks, <b>permis</b>sions <b>app</b>ly <b>t</b>o <b>a</b>ll <b>sess</b>ions); <b>acti</b>ons <b>log</b>ged <b>a</b>nd <b>attri</b>buted <b>t</b>o <b>t</b>he <b>engi</b>neer.
 - <b>Meas</b>ure: <b>concu</b>rrent <b>sess</b>ions <b>p</b>er <b>engi</b>neer <b>whi</b>le <b>rev</b>iew <b>qual</b>ity <b>hol</b>ds (OTel); <b>mer</b>ged <b>chan</b>ges <b>p</b>er <b>engi</b>neer <b>p</b>er <b>we</b>ek <b>v</b>s <b>rew</b>ork <b>ra</b>te.
 
-#### CCDV-P Agent Fleet Operations: Give Claude a feedback loop
+### Give Claude a feedback loop
 
 **Always give Claude a way to verify its own work** (<b>tes</b>ts, <b>bui</b>ld, <b>scree</b>nshot <b>di</b>ff); <b>i</b>t <b>iter</b>ates <b>unt</b>il <b>t</b>he <b>che</b>ck <b>pas</b>ses, <b>s</b>o <b>wh</b>at <b>reac</b>hes <b>t</b>he <b>engi</b>neer <b>alre</b>ady <b>pas</b>sed. <b>Diffe</b>rent <b>fr</b>om <b>a</b> **verifier subagent** (<b>a</b> <b>fin</b>al <b>fre</b>sh-<b>cont</b>ext <b>che</b>ck <b>on</b>ce <b>t</b>he <b>sess</b>ion <b>thi</b>nks <b>i</b>t'<b>s</b> <b>do</b>ne).
 
@@ -580,7 +574,7 @@ Run all three before reporting any task complete, and paste the output. If a tes
 - <b>Evid</b>ence = <b>lite</b>ral <b>toolc</b>hain <b>out</b>put, <b>log</b>ged <b>i</b>n <b>t</b>he <b>trans</b>cript (OTel) <b>a</b>nd <b>t</b>he PR <b>che</b>ck <b>r</b>un; <b>t</b>he <b>co</b>de <b>own</b>er <b>revi</b>ews <b>int</b>ent <b>a</b>nd <b>ri</b>sk.
 - <b>Meas</b>ure: <b>fir</b>st-<b>pa</b>ss CI <b>succ</b>ess <b>f</b>or <b>age</b>nt <b>chan</b>ges; <b>rev</b>iew <b>ti</b>me <b>p</b>er PR <b>a</b>nd <b>cha</b>nge <b>fail</b>ure <b>ra</b>te.
 
-#### CCDV-P Agent Fleet Operations: AI in the PR review loop
+### AI in the PR review loop
 
 <b>Cla</b>ude **gives and receives** <b>revi</b>ews: <b>revi</b>ews PRs <b>agai</b>nst <b>pol</b>icy <b>a</b>nd <b>addre</b>sses <b>comm</b>ents <b>o</b>n <b>i</b>ts <b>o</b>wn PRs. <b>Hum</b>ans <b>jud</b>ge **intent and risk**.
 
@@ -593,7 +587,7 @@ Run all three before reporting any task complete, and paste the output. If a tes
 - <b>Gover</b>nance: **separation of duties** (<b>t</b>he <b>autho</b>ring <b>age</b>nt <b>c</b>an'<b>t</b> <b>appr</b>ove); <b>t</b>he PR <b>i</b>s <b>t</b>he <b>aud</b>it <b>rec</b>ord.
 - <b>Meas</b>ure: <b>ti</b>me <b>t</b>o <b>fir</b>st <b>rev</b>iew (<b>minu</b>tes); <b>sha</b>re <b>o</b>f <b>comm</b>ents <b>reso</b>lved <b>with</b>out <b>a</b> <b>hum</b>an <b>touc</b>hing <b>t</b>he <b>bra</b>nch; <b>defe</b>cts <b>cau</b>ght <b>p</b>re-<b>mer</b>ge <b>v</b>s <b>esca</b>ped.
 
-#### CCDV-P Agent Fleet Operations: GitHub Actions and Code Review
+### GitHub Actions and Code Review
 
 **Managed Code Review** (<b>Anthr</b>opic-<b>hos</b>ted, <b>v</b>ia <b>t</b>he <b>Cla</b>ude GitHub <b>a</b>pp):
 - <b>Own</b>er <b>enab</b>les **Allow code review** <b>i</b>n <b>Cla</b>ude <b>Co</b>de <b>adm</b>in <b>sett</b>ings, <b>inst</b>alls <b>t</b>he GitHub <b>a</b>pp (<b>a</b> GitHub <b>o</b>rg <b>own</b>er <b>m</b>ay <b>ne</b>ed <b>t</b>o <b>inst</b>all/<b>li</b>nk <b>fir</b>st), <b>pic</b>ks <b>rep</b>os <b>a</b>nd <b>tim</b>ing: **on PR open**, **every push**, <b>o</b>r **only on `@claude review`**.

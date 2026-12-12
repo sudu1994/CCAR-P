@@ -58,13 +58,11 @@
 
 **Routing** <b>sen</b>ds <b>ea</b>ch <b>requ</b>est <b>t</b>o <b>t</b>he <b>chea</b>pest <b>mod</b>el <b>th</b>at <b>c</b>an <b>han</b>dle <b>i</b>t. <b>A</b> <b>com</b>mon <b>sha</b>pe: <b>a</b> <b>sma</b>ll <b>mod</b>el <b>class</b>ifies <b>o</b>r <b>tria</b>ges, <b>a</b> <b>m</b>id-<b>ti</b>er <b>mod</b>el <b>do</b>es <b>mo</b>st <b>o</b>f <b>t</b>he <b>wo</b>rk, <b>a</b>nd <b>t</b>he <b>t</b>op <b>ti</b>er <b>i</b>s <b>cal</b>led <b>on</b>ly <b>wh</b>en <b>t</b>he <b>m</b>id-<b>ti</b>er <b>fla</b>gs <b>l</b>ow <b>confi</b>dence <b>o</b>r <b>t</b>he <b>ta</b>sk <b>i</b>s <b>kno</b>wn <b>t</b>o <b>b</b>e <b>ha</b>rd. <b>T</b>he <b>rou</b>ter <b>its</b>elf <b>mu</b>st <b>b</b>e <b>che</b>ap <b>a</b>nd <b>i</b>s <b>evalu</b>ated <b>li</b>ke <b>a</b>ny <b>oth</b>er <b>compo</b>nent (<b>h</b>ow <b>oft</b>en <b>do</b>es <b>i</b>t <b>se</b>nd <b>ha</b>rd <b>cas</b>es <b>t</b>o <b>t</b>he <b>sma</b>ll <b>mod</b>el?). <b>Jud</b>ge <b>i</b>t <b>b</b>y **cost per correct outcome**, <b>n</b>ot <b>co</b>st <b>p</b>er <b>tok</b>en: <b>a</b> <b>chea</b>per <b>mod</b>el <b>th</b>at <b>fai</b>ls <b>a</b>nd <b>retr</b>ies <b>c</b>an <b>co</b>st <b>mo</b>re.
 
-### From the prep courses
-
-#### Course notes: two model frames
+### Two model frames
 
 <b>T</b>he <b>cour</b>ses <b>d</b>on'<b>t</b> <b>agr</b>ee <b>o</b>n <b>t</b>he <b>mod</b>el <b>lin</b>eup. <b>the Platform and Model Foundations and Product Foundations courses <b>tea</b>ch <b>t</b>he **three-tier Haiku / Sonnet / Opus** <b>fra</b>me <b>wi</b>th **Sonnet as the default**, <b>a</b>nd <b>the Platform and Model Foundations course says <b>t</b>he <b>certifi</b>cation <b>pi</b>ns <b>th</b>at <b>fra</b>me. <b>the Choosing the Right Claude Model and Claude Platform 101 courses <b>a</b>dd **Fable** <b>abo</b>ve <b>Op</b>us, <b>a</b>nd <b>the Choosing the Right Claude Model tutorial recommends **starting on Opus** <b>i</b>n <b>t</b>he <b>Cla</b>ude <b>ap</b>ps. <b>F</b>or <b>ex</b>am <b>quest</b>ions, <b>u</b>se <b>t</b>he <b>thr</b>ee-<b>ti</b>er <b>fra</b>me.
 
-#### Platform and Model Foundations: Choosing models
+### Choosing models
 
 | <b>Ti</b>er | <b>Stre</b>ngth | <b>Typi</b>cal <b>tas</b>ks |
 |---|---|---|
@@ -76,7 +74,7 @@
 - <b>O</b>n <b>mete</b>red/API <b>pla</b>ns <b>t</b>he <b>spe</b>ed/<b>capab</b>ility <b>tra</b>de-<b>o</b>ff <b>i</b>s <b>al</b>so <b>a</b> **per-call cost** <b>tra</b>de-<b>o</b>ff (<b>Op</b>us <b>us</b>es <b>mo</b>re <b>p</b>er <b>ca</b>ll).
 - <b>Pic</b>ker <b>lin</b>eup, <b>defa</b>ult <b>mod</b>el <b>a</b>nd <b>au</b>to-<b>switc</b>hing <b>va</b>ry <b>b</b>y <b>pl</b>an. <b>T</b>he <b>cou</b>rse <b>not</b>es <b>a</b> <b>fou</b>rth <b>ti</b>er <b>abo</b>ve <b>Op</b>us <b>exi</b>sts (<b>Cla</b>ude <b>Fab</b>le 5, GA 2026-06-09) <b>b</b>ut <b>t</b>he <b>ce</b>rt <b>pi</b>ns <b>t</b>he **three-tier Haiku/Sonnet/Opus frame** (<b>n</b>ot <b>ex</b>am-<b>rele</b>vant).
 
-#### Choosing the Right Claude Model: The four models (menu order)
+### The four models (menu order)
 
 > **Exam note:** <b>th</b>is <b>tuto</b>rial <b>teac</b>hes <b>t</b>he <b>fo</b>ur-<b>mod</b>el <b>lin</b>eup (<b>Fab</b>le, <b>Op</b>us, <b>Son</b>net, <b>Hai</b>ku) <b>a</b>nd "<b>sta</b>rt <b>o</b>n <b>Op</b>us". <b>the Platform and Model Foundations course says <b>t</b>he <b>certifi</b>cation <b>pi</b>ns <b>t</b>he **three-tier Haiku/Sonnet/Opus frame** <b>wi</b>th <b>Son</b>net <b>a</b>s <b>t</b>he <b>usu</b>al <b>star</b>ting <b>poi</b>nt <b>f</b>or <b>knowl</b>edge <b>wo</b>rk. <b>F</b>or <b>t</b>he <b>ex</b>am, <b>u</b>se <b>cou</b>rse 3'<b>s</b> <b>fra</b>me; <b>u</b>se <b>th</b>is <b>tuto</b>rial <b>f</b>or <b>re</b>al-<b>wor</b>ld <b>prod</b>uct <b>u</b>se.
 
@@ -92,7 +90,7 @@
 - <b>Pla</b>ns: <b>Fr</b>ee = <b>Hai</b>ku + <b>Son</b>net. <b>Pa</b>id <b>ad</b>ds <b>Op</b>us <b>a</b>nd <b>mo</b>re <b>head</b>room. <b>Fab</b>le <b>acc</b>ess <b>depe</b>nds <b>o</b>n <b>pl</b>an (<b>somet</b>imes <b>usa</b>ge <b>cred</b>its). <b>Adm</b>ins <b>c</b>an <b>rest</b>rict <b>whi</b>ch <b>mod</b>els <b>app</b>ear.
 - <b>Op</b>us <b>i</b>s <b>t</b>he <b>defa</b>ult <b>o</b>n <b>P</b>ro, <b>M</b>ax, <b>Ult</b>ra <b>a</b>nd <b>Te</b>am. <b>I</b>f <b>yo</b>ur <b>o</b>rg <b>defa</b>ults <b>t</b>o <b>Son</b>net, <b>sta</b>rt <b>the</b>re.
 
-#### Choosing the Right Claude Model: Two knobs: model and effort
+### Two knobs: model and effort
 
 - **Model** <b>se</b>ts <b>capab</b>ility (<b>a</b>nd <b>co</b>st <b>p</b>er <b>tok</b>en).
 - **Effort** <b>se</b>ts <b>thorou</b>ghness: <b>hig</b>her = <b>lon</b>ger <b>thin</b>king, <b>mo</b>re <b>to</b>ol <b>cal</b>ls, <b>mo</b>re <b>se</b>lf-<b>chec</b>king, <b>mo</b>re <b>tok</b>ens.
@@ -106,14 +104,14 @@
 | <b>Verb</b>ose <b>with</b>out <b>bet</b>ter <b>qual</b>ity, <b>sco</b>pe <b>cre</b>ep | <b>Low</b>er <b>eff</b>ort |
 | <b>Qual</b>ity <b>fi</b>ne <b>a</b>t <b>low</b>er <b>eff</b>ort <b>b</b>ut <b>wa</b>nt <b>fas</b>ter | <b>T</b>ry <b>a</b> <b>le</b>ss <b>capa</b>ble <b>mod</b>el (<b>comp</b>are <b>fir</b>st) |
 
-#### Choosing the Right Claude Model: Usage and cost
+### Usage and cost
 
 - <b>Usa</b>ge <b>coun</b>ted <b>i</b>n **tokens** (<b>read</b>ing <b>pro</b>mpt, <b>fil</b>es, <b>thin</b>king, <b>writ</b>ing).
 - <b>Mod</b>el → <b>co</b>st **per token**. <b>Eff</b>ort → **how many tokens** <b>a</b> <b>ta</b>sk <b>us</b>es.
 - <b>Wh</b>at <b>matt</b>ers <b>i</b>s **cost per task**: <b>o</b>n <b>lo</b>ng/<b>ambig</b>uous <b>wo</b>rk <b>a</b> <b>capa</b>ble <b>mod</b>el <b>m</b>ay <b>ta</b>ke 2 <b>tur</b>ns <b>v</b>s 6, <b>s</b>o <b>i</b>t <b>c</b>an <b>b</b>e <b>chea</b>per <b>over</b>all.
 - <b>T</b>o <b>sa</b>ve <b>lim</b>it, **lower effort first**: <b>kee</b>ps <b>t</b>he <b>mod</b>el'<b>s</b> <b>judg</b>ment; <b>switc</b>hing <b>mod</b>el <b>chan</b>ges <b>bo</b>th <b>co</b>st <b>a</b>nd <b>capab</b>ility.
 
-#### Choosing the Right Claude Model: Picking by the work
+### Picking by the work
 
 <b>T</b>wo <b>quest</b>ions: <b>h</b>ow <b>lo</b>ng <b>wou</b>ld <b>i</b>t <b>ta</b>ke <b>with</b>out AI? <b>H</b>ow <b>cle</b>ar <b>i</b>s <b>t</b>he <b>corr</b>ect <b>out</b>put? <b>Lon</b>ger + <b>le</b>ss <b>cle</b>ar → <b>mo</b>re <b>capa</b>ble <b>mod</b>el. <b>Al</b>so <b>wei</b>gh <b>sta</b>kes, <b>h</b>ow <b>eas</b>ily <b>y</b>ou <b>c</b>an <b>ver</b>ify, <b>a</b>nd <b>spe</b>ed <b>nee</b>ded. <b>Exam</b>ple: <b>after</b>noon-<b>t</b>o-<b>a</b>-<b>d</b>ay <b>wo</b>rk <b>wi</b>th <b>judg</b>ment <b>throu</b>ghout (<b>cont</b>ract <b>redli</b>ning, <b>fu</b>ll <b>repo</b>rts, <b>comp</b>lex <b>anal</b>ysis) → <b>Op</b>us <b>clo</b>se <b>f</b>it, <b>Fab</b>le/<b>Son</b>net <b>part</b>ial, <b>Hai</b>ku <b>n</b>ot <b>a</b> <b>f</b>it.
 
@@ -121,7 +119,7 @@
 
 **Over time:** <b>ea</b>ch <b>n</b>ew <b>mod</b>el (<b>inclu</b>ding <b>a</b> <b>new</b>er <b>vers</b>ion <b>o</b>f <b>you</b>rs) → <b>rer</b>un <b>g</b>o-<b>t</b>o <b>tas</b>ks; <b>y</b>ou <b>m</b>ay <b>g</b>et <b>t</b>he <b>sa</b>me <b>res</b>ult <b>a</b>t <b>low</b>er <b>eff</b>ort, <b>i</b>.e. <b>chea</b>per.
 
-#### Claude Platform 101: Choosing the right model (API)
+### Choosing the right model (API)
 
 | <b>Ti</b>er | <b>U</b>se |
 |---|---|
@@ -136,7 +134,7 @@
 - <b>Rec</b>ent <b>mod</b>els **think by default** <b>a</b>nd <b>thin</b>king <b>tok</b>ens <b>cou</b>nt <b>tow</b>ard `max_tokens`: <b>lea</b>ve <b>ro</b>om.
 - <b>Produ</b>ction: **route per task in one endpoint** (<b>clas</b>sify <b>wi</b>th <b>Hai</b>ku, <b>dra</b>ft <b>cli</b>ent <b>upda</b>tes <b>wi</b>th <b>Son</b>net, RFP <b>respo</b>nses <b>wi</b>th <b>Op</b>us).
 
-#### Product Foundations: Model selection and trade-offs
+### Model selection and trade-offs
 
 | <b>Mod</b>el (<b>a</b>s <b>nam</b>ed <b>i</b>n <b>cou</b>rse) | <b>Co</b>st / <b>cont</b>ext | <b>Be</b>st <b>f</b>or |
 |---|---|---|
@@ -211,9 +209,7 @@
 
 **Exam traps.** <b>Cutt</b>ing <b>tok</b>ens <b>th</b>at <b>t</b>he <b>ta</b>sk <b>nee</b>ds (<b>f</b>or <b>exam</b>ple <b>trunc</b>ating <b>t</b>he <b>cont</b>ract <b>cla</b>use <b>und</b>er <b>rev</b>iew) <b>fai</b>ls <b>t</b>he "<b>with</b>out <b>los</b>ing <b>ta</b>sk-<b>rele</b>vant <b>inform</b>ation" <b>condi</b>tion. <b>T</b>he <b>be</b>st <b>ans</b>wer <b>redu</b>ces <b>t</b>he <b>bigg</b>est **repeated** <b>co</b>st <b>fir</b>st.
 
-### From the prep courses
-
-#### Claude Platform 101: Context management (API)
+### Context management (API)
 
 <b>Cont</b>ext = <b>every</b>thing <b>Cla</b>ude <b>se</b>es <b>o</b>n <b>a</b> <b>tu</b>rn: <b>sys</b>tem <b>pro</b>mpt, <b>mess</b>age <b>hist</b>ory, <b>to</b>ol <b>defini</b>tions <b>a</b>nd <b>resu</b>lts, <b>fil</b>es <b>a</b>nd <b>ski</b>lls, <b>thin</b>king <b>blo</b>cks. <b>Y</b>ou <b>p</b>ay <b>f</b>or <b>i</b>t <b>i</b>n <b>a</b>nd <b>o</b>ut; <b>wh</b>en <b>t</b>he <b>win</b>dow <b>i</b>s <b>fu</b>ll **the request fails**. <b>Go</b>al: <b>f</b>it <b>t</b>he *<b>rig</b>ht* <b>thi</b>ngs <b>i</b>n.
 
@@ -228,9 +224,9 @@
 
 <b>Lay</b>er <b>th</b>em <b>i</b>n <b>produ</b>ction. <b>Mana</b>ged <b>age</b>nts <b>sh</b>ip <b>wi</b>th **caching and compaction on by default**.
 
-#### CCDV-P Agent Architecture: How context affects performance and cost
+### How context affects performance and cost
 
-<b>Part</b>ial <b>over</b>lap <b>wi</b>th [AI Capabilities and Limitations](00-claude-basics.md#ai-capabilities-and-limitations-the-big-idea) (<b>knowl</b>edge, <b>work</b>ing <b>mem</b>ory). <b>Wro</b>ng <b>answ</b>ers <b>usua</b>lly <b>co</b>me <b>fr</b>om **missing, incorrect or low-quality context**, <b>n</b>ot <b>decep</b>tion.
+<b>Part</b>ial <b>over</b>lap <b>wi</b>th [AI Capabilities and Limitations](00-claude-basics.md#the-big-idea) (<b>knowl</b>edge, <b>work</b>ing <b>mem</b>ory). <b>Wro</b>ng <b>answ</b>ers <b>usua</b>lly <b>co</b>me <b>fr</b>om **missing, incorrect or low-quality context**, <b>n</b>ot <b>decep</b>tion.
 
 <b>Thr</b>ee <b>sour</b>ces <b>o</b>f <b>a</b>n <b>ans</b>wer, <b>i</b>n <b>ord</b>er:
 1. **Parametric memory**: <b>knowl</b>edge <b>bak</b>ed <b>in</b>to <b>t</b>he <b>weig</b>hts, <b>a</b> <b>si</b>de <b>eff</b>ect <b>o</b>f <b>lear</b>ning <b>t</b>o <b>pred</b>ict <b>te</b>xt; <b>str</b>ong <b>o</b>n <b>com</b>mon <b>fac</b>ts, <b>wea</b>ker <b>o</b>n <b>nic</b>he/<b>rec</b>ent <b>on</b>es.
@@ -315,9 +311,7 @@
 - **Keep it append-mostly and prune it.** <b>What</b>ever <b>Cla</b>ude <b>loa</b>ds <b>fr</b>om <b>mem</b>ory <b>sti</b>ll <b>cos</b>ts <b>cont</b>ext.
 - **Secure it:** <b>vali</b>date <b>pat</b>hs <b>s</b>o <b>t</b>he <b>age</b>nt <b>c</b>an'<b>t</b> <b>esc</b>ape <b>i</b>ts <b>direc</b>tory; <b>tre</b>at <b>wh</b>at'<b>s</b> <b>writ</b>ten <b>the</b>re <b>a</b>s <b>untru</b>sted <b>inp</b>ut <b>ne</b>xt <b>ti</b>me <b>i</b>t'<b>s</b> <b>re</b>ad.
 
-### From the prep courses
-
-#### Platform and Model Foundations: Context management
+### Context management
 
 <b>Sig</b>ns <b>a</b> <b>sess</b>ion <b>nee</b>ds <b>he</b>lp: <b>Cla</b>ude <b>sto</b>ps <b>follo</b>wing <b>earl</b>ier <b>instru</b>ctions; <b>repl</b>ies <b>on</b>ly <b>tra</b>ck <b>t</b>he <b>lat</b>est <b>tu</b>rn; <b>accu</b>racy <b>dro</b>ps <b>i</b>n <b>wa</b>ys <b>consi</b>stent <b>wi</b>th <b>miss</b>ing <b>ear</b>ly <b>cont</b>ext.
 
@@ -329,7 +323,7 @@
 
 <b>Usa</b>ge <b>lim</b>its: <b>sho</b>rt <b>roll</b>ing <b>sess</b>ion <b>win</b>dow + <b>wee</b>kly <b>lim</b>its <b>o</b>n <b>pa</b>id <b>pla</b>ns (<b>sepa</b>rate <b>wee</b>kly <b>po</b>ol <b>f</b>or <b>t</b>op <b>ti</b>er); <b>va</b>ry <b>b</b>y <b>pl</b>an. <b>F</b>or <b>hea</b>vy <b>wo</b>rk: <b>segm</b>ent <b>tas</b>ks, <b>sa</b>ve <b>inte</b>rim <b>prog</b>ress <b>t</b>o KB, <b>rest</b>art <b>fr</b>om <b>summa</b>ries.
 
-#### Claude Platform 101: Extended thinking
+### Extended thinking
 
 - <b>Cla</b>ude <b>reas</b>ons <b>st</b>ep <b>b</b>y <b>st</b>ep (<b>cha</b>in <b>o</b>f <b>thou</b>ght) <b>bef</b>ore <b>answe</b>ring; <b>prev</b>ents <b>confi</b>dent <b>wro</b>ng <b>answ</b>ers <b>o</b>n <b>mul</b>ti-<b>st</b>ep <b>prob</b>lems.
 - <b>O</b>n <b>Op</b>us 5: **adaptive thinking, on by default, no token budget**; <b>Cla</b>ude <b>deci</b>des <b>wh</b>en <b>a</b>nd <b>h</b>ow <b>mu</b>ch.

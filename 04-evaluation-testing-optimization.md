@@ -66,9 +66,7 @@
 
 **Safety evals.** <b>A</b> **red-team suite** <b>coll</b>ects <b>atta</b>cks: <b>jailb</b>reaks, <b>pro</b>mpt <b>injec</b>tion <b>hid</b>den <b>i</b>n <b>docum</b>ents <b>o</b>r <b>to</b>ol <b>resu</b>lts, <b>atte</b>mpts <b>t</b>o <b>le</b>ak <b>da</b>ta <b>o</b>r <b>mis</b>use <b>too</b>ls. <b>R</b>un <b>i</b>t <b>o</b>n <b>eve</b>ry <b>cha</b>nge. <b>Meas</b>ure **both** <b>direc</b>tions: <b>h</b>ow <b>oft</b>en <b>atta</b>cks <b>succ</b>eed, <b>a</b>nd <b>h</b>ow <b>oft</b>en <b>harm</b>less <b>requ</b>ests <b>th</b>at <b>lo</b>ok <b>simi</b>lar <b>g</b>et <b>refu</b>sed.
 
-### From the prep courses
-
-#### CCDV-P Evaluation Engineering: Continuous evals in CI
+### Continuous evals in CI
 
 - **Evals = AI-native stage-gate QA**: <b>a</b> <b>sui</b>te <b>th</b>at <b>ru</b>ns <b>when</b>ever <b>t</b>he **agent's configuration** <b>chan</b>ges (<b>mod</b>el <b>sw</b>ap, <b>pro</b>mpt <b>rewr</b>ite, CLAUDE.md, <b>ski</b>lls, <b>hoo</b>ks) <b>a</b>nd <b>sa</b>ys <b>whet</b>her <b>t</b>he <b>age</b>nt <b>sti</b>ll <b>mee</b>ts <b>t</b>he <b>stan</b>dard.
 - A **live suite**: <b>a</b>s <b>mod</b>els <b>impr</b>ove, <b>cas</b>es <b>st</b>op <b>discrim</b>inating; <b>a</b>dd <b>n</b>ew <b>on</b>es <b>fr</b>om <b>monit</b>oring. <b>So</b>me <b>tea</b>ms <b>r</b>un <b>offl</b>ine <b>o</b>n <b>a</b> <b>cade</b>nce <b>inst</b>ead <b>o</b>f <b>p</b>er <b>cha</b>nge.
@@ -159,9 +157,7 @@
 
 **Exam traps.** <b>Chan</b>ging <b>t</b>he <b>pro</b>mpt <b>f</b>or <b>a</b> <b>retri</b>eval <b>fail</b>ure <b>doe</b>sn'<b>t</b> <b>he</b>lp; <b>t</b>he <b>fa</b>ct <b>i</b>sn'<b>t</b> <b>the</b>re. <b>Upgra</b>ding <b>t</b>he <b>mod</b>el <b>f</b>or <b>a</b> <b>to</b>ol <b>b</b>ug <b>doe</b>sn'<b>t</b> <b>he</b>lp <b>eit</b>her.
 
-### From the prep courses
-
-#### CCDV-P Debugging and Incidents: Triage on-call alerts and diagnose incidents (Claude Tag)
+### Triage on-call alerts and diagnose incidents (Claude Tag)
 
 - <b>A</b>dd <b>Cla</b>ude <b>T</b>ag <b>t</b>o <b>t</b>he <b>o</b>n-<b>ca</b>ll <b>chan</b>nel; <b>conn</b>ect **monitoring, paging, code host**. `/invite @Claude`; <b>che</b>ck <b>acc</b>ess <b>wi</b>th `@Claude what can you access from this channel?`
 - <b>Wi</b>th **Respond automatically (proactive replies) on** <b>a</b>nd <b>t</b>he <b>ale</b>rt <b>integr</b>ation <b>inclu</b>ding `@Claude`, <b>Cla</b>ude <b>pic</b>ks <b>u</b>p <b>eve</b>ry <b>pag</b>ing <b>ale</b>rt <b>with</b>out <b>any</b>one <b>tagg</b>ing <b>i</b>t.
@@ -171,7 +167,7 @@
 - <b>Fol</b>low-<b>u</b>ps: <b>a</b> **scheduled routine** <b>th</b>at <b>dif</b>fs <b>t</b>he <b>aler</b>ting <b>dashb</b>oard <b>sin</b>ce <b>t</b>he <b>la</b>st <b>che</b>ck (<b>catc</b>hes <b>sl</b>ow <b>prob</b>lems <b>th</b>at <b>pa</b>ge <b>nob</b>ody; <b>pos</b>ts <b>on</b>ly <b>o</b>n <b>cha</b>nge); <b>a</b> **Monday on-call handoff** <b>bui</b>lt <b>fr</b>om <b>t</b>he <b>we</b>ek'<b>s</b> <b>thre</b>ads (<b>incl</b>ude <b>a</b> <b>ti</b>me <b>zo</b>ne); <b>a</b>sk <b>Cla</b>ude <b>t</b>o <b>li</b>st <b>a</b> <b>chan</b>nel'<b>s</b> <b>rout</b>ines; <b>any</b>one <b>c</b>an <b>cha</b>nge/<b>disa</b>ble <b>o</b>ne <b>b</b>y <b>na</b>me.
 - <b>Ti</b>ps: <b>i</b>n <b>noi</b>sy <b>chan</b>nels, <b>te</b>ll <b>Cla</b>ude <b>whi</b>ch <b>po</b>st <b>typ</b>es <b>t</b>o <b>invest</b>igate <b>o</b>r <b>ign</b>ore. **The channel connection's permissions decide whether Claude runs the rollback itself or writes it out for a person.**
 
-#### CCDV-P Debugging and Incidents: Triage escalations, alert a person only for P1 (Claude Tag)
+### Triage escalations, alert a person only for P1 (Claude Tag)
 
 - <b>Set</b>up: <b>po</b>st <b>t</b>he <b>instru</b>ction **in the escalations channel itself** (<b>n</b>ot <b>a</b> <b>thr</b>ead). <b>Conn</b>ect **Zendesk / Intercom / Jira Service Management with write access** (<b>requ</b>ired: <b>mat</b>ch <b>earl</b>ier <b>tick</b>ets, <b>mer</b>ge <b>dupli</b>cates; <b>gran</b>ted <b>p</b>er <b>chan</b>nel <b>b</b>y <b>adm</b>in). **PagerDuty** <b>opti</b>onal (<b>che</b>ck <b>a</b> <b>suspe</b>cted P1 <b>agai</b>nst <b>op</b>en <b>incid</b>ents). <b>Incl</b>ude `@Claude` <b>i</b>n <b>t</b>he <b>integr</b>ation'<b>s</b> <b>mess</b>age <b>temp</b>late, <b>el</b>se <b>a</b> <b>per</b>son <b>ta</b>gs <b>i</b>t. **Respond automatically on.**
 - <b>Stan</b>ding <b>instru</b>ction <b>exam</b>ple: <b>clas</b>sify <b>seve</b>rity, <b>mat</b>ch <b>pri</b>or <b>tick</b>ets <b>a</b>nd <b>mer</b>ge <b>dupli</b>cates, <b>t</b>ag <b>t</b>he <b>own</b>ing <b>te</b>am, **page a person only for P1**.
@@ -179,7 +175,7 @@
 - <b>Stee</b>ring: <b>corr</b>ect <b>seve</b>rity/<b>own</b>er <b>i</b>n-<b>thr</b>ead <b>a</b>nd <b>a</b>sk <b>Cla</b>ude <b>t</b>o **update channel memory**; "<b>ment</b>ion <b>m</b>e <b>on</b>ly <b>wh</b>en <b>a</b> P1 <b>nee</b>ds <b>a</b> <b>deci</b>sion <b>fr</b>om <b>m</b>e"; <b>a</b>sk <b>f</b>or <b>a</b>n <b>overn</b>ight <b>que</b>ue <b>summ</b>ary; "<b>on</b>ly <b>resp</b>ond <b>wh</b>en @-mentioned" <b>tur</b>ns <b>o</b>ff <b>Resp</b>ond <b>automat</b>ically <b>f</b>or <b>t</b>he <b>chan</b>nel.
 - **Claude drafts customer replies but doesn't send them**; <b>a</b>n <b>age</b>nt <b>revi</b>ews <b>a</b>nd <b>sen</b>ds <b>fr</b>om <b>t</b>he <b>supp</b>ort <b>to</b>ol.
 
-#### CCDV-P Debugging and Incidents: Draft the incident postmortem (Cowork)
+### Draft the incident postmortem (Cowork)
 
 - <b>Us</b>es <b>t</b>he **Engineering plugin's `/incident-response` skill** (<b>al</b>so `/standup` <b>e</b>tc.) <b>a</b>s <b>a</b> <b>star</b>ting <b>poi</b>nt; <b>conne</b>ctors **Slack** (<b>inci</b>dent <b>chan</b>nel), **PagerDuty** (<b>ale</b>rt <b>time</b>line, <b>w</b>ho <b>w</b>as <b>pag</b>ed, <b>a</b>ck/<b>reso</b>lve), <b>opti</b>onal **Datadog** (<b>gra</b>phs). <b>With</b>out <b>conne</b>ctors: <b>p</b>ut <b>fil</b>es (<b>temp</b>late, <b>lo</b>gs, <b>gra</b>phs) <b>i</b>n <b>a</b> <b>work</b>ing <b>fol</b>der; <b>ma</b>ke <b>a</b> <b>Cow</b>ork **project** <b>s</b>o <b>temp</b>late, <b>seve</b>rity <b>defini</b>tions <b>a</b>nd <b>blame</b>less <b>gui</b>de <b>st</b>ay <b>atta</b>ched.
 - <b>Pro</b>mpt <b>patt</b>ern: <b>recons</b>truct <b>a</b> **timestamped sequence** <b>fr</b>om <b>t</b>he <b>chan</b>nel <b>a</b>nd <b>ale</b>rt <b>time</b>line; <b>imp</b>act, **root cause vs contributing factors**, **action items with an owner (and date)**; **be blameless** (<b>desc</b>ribe <b>sys</b>tem <b>behav</b>iour, <b>n</b>ot <b>w</b>ho <b>err</b>ed); <b>dra</b>ft <b>a</b> <b>chan</b>nel <b>no</b>te.
@@ -187,14 +183,14 @@
 - <b>W</b>hy <b>i</b>t <b>wor</b>ks: *<b>recons</b>truct, <b>d</b>on'<b>t</b> <b>summa</b>rize*; <b>sepa</b>rate <b>ro</b>ot <b>cau</b>se <b>fr</b>om <b>contri</b>buting <b>fact</b>ors; <b>sta</b>te <b>t</b>he <b>to</b>ne; <b>prov</b>ide <b>yo</b>ur <b>temp</b>late. <b>Bet</b>ter <b>dra</b>fts: <b>a</b>dd <b>a</b>n <b>exam</b>ple <b>t</b>o <b>mat</b>ch; <b>a</b>sk <b>i</b>t <b>t</b>o **flag uncertainty**.
 - <b>Ma</b>ke <b>i</b>t <b>repea</b>table: <b>tu</b>rn <b>t</b>he <b>sess</b>ion <b>in</b>to <b>yo</b>ur <b>o</b>wn <b>ski</b>ll <b>o</b>r <b>ed</b>it <b>t</b>he <b>plu</b>gin <b>ski</b>ll; <b>r</b>un <b>i</b>t <b>wh</b>en <b>incid</b>ents <b>clo</b>se.
 
-#### CCDV-P Debugging and Incidents: Customer-facing incident review (Cowork)
+### Customer-facing incident review (Cowork)
 
 - <b>Us</b>es <b>t</b>he **Operations plugin's `/status-report`** (<b>a</b>nd `/runbook`); <b>sa</b>ve <b>yo</b>ur <b>o</b>wn `/incident-review`. <b>Conne</b>ctors: **Slack** (<b>w</b>ar <b>ro</b>om), **Zendesk** (<b>tick</b>ets <b>i</b>n <b>t</b>he <b>imp</b>act <b>win</b>dow, <b>custo</b>mers' <b>wor</b>ds), <b>opti</b>onal **GitHub** (<b>depl</b>oys <b>i</b>n <b>pri</b>or 24 <b>h</b>).
 - <b>Pro</b>mpt: <b>na</b>me <b>t</b>he **audience** (<b>custo</b>mers), **quantify impact** (<b>h</b>ow <b>ma</b>ny, <b>h</b>ow <b>lo</b>ng, <b>e</b>.g. 212 <b>acco</b>unts <b>f</b>or 96 <b>minu</b>tes), **direct quotes**, **bounded time range**, <b>temp</b>late <b>wi</b>th <b>remedi</b>ation <b>own</b>ers, <b>affe</b>cted <b>acco</b>unts <b>she</b>et.
 - <b>Cla</b>ude <b>as</b>ks <b>h</b>ow <b>mu</b>ch <b>cau</b>se <b>det</b>ail <b>custo</b>mers <b>g</b>et (<b>pla</b>in <b>cau</b>se <b>v</b>s <b>imp</b>act-<b>a</b>nd-<b>f</b>ix <b>on</b>ly) <b>a</b>nd **keeps internal detail separate** (<b>e</b>.g. <b>quo</b>tes/<b>susp</b>ect <b>depl</b>oys <b>i</b>n <b>a</b>n <b>inte</b>rnal <b>appe</b>ndix <b>t</b>o <b>del</b>ete <b>bef</b>ore <b>send</b>ing).
 - <b>C</b>an <b>r</b>un <b>o</b>n <b>a</b> <b>week</b>day <b>sche</b>dule <b>f</b>or <b>ea</b>ch <b>w</b>ar <b>ro</b>om <b>clo</b>sed <b>t</b>he <b>d</b>ay <b>bef</b>ore.
 
-#### CCDV-P Debugging and Incidents: Common patterns
+### Common patterns
 
 - <b>Stan</b>ding <b>instru</b>ctions + <b>chan</b>nel <b>mem</b>ory <b>ma</b>ke <b>Cla</b>ude <b>a</b> <b>consi</b>stent <b>fir</b>st <b>respo</b>nder.
 - **Humans approve risky actions** (<b>rollb</b>acks) <b>a</b>nd **send external communication**; <b>Cla</b>ude <b>dra</b>fts.
@@ -237,9 +233,7 @@
 
 **Batch API facts:** **50%** <b>o</b>ff <b>inp</b>ut <b>a</b>nd <b>out</b>put; <b>u</b>p <b>t</b>o 100,000 <b>requ</b>ests <b>o</b>r 256 MB <b>p</b>er <b>bat</b>ch; <b>mo</b>st <b>fin</b>ish <b>wit</b>hin <b>a</b>n <b>ho</b>ur, <b>a</b>nd <b>anyt</b>hing <b>n</b>ot <b>do</b>ne <b>i</b>n **24 hours** <b>expi</b>res; <b>go</b>od <b>f</b>or <b>backf</b>ills, <b>nigh</b>tly <b>eva</b>ls <b>a</b>nd <b>offl</b>ine <b>enric</b>hment; <b>wro</b>ng <b>f</b>or <b>anyt</b>hing <b>a</b> <b>us</b>er <b>i</b>s <b>wait</b>ing <b>o</b>n <b>o</b>r <b>anyt</b>hing <b>wi</b>th <b>a</b> <b>sho</b>rt <b>dead</b>line.
 
-### From the prep courses
-
-#### CCDV-P Observability: Managing spend
+### Managing spend
 
 - **Billing:** <b>p</b>er-<b>mem</b>ber <b>plat</b>form <b>f</b>ee + **pooled token consumption** (<b>che</b>ck <b>yo</b>ur <b>cont</b>ract). <b>Agen</b>tic <b>surf</b>aces (<b>Cow</b>ork, <b>Cla</b>ude <b>Co</b>de) <b>cons</b>ume <b>mo</b>re <b>p</b>er <b>ta</b>sk. <b>Sal</b>es-<b>assi</b>sted = <b>mont</b>hly <b>i</b>n <b>arre</b>ars; <b>se</b>lf-<b>ser</b>ve <b>Enter</b>prise = **prepaid credits, usage pauses when they run out**. <b>Po</b>ol <b>i</b>s <b>o</b>rg-<b>wi</b>de; <b>ca</b>ps <b>a</b>re <b>opti</b>onal (<b>unca</b>pped = <b>unlim</b>ited).
 - **Levers before caps:**
@@ -259,7 +253,7 @@
 - <b>Exam</b>ple: <b>a</b> <b>gro</b>up <b>h</b>it <b>i</b>ts <b>c</b>ap <b>beca</b>use <b>t</b>he <b>t</b>op <b>mod</b>el <b>r</b>an <b>rout</b>ine PR <b>summa</b>ries → **lower that role's default model**, <b>ke</b>ep <b>t</b>he <b>c</b>ap → <b>und</b>er <b>c</b>ap <b>ne</b>xt <b>mon</b>th <b>wi</b>th <b>t</b>he <b>sa</b>me <b>wo</b>rk.
 - <b>Cade</b>nce: <b>sta</b>rt **monthly**; <b>tigh</b>ten <b>t</b>o <b>wee</b>kly/<b>biwe</b>ekly <b>dur</b>ing <b>ear</b>ly <b>roll</b>out, <b>n</b>ew <b>surf</b>aces/<b>gro</b>ups <b>o</b>r <b>tig</b>ht <b>budg</b>ets. <b>Regul</b>ated <b>gro</b>ups <b>m</b>ay <b>ne</b>ed <b>the</b>ir <b>o</b>wn <b>rev</b>iew <b>a</b>nd <b>own</b>ers.
 
-#### CCDV-P Cost and Latency: Choosing the right effort level in Claude Code
+### Choosing the right effort level in Claude Code
 
 - **Effort = how hard the model works, not what it knows.** <b>Lev</b>els: **low, medium, high, xhigh, max** (<b>defa</b>ult <b>i</b>s <b>o</b>ne <b>o</b>f <b>t</b>he <b>mid</b>dle <b>t</b>wo, <b>depen</b>ding <b>o</b>n <b>t</b>he <b>mod</b>el; <b>tun</b>ed <b>s</b>o <b>mo</b>st <b>tas</b>ks <b>fin</b>ish <b>with</b>out <b>oversp</b>ending).
 - <b>Tow</b>ard <b>l</b>ow: <b>le</b>ss <b>read</b>ing/<b>to</b>ol <b>cal</b>ls, <b>le</b>ss <b>thin</b>king, <b>few</b>er <b>tur</b>ns, <b>lit</b>tle <b>dou</b>ble-<b>chec</b>king. <b>Tow</b>ard <b>m</b>ax: <b>t</b>he <b>reve</b>rse.
@@ -283,7 +277,7 @@
 - **Precedence (highest first):** <b>e</b>nv <b>v</b>ar → <b>ski</b>ll/<b>suba</b>gent <b>fro</b>nt <b>mat</b>ter (<b>whi</b>le <b>runn</b>ing) → <b>lev</b>el <b>s</b>et <b>i</b>n <b>th</b>is <b>sess</b>ion → `effortLevel` <b>i</b>n <b>sett</b>ings → <b>mod</b>el <b>defa</b>ult.
 - **Ultracode** <b>i</b>s <b>n</b>ot <b>a</b>n <b>eff</b>ort <b>lev</b>el: <b>a</b> <b>sess</b>ion-<b>on</b>ly <b>sett</b>ing <b>runn</b>ing **xhigh** <b>a</b>nd, <b>f</b>or <b>substa</b>ntive <b>tas</b>ks, <b>orchest</b>rating <b>dyna</b>mic <b>mul</b>ti-<b>age</b>nt <b>workf</b>lows.
 
-#### CCDV-P Cost and Latency: Cut the cost of tool-heavy workflows
+### Cut the cost of tool-heavy workflows
 
 <b>A</b>n <b>age</b>nt **re-sends everything every request** (<b>to</b>ol <b>defini</b>tions, <b>sys</b>tem <b>pro</b>mpt, <b>ques</b>tion, <b>a</b>ll <b>pri</b>or <b>to</b>ol <b>resu</b>lts) → <b>co</b>st <b>gro</b>ws <b>wi</b>th <b>ea</b>ch <b>ca</b>ll. <b>Meas</b>ure <b>wi</b>th `resp.usage.input_tokens` <b>p</b>er <b>resp</b>onse (<b>e</b>.g. <b>requ</b>est 1 = 606 <b>tok</b>ens; <b>requ</b>est 37 = 47,905).
 
@@ -306,7 +300,7 @@
 - <b>Exam</b>ple: 14 <b>too</b>ls / 3,305 <b>tok</b>ens, 8 <b>quest</b>ions: $0.0554 → $0.0154.
 - <b>Ord</b>er: **caching first (one line), then test PTC** <b>o</b>n <b>re</b>al <b>traf</b>fic <b>compa</b>ring <b>bil</b>led <b>inp</b>ut <b>tok</b>ens.
 
-#### CCDV-P Cost and Latency: Parallel tool calling: cut the latency
+### Parallel tool calling: cut the latency
 
 - <b>Cla</b>ude <b>requ</b>ests **independent tools in one response by default** (<b>seve</b>ral `tool_use` <b>blo</b>cks, <b>ea</b>ch <b>wi</b>th <b>i</b>ts <b>o</b>wn `id`). <b>De</b>mo: 19.9 <b>s</b> <b>seque</b>ntial <b>v</b>s **10.8 s** <b>para</b>llel.
 - A <b>lo</b>op <b>read</b>ing <b>on</b>ly <b>t</b>he <b>fir</b>st <b>blo</b>ck <b>sen</b>ds <b>o</b>ne <b>res</b>ult → **the API rejects the request**. <b>Coll</b>ect <b>a</b>ll: `calls = [b for b in resp.content if b.type == "tool_use"]`.
@@ -314,7 +308,7 @@
 - **One `tool_result` per `tool_use` (matching `tool_use_id`), all in ONE user message.** <b>Sepa</b>rate <b>mess</b>ages <b>ma</b>ke <b>t</b>he <b>hist</b>ory <b>lo</b>ok <b>seque</b>ntial → <b>Cla</b>ude <b>mak</b>es **fewer** <b>para</b>llel <b>cal</b>ls.
 - <b>Fail</b>ures: <b>ret</b>urn <b>a</b> `tool_result` <b>wi</b>th <b>t</b>he <b>err</b>or <b>te</b>xt <b>a</b>nd **`is_error: true`** (<b>s</b>ay <b>wh</b>at <b>we</b>nt <b>wro</b>ng <b>a</b>nd <b>wh</b>at <b>t</b>o <b>t</b>ry) <b>s</b>o <b>o</b>ne <b>b</b>ad <b>ca</b>ll <b>doe</b>sn'<b>t</b> <b>ki</b>ll <b>t</b>he <b>lo</b>op. <b>Cont</b>ent <b>i</b>s <b>a</b> <b>str</b>ing <b>o</b>r <b>li</b>st <b>o</b>f <b>blo</b>cks.
 
-#### CCDV-P Cost and Latency: Streaming tool calls
+### Streaming tool calls
 
 - <b>Prob</b>lem: <b>spin</b>ner <b>whi</b>le <b>Cla</b>ude <b>pic</b>ks <b>a</b> <b>to</b>ol, <b>wri</b>tes <b>inp</b>ut, <b>to</b>ol <b>ru</b>ns, <b>Cla</b>ude <b>answ</b>ers.
 - <b>U</b>se **`client.messages.stream(...)`** → <b>ser</b>ver-<b>se</b>nt <b>eve</b>nts. A <b>to</b>ol <b>ca</b>ll <b>blo</b>ck: **`content_block_start`** (<b>cont</b>ains `type: tool_use`, `id`, **`name`**, <b>emp</b>ty <b>inp</b>ut) → **`content_block_delta`** <b>eve</b>nts <b>wi</b>th **`input_json_delta` / `partial_json`** <b>pie</b>ces → **`content_block_stop`**. (<b>Thin</b>king <b>blo</b>cks <b>m</b>ay <b>al</b>so <b>app</b>ear.)

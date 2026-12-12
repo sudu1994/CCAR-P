@@ -59,9 +59,7 @@
 - "<b>L</b>et <b>t</b>he <b>mod</b>el <b>dec</b>ide <b>wh</b>en <b>t</b>o <b>a</b>sk <b>a</b> <b>hum</b>an <b>bas</b>ed <b>o</b>n <b>i</b>ts <b>confi</b>dence" → <b>n</b>ot <b>reli</b>able <b>f</b>or <b>irreve</b>rsible <b>acti</b>ons. <b>Gat</b>es <b>o</b>n <b>tho</b>se <b>mu</b>st <b>b</b>e **deterministic** (<b>co</b>de), <b>n</b>ot <b>se</b>lf-<b>repo</b>rted.
 - <b>Account</b>ability <b>c</b>an'<b>t</b> <b>b</b>e <b>deleg</b>ated <b>t</b>o <b>a</b> <b>mod</b>el. <b>I</b>f <b>a</b> <b>regul</b>ation <b>nam</b>es <b>a</b> <b>ro</b>le, <b>a</b> <b>hum</b>an <b>i</b>n <b>th</b>at <b>ro</b>le <b>deci</b>des.
 
-### From the prep courses
-
-#### AI Fluency for Builders: Welcome and the builder brief
+### Welcome and the builder brief
 
 - A <b>buil</b>der <b>ow</b>ns <b>t</b>he <b>who</b>le <b>a</b>rc: <b>cust</b>omer <b>prob</b>lem → <b>ship</b>ped <b>solu</b>tion.
 - **AI Fluency** = <b>work</b>ing <b>wi</b>th AI <b>effect</b>ively, <b>effici</b>ently, <b>ethic</b>ally <b>a</b>nd <b>saf</b>ely.
@@ -69,7 +67,7 @@
 - <b>Mo</b>st AI <b>fail</b>ures <b>tra</b>ce <b>ba</b>ck <b>t</b>o <b>a</b>n <b>earl</b>ier <b>fail</b>ure <b>o</b>f <b>descri</b>ption, <b>discer</b>nment <b>o</b>r <b>dilig</b>ence.
 - **Builder brief** (<b>reus</b>able <b>cont</b>ext <b>d</b>oc <b>y</b>ou <b>pas</b>te <b>a</b>t <b>t</b>he <b>sta</b>rt <b>o</b>f AI <b>sess</b>ions): <b>wh</b>at <b>y</b>ou <b>bui</b>ld <b>a</b>nd <b>f</b>or <b>wh</b>om, <b>yo</b>ur <b>ro</b>le <b>a</b>nd <b>wh</b>at <b>y</b>ou <b>o</b>wn, <b>constr</b>aints (<b>te</b>am <b>si</b>ze, <b>sta</b>ck, <b>timel</b>ines, <b>n</b>on-<b>negoti</b>ables), <b>a</b>nd <b>whe</b>re <b>y</b>ou <b>d</b>o / <b>d</b>on'<b>t</b> <b>wa</b>nt AI <b>invo</b>lved.
 
-#### AI Fluency for Builders: The 4D Framework
+### The 4D Framework
 
 | <b>Compe</b>tency | <b>Mean</b>ing | <b>Lo</b>op |
 |---|---|---|
@@ -82,7 +80,7 @@
 - **Outer loop** (<b>Deleg</b>ation + <b>Dilig</b>ence) = <b>big</b>ger <b>decis</b>ions <b>abo</b>ut <b>wh</b>en <b>a</b>nd <b>h</b>ow <b>t</b>o <b>u</b>se AI.
 - <b>T</b>he 4Ds <b>a</b>re <b>dyna</b>mic, <b>n</b>ot <b>a</b> <b>fix</b>ed <b>sequ</b>ence.
 
-#### AI Fluency for Builders: AI capabilities and limitations
+### AI capabilities and limitations
 
 - <b>Gener</b>ative AI *<b>crea</b>tes* <b>n</b>ew <b>cont</b>ent; <b>oth</b>er AI <b>mos</b>tly <b>anal</b>yzes <b>exis</b>ting <b>da</b>ta.
 - <b>Thr</b>ee <b>enab</b>lers <b>o</b>f <b>mod</b>ern LLMs: **transformer architecture, vast training data, massive compute**.
@@ -92,7 +90,7 @@
 - <b>Be</b>st <b>resu</b>lts <b>pa</b>ir <b>hum</b>an <b>judg</b>ment, <b>creat</b>ivity <b>a</b>nd <b>overs</b>ight <b>wi</b>th AI <b>spe</b>ed <b>a</b>nd <b>sca</b>le.
 - <b>Se</b>lf-<b>te</b>st <b>id</b>ea: <b>pro</b>be <b>a</b> <b>dom</b>ain <b>y</b>ou <b>kn</b>ow <b>co</b>ld <b>f</b>or <b>versat</b>ility, <b>halluc</b>inated <b>libra</b>ries/APIs, <b>a</b>nd <b>sta</b>le <b>o</b>r <b>ti</b>me-<b>sensi</b>tive <b>in</b>fo.
 
-#### AI Fluency for Builders: Delegation and the builder's toolkit
+### Delegation and the builder's toolkit
 
 <b>Refr</b>ame: <b>n</b>ot "<b>sho</b>uld I <b>u</b>se AI <b>he</b>re?" <b>b</b>ut "<b>h</b>ow <b>d</b>o I <b>decom</b>pose <b>th</b>is <b>cust</b>omer <b>prob</b>lem, <b>a</b>nd <b>wh</b>at <b>ro</b>le <b>do</b>es AI <b>pl</b>ay <b>a</b>t <b>ea</b>ch <b>st</b>ep?"
 
@@ -110,7 +108,7 @@
 - <b>A</b>s <b>impleme</b>ntation <b>ge</b>ts <b>che</b>ap, <b>yo</b>ur <b>val</b>ue <b>mov</b>es <b>t</b>o <b>fram</b>ing <b>prob</b>lems <b>a</b>nd <b>rais</b>ing <b>t</b>he <b>b</b>ar.
 - <b>Runn</b>ing <b>ca</b>se: <b>cli</b>nic <b>wa</b>it-<b>ti</b>me <b>a</b>pp. <b>Les</b>son 4 <b>delive</b>rables: <b>prob</b>lem <b>bri</b>ef, <b>deleg</b>ation <b>pl</b>an (6-<b>r</b>ow <b>tab</b>le), 5–7 <b>accep</b>tance <b>tes</b>ts. <b>N</b>o <b>co</b>de.
 
-#### AI Fluency for Builders: Description and the Description Chain
+### Description and the Description Chain
 
 **Description Chain:** <b>us</b>er <b>voi</b>ce → <b>requir</b>ement → <b>techn</b>ical <b>sp</b>ec → AI <b>instru</b>ction (→ <b>tes</b>ts).
 
@@ -216,9 +214,7 @@
 - <b>Subag</b>ents <b>pass</b>ing **full** <b>transc</b>ripts <b>ba</b>ck <b>defe</b>ats <b>cont</b>ext <b>isola</b>tion; <b>ret</b>urn <b>summa</b>ries <b>pl</b>us <b>refer</b>ences.
 - <b>Seque</b>ntial, <b>depen</b>dent <b>ste</b>ps <b>d</b>on'<b>t</b> <b>bene</b>fit <b>fr</b>om <b>para</b>llel <b>subag</b>ents; <b>u</b>se <b>a</b> <b>work</b>flow <b>cha</b>in.
 
-### From the prep courses
-
-#### Introduction to Subagents: What subagents are
+### What subagents are
 
 - <b>Specia</b>lized <b>help</b>ers <b>Cla</b>ude <b>Co</b>de <b>deleg</b>ates <b>t</b>o. <b>Ea</b>ch <b>ru</b>ns <b>i</b>n **its own context window**, <b>do</b>es <b>t</b>he <b>wo</b>rk, <b>a</b>nd <b>retu</b>rns **only a summary**; <b>fi</b>le <b>rea</b>ds, <b>sear</b>ches <b>a</b>nd <b>to</b>ol <b>cal</b>ls <b>st</b>ay <b>isol</b>ated.
 - <b>Star</b>ting <b>cont</b>ext = **custom system prompt** (<b>fr</b>om <b>i</b>ts <b>con</b>fig <b>fi</b>le) + **task description written by the parent agent**.
@@ -228,7 +224,7 @@
 - **Built-ins:** <b>Gene</b>ral <b>purp</b>ose (<b>expl</b>ore + <b>a</b>ct, <b>mul</b>ti-<b>st</b>ep), **Explore** (<b>fa</b>st <b>code</b>base <b>sea</b>rch/<b>navig</b>ation), **Plan** (<b>rese</b>arch <b>dur</b>ing <b>pl</b>an <b>mo</b>de).
 - <b>Bene</b>fits: <b>focu</b>sed <b>pie</b>ces <b>o</b>f <b>wo</b>rk, <b>cle</b>an <b>ma</b>in <b>cont</b>ext, <b>conc</b>ise <b>resu</b>lts.
 
-#### Introduction to Subagents: Creating a subagent
+### Creating a subagent
 
 - <b>Mark</b>down <b>fi</b>le <b>wi</b>th **YAML front matter**. <b>Easi</b>est: <b>a</b>sk <b>Cla</b>ude <b>t</b>o <b>wri</b>te <b>i</b>t (<b>t</b>he `/agents` <b>wiz</b>ard <b>w</b>as <b>remo</b>ved <b>i</b>n <b>Cla</b>ude <b>Co</b>de v2.1.198; <b>fi</b>le <b>for</b>mat <b>uncha</b>nged).
 - <b>Sco</b>pe: `.claude/agents/` = **project-level**; `~/.claude/agents/` = **user-level** (<b>a</b>ll <b>proj</b>ects).
@@ -258,7 +254,7 @@ You are an expert code reviewer ... (system prompt)
 - <b>P</b>ut **"proactively"** <b>i</b>n <b>t</b>he <b>descri</b>ption <b>t</b>o <b>ha</b>ve <b>Cla</b>ude <b>dele</b>gate <b>with</b>out <b>bei</b>ng <b>ask</b>ed; <b>a</b>dd <b>conc</b>rete <b>trig</b>ger <b>exam</b>ples.
 - <b>N</b>ew <b>age</b>nts <b>fol</b>der <b>m</b>id-<b>sess</b>ion → <b>rest</b>art. <b>N</b>ot <b>trigg</b>ering? <b>Impr</b>ove <b>t</b>he <b>descri</b>ption.
 
-#### Introduction to Subagents: Designing effective subagents
+### Designing effective subagents
 
 <b>Poo</b>rly <b>confi</b>gured <b>subag</b>ents <b>wan</b>der, <b>r</b>un <b>t</b>oo <b>lo</b>ng, <b>o</b>r <b>ret</b>urn <b>unus</b>able <b>out</b>put. <b>Fo</b>ur <b>fix</b>es:
 
@@ -267,7 +263,7 @@ You are an expert code reviewer ... (system prompt)
 3. **Obstacle reporting:** <b>a</b>dd <b>a</b>n "<b>Obsta</b>cles <b>Encoun</b>tered" <b>sect</b>ion (<b>set</b>up <b>iss</b>ues, <b>enviro</b>nment <b>qui</b>rks, <b>workar</b>ounds, <b>comm</b>ands <b>need</b>ing <b>spec</b>ial <b>fla</b>gs, <b>proble</b>matic <b>depend</b>encies/<b>impo</b>rts) <b>s</b>o <b>t</b>he <b>ma</b>in <b>thr</b>ead <b>doe</b>sn'<b>t</b> <b>redis</b>cover <b>th</b>em.
 4. **Limited tool access:** <b>rese</b>arch = <b>Gl</b>ob, <b>Gr</b>ep, <b>Re</b>ad <b>on</b>ly; <b>revi</b>ewer = + <b>Ba</b>sh (<b>f</b>or `git diff`) <b>b</b>ut <b>n</b>o <b>Ed</b>it/<b>Wri</b>te; <b>styl</b>ing/<b>modifi</b>cation <b>age</b>nt = <b>Ed</b>it + <b>Wri</b>te.
 
-#### Introduction to Subagents: When to use (and avoid) subagents
+### When to use (and avoid) subagents
 
 **Decision rule: does the intermediate work matter?** <b>N</b>o → <b>dele</b>gate. <b>Y</b>es → <b>ke</b>ep <b>i</b>t <b>i</b>n <b>t</b>he <b>ma</b>in <b>thr</b>ead.
 
@@ -299,9 +295,7 @@ You are an expert code reviewer ... (system prompt)
 - "<b>Co</b>st <b>p</b>er <b>requ</b>est" <b>v</b>s "<b>co</b>st <b>p</b>er <b>compl</b>eted <b>ta</b>sk": <b>retr</b>ies, <b>escala</b>tions <b>a</b>nd <b>hum</b>an <b>rev</b>iew <b>cou</b>nt.
 - <b>A</b>n SLA <b>ceil</b>ing <b>rul</b>es <b>o</b>ut <b>a</b>n <b>opt</b>ion <b>ev</b>en <b>i</b>f <b>i</b>t <b>wou</b>ld <b>a</b>dd <b>val</b>ue; <b>d</b>on'<b>t</b> <b>pi</b>ck <b>somet</b>hing <b>th</b>at <b>bre</b>aks <b>t</b>he <b>sta</b>ted <b>const</b>raint.
 
-### From the prep courses
-
-#### Delivery Methodology: Use case qualification
+### Use case qualification
 
 | <b>Marg</b>inal <b>ga</b>in | <b>Struc</b>tural <b>ga</b>in |
 |---|---|
@@ -317,7 +311,7 @@ You are an expert code reviewer ... (system prompt)
 
 **Scenario (Arvana, 60 devs):** <b>Ja</b>va→<b>Spr</b>ing <b>Bo</b>ot <b>migra</b>tion (<b>n</b>ot <b>un</b>it <b>tes</b>ts <b>a</b>t 82% <b>cove</b>rage; <b>n</b>ot <b>bo</b>th) → <b>base</b>line **PR cycle time ticket-to-merge** (<b>n</b>ot <b>se</b>lf-<b>repo</b>rted <b>hou</b>rs; <b>n</b>ot <b>lin</b>es <b>o</b>f <b>co</b>de) → <b>coh</b>ort **8–10 devs who own the migration backlog**.
 
-#### Delivery Methodology: Pilot design
+### Pilot design
 
 - **Cohort = use case owners**, <b>n</b>ot <b>will</b>ing <b>enthus</b>iasts (<b>the</b>ir <b>da</b>ta <b>doe</b>sn'<b>t</b> <b>extrap</b>olate <b>o</b>r <b>surv</b>ive <b>a</b> CIO <b>read</b>out).
 - <b>Scop</b>ing <b>ste</b>ps: <b>def</b>ine <b>t</b>he <b>u</b>se <b>ca</b>se <b>preci</b>sely ("<b>Ja</b>va→<b>Spr</b>ing <b>Bo</b>ot <b>migra</b>tion <b>o</b>f <b>t</b>he <b>au</b>th <b>serv</b>ice <b>mod</b>ule"); <b>pi</b>ck <b>coh</b>ort <b>b</b>y **ownership, not availability**; <b>s</b>et <b>dura</b>tion <b>f</b>or **≥ 2 full task cycles per developer** (25–30 <b>da</b>ys <b>f</b>or <b>mo</b>st <b>migra</b>tion <b>wo</b>rk); **lock scope before Day 1** (<b>n</b>ew <b>ide</b>as → <b>Pha</b>se 2).
@@ -328,7 +322,7 @@ You are an expert code reviewer ... (system prompt)
 
 **Scenario (Kellner, C++→Rust):** <b>t</b>he **8 migration owners**; **PR cycle time with Day 1 baseline**; <b>m</b>id-<b>pil</b>ot <b>d</b>oc <b>proj</b>ect → **log for Phase 2, protect scope**.
 
-#### Delivery Methodology: ROI measurement
+### ROI measurement
 
 - <b>T</b>he ROI <b>sto</b>ry <b>i</b>s <b>writ</b>ten <b>bef</b>ore <b>D</b>ay 1. <b>Reconst</b>ructed <b>basel</b>ines <b>a</b>re <b>conte</b>sted ("<b>a</b>n <b>estim</b>ated <b>base</b>line <b>i</b>s <b>a</b> <b>negoti</b>ation").
 - <b>Usua</b>lly 2–3 <b>base</b>line <b>poi</b>nts: **PR cycle time** (<b>objec</b>tive), **self-reported hours on the task category** (<b>objec</b>tive-<b>i</b>sh), **developer NPS/satisfaction** (<b>direct</b>ional). <b>Capt</b>ure <b>a</b>ll <b>bef</b>ore <b>kick</b>off.
@@ -391,9 +385,7 @@ You are an expert code reviewer ... (system prompt)
 - **Multi-cloud gateway:** <b>o</b>ne <b>inte</b>rnal <b>endp</b>oint <b>th</b>at <b>rou</b>tes <b>t</b>o <b>fir</b>st-<b>par</b>ty, <b>Bedr</b>ock <b>o</b>r <b>Ver</b>tex. <b>I</b>t <b>centra</b>lizes <b>ke</b>ys, <b>logg</b>ing, <b>budg</b>ets <b>a</b>nd <b>fall</b>back. <b>A</b>ny <b>fall</b>back <b>tar</b>get <b>mu</b>st <b>me</b>et <b>t</b>he **same** <b>resid</b>ency <b>a</b>nd <b>reten</b>tion <b>rul</b>es <b>a</b>s <b>t</b>he <b>prim</b>ary.
 - **Rolling out a new model version:** <b>availa</b>bility <b>lan</b>ds <b>a</b>t <b>diffe</b>rent <b>tim</b>es <b>p</b>er <b>plat</b>form <b>a</b>nd <b>p</b>er <b>reg</b>ion. <b>Conf</b>irm <b>acc</b>ess <b>i</b>n <b>t</b>he <b>tar</b>get <b>reg</b>ion, <b>p</b>in <b>t</b>he <b>exa</b>ct <b>vers</b>ion, <b>can</b>ary, <b>th</b>en <b>wid</b>en.
 
-### From the prep courses
-
-#### Claude Platform 101: What managed agents are
+### What managed agents are
 
 **Claude Managed Agents** = APIs <b>t</b>o <b>bui</b>ld <b>a</b>nd <b>dep</b>loy <b>age</b>nts <b>a</b>t <b>sca</b>le; <b>t</b>he <b>age</b>nt <b>lo</b>op **hosted by Anthropic** <b>i</b>n <b>a</b>n <b>isol</b>ated <b>conta</b>iner (<b>fi</b>le <b>sys</b>tem, <b>ba</b>sh, <b>w</b>eb <b>sea</b>rch). <b>H</b>as <b>i</b>ts <b>o</b>wn <b>Cons</b>ole <b>sect</b>ion.
 
@@ -404,7 +396,7 @@ You are an expert code reviewer ... (system prompt)
 2. *<b>Recur</b>ring <b>rese</b>arch <b>age</b>nt:* <b>w</b>eb <b>sea</b>rch <b>f</b>or SaaS <b>pric</b>ing, <b>Pyt</b>hon <b>co</b>st <b>anal</b>ysis <b>i</b>n <b>sand</b>box, <b>Exc</b>el <b>Ski</b>ll, <b>Sla</b>ck + <b>Asa</b>na <b>v</b>ia MCP, **memory store** <b>re</b>ad <b>bef</b>ore / <b>writ</b>ten <b>aft</b>er <b>s</b>o <b>repo</b>rts <b>sh</b>ow <b>del</b>tas.
 3. *<b>Inci</b>dent <b>resp</b>onse:* <b>ale</b>rt <b>payl</b>oad → <b>sess</b>ion; <b>cus</b>tom <b>to</b>ol <b>cal</b>ls <b>r</b>un <b>b</b>y <b>yo</b>ur <b>ba</b>ck <b>e</b>nd; **coordinator** <b>deleg</b>ates <b>t</b>o <b>thr</b>ee <b>specia</b>lists (<b>o</b>wn <b>cont</b>ext <b>wind</b>ows, <b>sha</b>red <b>fi</b>le <b>sys</b>tem), <b>synthe</b>sizes; **permission policy** <b>hol</b>ds <b>t</b>he <b>Sla</b>ck <b>po</b>st <b>f</b>or <b>hum</b>an <b>appr</b>oval; <b>mem</b>ory <b>spo</b>ts <b>rep</b>eat <b>incid</b>ents.
 
-#### Claude Platform 101: Building your first managed agent
+### Building your first managed agent
 
 <b>U</b>se <b>wh</b>en <b>t</b>he <b>lo</b>op <b>wou</b>ld <b>r</b>un <b>ve</b>ry <b>lo</b>ng (<b>minu</b>tes/<b>hou</b>rs), <b>acr</b>oss <b>ma</b>ny <b>too</b>ls, <b>wi</b>th <b>sta</b>te, <b>fil</b>es <b>a</b>nd <b>res</b>ume-<b>aft</b>er-<b>fail</b>ure. <b>Enab</b>led <b>b</b>y <b>defa</b>ult <b>f</b>or <b>eve</b>ry API <b>acco</b>unt.
 
@@ -429,7 +421,7 @@ with client.beta.sessions.events.stream(session_id=session.id) as stream:   # op
 - <b>Tra</b>de: <b>y</b>ou <b>dele</b>gate <b>lo</b>op, <b>sand</b>box <b>a</b>nd <b>resuma</b>bility; <b>y</b>ou <b>cons</b>ume <b>eve</b>nts. <b>Man</b>ual <b>lo</b>op = <b>fu</b>ll <b>cont</b>rol.
 - <b>Exam</b>ple: <b>fi</b>le-<b>sha</b>re <b>clea</b>nup (<b>so</b>rt <b>thous</b>ands <b>o</b>f <b>fil</b>es, <b>arch</b>ive <b>dup</b>es/<b>ze</b>ro-<b>by</b>te, <b>fl</b>ag <b>uncer</b>tain <b>on</b>es).
 
-#### Product Foundations: Platform options: seven deployment paths
+### Platform options: seven deployment paths
 
 <b>Pat</b>hs: **Claude.ai Teams, Claude.ai Enterprise, Amazon Bedrock, Google Cloud Vertex AI, Microsoft Azure AI Foundry, Anthropic API, Anthropic Console.**
 
@@ -455,7 +447,7 @@ with client.beta.sessions.events.stream(session_id=session.id) as stream:   # op
 
 **Scenario:** AWS-<b>hea</b>vy <b>finan</b>cial <b>fi</b>rm, <b>proce</b>ssing <b>mu</b>st <b>st</b>ay <b>i</b>n <b>appr</b>oved AWS <b>regi</b>ons, <b>devi</b>ces <b>mana</b>ged <b>b</b>y <b>Int</b>une, 200 <b>de</b>vs → **Amazon Bedrock + LLM Gateway** (B). <b>Enter</b>prise (SaaS) <b>c</b>an'<b>t</b> <b>guara</b>ntee <b>t</b>he <b>cli</b>ent <b>cont</b>rols <b>t</b>he <b>proce</b>ssing <b>reg</b>ion; <b>sta</b>te <b>t</b>he <b>tra</b>de-<b>o</b>ff (<b>n</b>o <b>w</b>eb <b>surf</b>ace, <b>n</b>o <b>Enter</b>prise <b>adm</b>in <b>feat</b>ures). **Intune is about distributing to endpoints, not the deployment-architecture decision.**
 
-#### Deployment Architecture: Deployment decision framework
+### Deployment decision framework
 
 **Why it's hard to reverse:** <b>t</b>he <b>pa</b>th <b>deci</b>des <b>bill</b>ing, <b>au</b>th, <b>whe</b>re <b>usa</b>ge <b>da</b>ta <b>lan</b>ds <b>a</b>nd <b>whi</b>ch <b>feat</b>ures <b>exi</b>st. <b>Procur</b>ement <b>sig</b>ns <b>agai</b>nst <b>t</b>he <b>bill</b>ing <b>rou</b>te, <b>secu</b>rity <b>revi</b>ews <b>t</b>he <b>au</b>th <b>mod</b>el, <b>fina</b>nce <b>bui</b>lds <b>charg</b>eback <b>o</b>n <b>t</b>he <b>co</b>st <b>surf</b>ace. <b>Rever</b>sing <b>mea</b>ns <b>redo</b>ing <b>a</b>ll <b>thr</b>ee, <b>s</b>o <b>dec</b>ide <b>i</b>n **pre-kickoff (Day −14 to Day 0)** <b>wi</b>th <b>t</b>he <b>secu</b>rity <b>questio</b>nnaire. <b>Tre</b>at <b>i</b>t <b>a</b>s <b>a</b> <b>o</b>ne-<b>w</b>ay <b>do</b>or.
 
@@ -486,7 +478,7 @@ with client.beta.sessions.events.stream(session_id=session.id) as stream:   # op
 
 **Course artifact:** <b>a</b> *<b>Deplo</b>yment <b>Deci</b>sion <b>D</b>oc* <b>bui</b>lt <b>acr</b>oss <b>t</b>he <b>fi</b>ve <b>less</b>ons (<b>cli</b>ent <b>prof</b>ile + <b>pa</b>th, <b>g</b>ap <b>me</b>mo, <b>netw</b>ork <b>post</b>ure, <b>gate</b>way <b>des</b>ign, <b>compl</b>iance <b>post</b>ure).
 
-#### Deployment Architecture: Feature parity gaps
+### Feature parity gaps
 
 <b>Eve</b>ry <b>g</b>ap <b>ge</b>ts <b>disco</b>vered; <b>t</b>he <b>ques</b>tion <b>i</b>s <b>b</b>y <b>wh</b>om <b>a</b>nd <b>wh</b>en. <b>Typi</b>cal 30-<b>d</b>ay <b>patt</b>ern: <b>we</b>ek 1 <b>a</b> <b>cham</b>pion <b>as</b>ks <b>whe</b>re <b>a</b> <b>feat</b>ure <b>we</b>nt; <b>we</b>ek 2 <b>t</b>he CoE <b>as</b>ks <b>w</b>hy <b>t</b>he <b>dashb</b>oard <b>i</b>s <b>emp</b>ty; <b>D</b>ay 30 <b>t</b>he <b>ga</b>ps <b>rep</b>ort <b>eit</b>her <b>hol</b>ds <b>kno</b>wn <b>ite</b>ms <b>o</b>r <b>surpr</b>ises <b>wi</b>th <b>yo</b>ur <b>na</b>me <b>o</b>n <b>th</b>em.
 
