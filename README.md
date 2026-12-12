@@ -39,7 +39,7 @@
 | [06-<b>stakeh</b>older-<b>lifec</b>ycle.<b>m</b>d](06-stakeholder-lifecycle.md) | <b>Dom</b>ain 6: <b>Stakeh</b>older <b>Communi</b>cation <b>a</b>nd <b>Lifec</b>ycle <b>Manag</b>ement | 7% |
 | [07-<b>d</b>ev-<b>produc</b>tivity-<b>o</b>ps.<b>m</b>d](07-dev-productivity-ops.md) | <b>Dom</b>ain 7: <b>Devel</b>oper <b>Produc</b>tivity <b>a</b>nd <b>Operat</b>ional <b>Enabl</b>ement | 8% |
 | [08-<b>che</b>at-<b>she</b>et.<b>m</b>d](08-cheat-sheet.md) | <b>Deci</b>sion <b>tab</b>les, <b>tra</b>ps, <b>keyw</b>ord <b>deco</b>der | — |
-| [00-<b>abbrevi</b>ations-<b>glos</b>sary.<b>m</b>d](00-abbreviations-glossary.md) | A–Z <b>abbrevi</b>ations | — |
+| [00-<b>abbrevi</b>ations-<b>glos</b>sary.<b>m</b>d](00-abbreviations-glossary.md) | <b>A</b>–<b>Z</b> <b>abbrevi</b>ations, <b>pl</b>us <b>pla</b>in-<b>lang</b>uage <b>explan</b>ations <b>o</b>f <b>ter</b>ms <b>su</b>ch <b>a</b>s <b>p</b>95, σ <b>a</b>nd <b>can</b>ary | — |
 
 ## Overlap tags
 
